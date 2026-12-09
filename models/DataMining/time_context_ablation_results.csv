@@ -1,0 +1,3 @@
+Model,Trainable Parameters,Best Epoch,Validation Loss,Validation Accuracy (%),Test Accuracy (%)
+GRU without Time Context,126220,9,1.2017058656289066,58.093975548681684,57.93621565883479
+GRU with Time Context,132484,10,1.2062881953552276,57.57843570481661,57.457464830227586
