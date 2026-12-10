@@ -1,0 +1,2063 @@
+Actual,Predicted,Count,Actual label,Predicted label,Model
+107,245,2158,Light:switch off,Television:switch off,Most Frequent Action
+246,245,1896,Television:switch on,Television:switch off,Most Frequent Action
+236,245,1804,Television:refresh refresh,Television:switch off,Most Frequent Action
+108,245,1754,Light:switch on,Television:switch off,Most Frequent Action
+102,245,371,Light:refresh refresh,Television:switch off,Most Frequent Action
+133,245,234,None:location,Television:switch off,Most Frequent Action
+240,245,176,Television:setChannel,Television:switch off,Most Frequent Action
+248,245,171,Television:volumeDown,Television:switch off,Most Frequent Action
+209,245,124,SmartLock:switch on,Television:switch off,Most Frequent Action
+141,245,124,Other:switch off,Television:switch off,Most Frequent Action
+142,245,124,Other:switch on,Television:switch off,Most Frequent Action
+11,245,114,AirConditioner:switch on,Television:switch off,Most Frequent Action
+233,245,113,Television:audioMute unmute,Television:switch off,Most Frequent Action
+215,245,94,SmartPlug:switch on,Television:switch off,Most Frequent Action
+81,245,90,Fan:switch on,Television:switch off,Most Frequent Action
+90,245,90,GarageDoor:switch on,Television:switch off,Most Frequent Action
+229,245,90,Switch:switch off,Television:switch off,Most Frequent Action
+130,245,86,NetworkAudio:refresh refresh,Television:switch off,Most Frequent Action
+10,245,86,AirConditioner:switch off,Television:switch off,Most Frequent Action
+105,245,86,Light:setLevel,Television:switch off,Most Frequent Action
+80,245,66,Fan:switch off,Television:switch off,Most Frequent Action
+38,245,63,Camera:notification,Television:switch off,Most Frequent Action
+83,245,60,GarageDoor:doorControl close,Television:switch off,Most Frequent Action
+122,245,60,NetworkAudio:audioMute mute,Television:switch off,Most Frequent Action
+207,245,56,SmartLock:refresh refresh,Television:switch off,Most Frequent Action
+70,245,54,Dryer:switch on,Television:switch off,Most Frequent Action
+180,245,51,RobotCleaner:setRobotCleanerMovement charging,Television:switch off,Most Frequent Action
+181,245,48,RobotCleaner:setRobotCleanerMovement cleaning,Television:switch off,Most Frequent Action
+103,245,48,Light:setColor,Television:switch off,Most Frequent Action
+241,245,46,Television:setInputSource,Television:switch off,Most Frequent Action
+214,245,43,SmartPlug:switch off,Television:switch off,Most Frequent Action
+230,245,43,Switch:switch on,Television:switch off,Most Frequent Action
+132,245,36,NetworkAudio:switch on,Television:switch off,Most Frequent Action
+24,245,34,AirPurifier:switch off,Television:switch off,Most Frequent Action
+131,245,31,NetworkAudio:switch off,Television:switch off,Most Frequent Action
+257,245,30,Thermostat:switch on,Television:switch off,Most Frequent Action
+84,245,30,GarageDoor:doorControl open,Television:switch off,Most Frequent Action
+14,245,28,AirPurifier:notification,Television:switch off,Most Frequent Action
+205,245,28,SmartLock:lock lock,Television:switch off,Most Frequent Action
+256,245,26,Thermostat:switch off,Television:switch off,Most Frequent Action
+89,245,26,GarageDoor:switch off,Television:switch off,Most Frequent Action
+48,245,23,Computer:switch on,Television:switch off,Most Frequent Action
+123,245,18,NetworkAudio:audioVolume setVolume,Television:switch off,Most Frequent Action
+208,245,18,SmartLock:switch off,Television:switch off,Most Frequent Action
+63,245,16,Dryer:notification,Television:switch off,Most Frequent Action
+16,245,16,AirPurifier:refresh refresh,Television:switch off,Most Frequent Action
+5,245,15,AirConditioner:setAirConditionerMode,Television:switch off,Most Frequent Action
+58,245,15,Dishwasher:setStop,Television:switch off,Most Frequent Action
+126,245,14,NetworkAudio:mediaPlayback play,Television:switch off,Most Frequent Action
+162,245,12,Refrigerator:setCoolTemperature,Television:switch off,Most Frequent Action
+47,245,11,Computer:switch off,Television:switch off,Most Frequent Action
+138,245,10,Other:refresh refresh,Television:switch off,Most Frequent Action
+46,245,9,Computer:refresh refresh,Television:switch off,Most Frequent Action
+242,245,9,Television:setPictureMode,Television:switch off,Most Frequent Action
+59,245,8,Dishwasher:start,Television:switch off,Most Frequent Action
+25,245,7,AirPurifier:switch on,Television:switch off,Most Frequent Action
+204,245,6,SmartLock:alarm off,Television:switch off,Most Frequent Action
+137,245,6,Other:notification,Television:switch off,Most Frequent Action
+43,245,6,ClothingCareMachine:dryerOperatingState setMachineState run,Television:switch off,Most Frequent Action
+39,245,6,Camera:refresh refresh,Television:switch off,Most Frequent Action
+115,245,5,Microwave:switch on,Television:switch off,Most Frequent Action
+3,245,5,AirConditioner:refresh refresh,Television:switch off,Most Frequent Action
+114,245,5,Microwave:switch off,Television:switch off,Most Frequent Action
+157,245,5,Refrigerator:refresh refresh,Television:switch off,Most Frequent Action
+6,245,4,AirConditioner:setCoolingSetpoint,Television:switch off,Most Frequent Action
+182,245,4,RobotCleaner:setRobotCleanerMovement homing,Television:switch off,Most Frequent Action
+77,245,4,Fan:refresh refresh,Television:switch off,Most Frequent Action
+98,245,4,Humidifier:switch on,Television:switch off,Most Frequent Action
+232,245,4,Television:audioMute mute,Television:switch off,Most Frequent Action
+250,245,3,Thermostat:refresh refresh,Television:switch off,Most Frequent Action
+106,245,3,Light:setLightingMode,Television:switch off,Most Frequent Action
+91,245,3,Humidifier:notification,Television:switch off,Most Frequent Action
+32,245,3,Blind:windowShade close,Television:switch off,Most Frequent Action
+97,245,3,Humidifier:switch off,Television:switch off,Most Frequent Action
+41,245,3,Camera:switch on,Television:switch off,Most Frequent Action
+243,245,2,Television:setSoundMode,Television:switch off,Most Frequent Action
+239,245,2,Television:setAmbientOn,Television:switch off,Most Frequent Action
+56,245,2,Dishwasher:refresh refresh,Television:switch off,Most Frequent Action
+223,245,2,Switch:refresh refresh,Television:switch off,Most Frequent Action
+33,245,2,Blind:windowShade open,Television:switch off,Most Frequent Action
+2,245,2,AirConditioner:notification,Television:switch off,Most Frequent Action
+179,245,2,RobotCleaner:setRobotCleanerCleaningMode stop,Television:switch off,Most Frequent Action
+27,245,2,Blind:refresh refresh,Television:switch off,Most Frequent Action
+167,245,2,Refrigerator:switch on,Television:switch off,Most Frequent Action
+151,245,2,Projector:switch off,Television:switch off,Most Frequent Action
+65,245,2,Dryer:refresh refresh,Television:switch off,Most Frequent Action
+158,245,2,Refrigerator:samsungce.powerCool activate,Television:switch off,Most Frequent Action
+88,245,1,GarageDoor:refresh refresh,Television:switch off,Most Frequent Action
+174,245,1,RobotCleaner:notification,Television:switch off,Most Frequent Action
+73,245,1,Elevator:refresh refresh,Television:switch off,Most Frequent Action
+22,245,1,AirPurifier:setSleepModeOn,Television:switch off,Most Frequent Action
+160,245,1,Refrigerator:samsungce.powerFreeze activate,Television:switch off,Most Frequent Action
+30,245,1,Blind:switch on,Television:switch off,Most Frequent Action
+45,245,1,Computer:notification,Television:switch off,Most Frequent Action
+29,245,1,Blind:switch off,Television:switch off,Most Frequent Action
+61,245,1,Dryer:dryerOperatingState setMachineState run,Television:switch off,Most Frequent Action
+147,245,1,Projector:custom.soundmode setSoundMode,Television:switch off,Most Frequent Action
+166,245,1,Refrigerator:switch off,Television:switch off,Most Frequent Action
+60,245,1,Dryer:dryerOperatingState setMachineState pause,Television:switch off,Most Frequent Action
+175,245,1,RobotCleaner:refresh refresh,Television:switch off,Most Frequent Action
+104,245,1,Light:setColorTemperature,Television:switch off,Most Frequent Action
+17,245,1,AirPurifier:setAirPurifierMode,Television:switch off,Most Frequent Action
+127,245,1,NetworkAudio:mediaPlayback stop,Television:switch off,Most Frequent Action
+136,245,1,Other:custom.soundmode setSoundMode,Television:switch off,Most Frequent Action
+246,245,1416,Television:switch on,Television:switch off,Previous-Action Lookup
+236,245,868,Television:refresh refresh,Television:switch off,Previous-Action Lookup
+107,108,676,Light:switch off,Light:switch on,Previous-Action Lookup
+245,236,627,Television:switch off,Television:refresh refresh,Previous-Action Lookup
+108,107,459,Light:switch on,Light:switch off,Previous-Action Lookup
+246,236,364,Television:switch on,Television:refresh refresh,Previous-Action Lookup
+102,107,208,Light:refresh refresh,Light:switch off,Previous-Action Lookup
+248,236,136,Television:volumeDown,Television:refresh refresh,Previous-Action Lookup
+233,236,110,Television:audioMute unmute,Television:refresh refresh,Previous-Action Lookup
+107,245,97,Light:switch off,Television:switch off,Previous-Action Lookup
+102,108,92,Light:refresh refresh,Light:switch on,Previous-Action Lookup
+240,236,82,Television:setChannel,Television:refresh refresh,Previous-Action Lookup
+240,245,77,Television:setChannel,Television:switch off,Previous-Action Lookup
+108,245,77,Light:switch on,Television:switch off,Previous-Action Lookup
+245,108,70,Television:switch off,Light:switch on,Previous-Action Lookup
+105,107,63,Light:setLevel,Light:switch off,Previous-Action Lookup
+245,107,43,Television:switch off,Light:switch off,Previous-Action Lookup
+236,108,39,Television:refresh refresh,Light:switch on,Previous-Action Lookup
+103,107,38,Light:setColor,Light:switch off,Previous-Action Lookup
+246,108,37,Television:switch on,Light:switch on,Previous-Action Lookup
+107,236,34,Light:switch off,Television:refresh refresh,Previous-Action Lookup
+107,133,34,Light:switch off,None:location,Previous-Action Lookup
+246,107,33,Television:switch on,Light:switch off,Previous-Action Lookup
+133,108,33,None:location,Light:switch on,Previous-Action Lookup
+133,107,33,None:location,Light:switch off,Previous-Action Lookup
+248,245,30,Television:volumeDown,Television:switch off,Previous-Action Lookup
+241,236,25,Television:setInputSource,Television:refresh refresh,Previous-Action Lookup
+11,10,25,AirConditioner:switch on,AirConditioner:switch off,Previous-Action Lookup
+89,90,24,GarageDoor:switch off,GarageDoor:switch on,Previous-Action Lookup
+236,107,23,Television:refresh refresh,Light:switch off,Previous-Action Lookup
+108,133,22,Light:switch on,None:location,Previous-Action Lookup
+142,141,22,Other:switch on,Other:switch off,Previous-Action Lookup
+84,83,21,GarageDoor:doorControl open,GarageDoor:doorControl close,Previous-Action Lookup
+133,245,21,None:location,Television:switch off,Previous-Action Lookup
+102,245,20,Light:refresh refresh,Television:switch off,Previous-Action Lookup
+10,11,18,AirConditioner:switch off,AirConditioner:switch on,Previous-Action Lookup
+108,236,18,Light:switch on,Television:refresh refresh,Previous-Action Lookup
+141,142,18,Other:switch off,Other:switch on,Previous-Action Lookup
+81,108,18,Fan:switch on,Light:switch on,Previous-Action Lookup
+241,245,18,Television:setInputSource,Television:switch off,Previous-Action Lookup
+90,209,17,GarageDoor:switch on,SmartLock:switch on,Previous-Action Lookup
+229,230,16,Switch:switch off,Switch:switch on,Previous-Action Lookup
+257,256,15,Thermostat:switch on,Thermostat:switch off,Previous-Action Lookup
+70,38,15,Dryer:switch on,Camera:notification,Previous-Action Lookup
+180,230,15,RobotCleaner:setRobotCleanerMovement charging,Switch:switch on,Previous-Action Lookup
+108,81,14,Light:switch on,Fan:switch on,Previous-Action Lookup
+215,214,14,SmartPlug:switch on,SmartPlug:switch off,Previous-Action Lookup
+80,81,14,Fan:switch off,Fan:switch on,Previous-Action Lookup
+180,38,14,RobotCleaner:setRobotCleanerMovement charging,Camera:notification,Previous-Action Lookup
+102,236,14,Light:refresh refresh,Television:refresh refresh,Previous-Action Lookup
+107,80,13,Light:switch off,Fan:switch off,Previous-Action Lookup
+256,257,13,Thermostat:switch off,Thermostat:switch on,Previous-Action Lookup
+122,229,13,NetworkAudio:audioMute mute,Switch:switch off,Previous-Action Lookup
+108,209,13,Light:switch on,SmartLock:switch on,Previous-Action Lookup
+208,209,12,SmartLock:switch off,SmartLock:switch on,Previous-Action Lookup
+11,107,12,AirConditioner:switch on,Light:switch off,Previous-Action Lookup
+10,107,12,AirConditioner:switch off,Light:switch off,Previous-Action Lookup
+105,108,12,Light:setLevel,Light:switch on,Previous-Action Lookup
+122,230,12,NetworkAudio:audioMute mute,Switch:switch on,Previous-Action Lookup
+81,80,11,Fan:switch on,Fan:switch off,Previous-Action Lookup
+122,70,11,NetworkAudio:audioMute mute,Dryer:switch on,Previous-Action Lookup
+214,215,11,SmartPlug:switch off,SmartPlug:switch on,Previous-Action Lookup
+141,107,10,Other:switch off,Light:switch off,Previous-Action Lookup
+107,11,10,Light:switch off,AirConditioner:switch on,Previous-Action Lookup
+142,107,10,Other:switch on,Light:switch off,Previous-Action Lookup
+107,142,10,Light:switch off,Other:switch on,Previous-Action Lookup
+215,230,10,SmartPlug:switch on,Switch:switch on,Previous-Action Lookup
+142,108,9,Other:switch on,Light:switch on,Previous-Action Lookup
+107,141,9,Light:switch off,Other:switch off,Previous-Action Lookup
+133,236,9,None:location,Television:refresh refresh,Previous-Action Lookup
+245,133,9,Television:switch off,None:location,Previous-Action Lookup
+81,107,9,Fan:switch on,Light:switch off,Previous-Action Lookup
+132,245,9,NetworkAudio:switch on,Television:switch off,Previous-Action Lookup
+180,70,9,RobotCleaner:setRobotCleanerMovement charging,Dryer:switch on,Previous-Action Lookup
+10,108,9,AirConditioner:switch off,Light:switch on,Previous-Action Lookup
+5,10,9,AirConditioner:setAirConditionerMode,AirConditioner:switch off,Previous-Action Lookup
+90,83,9,GarageDoor:switch on,GarageDoor:doorControl close,Previous-Action Lookup
+108,10,9,Light:switch on,AirConditioner:switch off,Previous-Action Lookup
+242,236,8,Television:setPictureMode,Television:refresh refresh,Previous-Action Lookup
+47,48,8,Computer:switch off,Computer:switch on,Previous-Action Lookup
+215,229,8,SmartPlug:switch on,Switch:switch off,Previous-Action Lookup
+102,133,8,Light:refresh refresh,None:location,Previous-Action Lookup
+229,70,8,Switch:switch off,Dryer:switch on,Previous-Action Lookup
+132,131,8,NetworkAudio:switch on,NetworkAudio:switch off,Previous-Action Lookup
+142,133,8,Other:switch on,None:location,Previous-Action Lookup
+246,131,8,Television:switch on,NetworkAudio:switch off,Previous-Action Lookup
+245,80,8,Television:switch off,Fan:switch off,Previous-Action Lookup
+230,229,7,Switch:switch on,Switch:switch off,Previous-Action Lookup
+80,107,7,Fan:switch off,Light:switch off,Previous-Action Lookup
+240,102,7,Television:setChannel,Light:refresh refresh,Previous-Action Lookup
+122,38,7,NetworkAudio:audioMute mute,Camera:notification,Previous-Action Lookup
+107,81,7,Light:switch off,Fan:switch on,Previous-Action Lookup
+246,133,7,Television:switch on,None:location,Previous-Action Lookup
+108,142,7,Light:switch on,Other:switch on,Previous-Action Lookup
+141,108,7,Other:switch off,Light:switch on,Previous-Action Lookup
+81,245,7,Fan:switch on,Television:switch off,Previous-Action Lookup
+131,245,7,NetworkAudio:switch off,Television:switch off,Previous-Action Lookup
+214,142,7,SmartPlug:switch off,Other:switch on,Previous-Action Lookup
+181,230,7,RobotCleaner:setRobotCleanerMovement cleaning,Switch:switch on,Previous-Action Lookup
+103,108,6,Light:setColor,Light:switch on,Previous-Action Lookup
+80,108,6,Fan:switch off,Light:switch on,Previous-Action Lookup
+181,63,6,RobotCleaner:setRobotCleanerMovement cleaning,Dryer:notification,Previous-Action Lookup
+229,38,6,Switch:switch off,Camera:notification,Previous-Action Lookup
+107,10,6,Light:switch off,AirConditioner:switch off,Previous-Action Lookup
+236,215,6,Television:refresh refresh,SmartPlug:switch on,Previous-Action Lookup
+215,38,6,SmartPlug:switch on,Camera:notification,Previous-Action Lookup
+14,24,6,AirPurifier:notification,AirPurifier:switch off,Previous-Action Lookup
+38,230,6,Camera:notification,Switch:switch on,Previous-Action Lookup
+131,132,6,NetworkAudio:switch off,NetworkAudio:switch on,Previous-Action Lookup
+80,245,6,Fan:switch off,Television:switch off,Previous-Action Lookup
+108,80,6,Light:switch on,Fan:switch off,Previous-Action Lookup
+215,236,6,SmartPlug:switch on,Television:refresh refresh,Previous-Action Lookup
+133,141,6,None:location,Other:switch off,Previous-Action Lookup
+16,63,6,AirPurifier:refresh refresh,Dryer:notification,Previous-Action Lookup
+126,236,5,NetworkAudio:mediaPlayback play,Television:refresh refresh,Previous-Action Lookup
+214,245,5,SmartPlug:switch off,Television:switch off,Previous-Action Lookup
+215,181,5,SmartPlug:switch on,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+209,90,5,SmartLock:switch on,GarageDoor:switch on,Previous-Action Lookup
+245,81,5,Television:switch off,Fan:switch on,Previous-Action Lookup
+141,214,5,Other:switch off,SmartPlug:switch off,Previous-Action Lookup
+11,245,5,AirConditioner:switch on,Television:switch off,Previous-Action Lookup
+209,107,5,SmartLock:switch on,Light:switch off,Previous-Action Lookup
+38,229,5,Camera:notification,Switch:switch off,Previous-Action Lookup
+245,207,5,Television:switch off,SmartLock:refresh refresh,Previous-Action Lookup
+108,141,5,Light:switch on,Other:switch off,Previous-Action Lookup
+24,215,5,AirPurifier:switch off,SmartPlug:switch on,Previous-Action Lookup
+10,181,5,AirConditioner:switch off,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+11,108,5,AirConditioner:switch on,Light:switch on,Previous-Action Lookup
+162,14,5,Refrigerator:setCoolTemperature,AirPurifier:notification,Previous-Action Lookup
+229,215,5,Switch:switch off,SmartPlug:switch on,Previous-Action Lookup
+209,205,5,SmartLock:switch on,SmartLock:lock lock,Previous-Action Lookup
+58,24,5,Dishwasher:setStop,AirPurifier:switch off,Previous-Action Lookup
+245,11,5,Television:switch off,AirConditioner:switch on,Previous-Action Lookup
+107,229,5,Light:switch off,Switch:switch off,Previous-Action Lookup
+107,209,5,Light:switch off,SmartLock:switch on,Previous-Action Lookup
+5,11,4,AirConditioner:setAirConditionerMode,AirConditioner:switch on,Previous-Action Lookup
+46,48,4,Computer:refresh refresh,Computer:switch on,Previous-Action Lookup
+131,141,4,NetworkAudio:switch off,Other:switch off,Previous-Action Lookup
+16,14,4,AirPurifier:refresh refresh,AirPurifier:notification,Previous-Action Lookup
+132,108,4,NetworkAudio:switch on,Light:switch on,Previous-Action Lookup
+141,245,4,Other:switch off,Television:switch off,Previous-Action Lookup
+180,215,4,RobotCleaner:setRobotCleanerMovement charging,SmartPlug:switch on,Previous-Action Lookup
+141,236,4,Other:switch off,Television:refresh refresh,Previous-Action Lookup
+11,181,4,AirConditioner:switch on,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+102,141,4,Light:refresh refresh,Other:switch off,Previous-Action Lookup
+63,181,4,Dryer:notification,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+141,133,4,Other:switch off,None:location,Previous-Action Lookup
+245,132,4,Television:switch off,NetworkAudio:switch on,Previous-Action Lookup
+108,90,4,Light:switch on,GarageDoor:switch on,Previous-Action Lookup
+123,236,4,NetworkAudio:audioVolume setVolume,Television:refresh refresh,Previous-Action Lookup
+126,102,4,NetworkAudio:mediaPlayback play,Light:refresh refresh,Previous-Action Lookup
+123,102,4,NetworkAudio:audioVolume setVolume,Light:refresh refresh,Previous-Action Lookup
+215,24,4,SmartPlug:switch on,AirPurifier:switch off,Previous-Action Lookup
+83,90,4,GarageDoor:doorControl close,GarageDoor:switch on,Previous-Action Lookup
+122,215,4,NetworkAudio:audioMute mute,SmartPlug:switch on,Previous-Action Lookup
+246,102,4,Television:switch on,Light:refresh refresh,Previous-Action Lookup
+229,108,4,Switch:switch off,Light:switch on,Previous-Action Lookup
+236,102,4,Television:refresh refresh,Light:refresh refresh,Previous-Action Lookup
+133,131,4,None:location,NetworkAudio:switch off,Previous-Action Lookup
+25,181,4,AirPurifier:switch on,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+215,70,4,SmartPlug:switch on,Dryer:switch on,Previous-Action Lookup
+90,107,4,GarageDoor:switch on,Light:switch off,Previous-Action Lookup
+14,16,4,AirPurifier:notification,AirPurifier:refresh refresh,Previous-Action Lookup
+133,142,4,None:location,Other:switch on,Previous-Action Lookup
+205,209,4,SmartLock:lock lock,SmartLock:switch on,Previous-Action Lookup
+14,245,3,AirPurifier:notification,Television:switch off,Previous-Action Lookup
+208,108,3,SmartLock:switch off,Light:switch on,Previous-Action Lookup
+245,142,3,Television:switch off,Other:switch on,Previous-Action Lookup
+102,181,3,Light:refresh refresh,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+24,38,3,AirPurifier:switch off,Camera:notification,Previous-Action Lookup
+83,245,3,GarageDoor:doorControl close,Television:switch off,Previous-Action Lookup
+246,132,3,Television:switch on,NetworkAudio:switch on,Previous-Action Lookup
+207,236,3,SmartLock:refresh refresh,Television:refresh refresh,Previous-Action Lookup
+102,81,3,Light:refresh refresh,Fan:switch on,Previous-Action Lookup
+180,24,3,RobotCleaner:setRobotCleanerMovement charging,AirPurifier:switch off,Previous-Action Lookup
+138,236,3,Other:refresh refresh,Television:refresh refresh,Previous-Action Lookup
+142,81,3,Other:switch on,Fan:switch on,Previous-Action Lookup
+207,108,3,SmartLock:refresh refresh,Light:switch on,Previous-Action Lookup
+84,90,3,GarageDoor:doorControl open,GarageDoor:switch on,Previous-Action Lookup
+230,107,3,Switch:switch on,Light:switch off,Previous-Action Lookup
+181,215,3,RobotCleaner:setRobotCleanerMovement cleaning,SmartPlug:switch on,Previous-Action Lookup
+245,141,3,Television:switch off,Other:switch off,Previous-Action Lookup
+63,14,3,Dryer:notification,AirPurifier:notification,Previous-Action Lookup
+83,107,3,GarageDoor:doorControl close,Light:switch off,Previous-Action Lookup
+246,209,3,Television:switch on,SmartLock:switch on,Previous-Action Lookup
+24,63,3,AirPurifier:switch off,Dryer:notification,Previous-Action Lookup
+102,11,3,Light:refresh refresh,AirConditioner:switch on,Previous-Action Lookup
+142,131,3,Other:switch on,NetworkAudio:switch off,Previous-Action Lookup
+70,229,3,Dryer:switch on,Switch:switch off,Previous-Action Lookup
+181,229,3,RobotCleaner:setRobotCleanerMovement cleaning,Switch:switch off,Previous-Action Lookup
+240,107,3,Television:setChannel,Light:switch off,Previous-Action Lookup
+107,130,3,Light:switch off,NetworkAudio:refresh refresh,Previous-Action Lookup
+209,181,3,SmartLock:switch on,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+236,214,3,Television:refresh refresh,SmartPlug:switch off,Previous-Action Lookup
+103,236,3,Light:setColor,Television:refresh refresh,Previous-Action Lookup
+105,236,3,Light:setLevel,Television:refresh refresh,Previous-Action Lookup
+245,130,3,Television:switch off,NetworkAudio:refresh refresh,Previous-Action Lookup
+108,11,3,Light:switch on,AirConditioner:switch on,Previous-Action Lookup
+107,48,3,Light:switch off,Computer:switch on,Previous-Action Lookup
+24,11,3,AirPurifier:switch off,AirConditioner:switch on,Previous-Action Lookup
+209,108,3,SmartLock:switch on,Light:switch on,Previous-Action Lookup
+207,107,3,SmartLock:refresh refresh,Light:switch off,Previous-Action Lookup
+108,48,3,Light:switch on,Computer:switch on,Previous-Action Lookup
+236,133,3,Television:refresh refresh,None:location,Previous-Action Lookup
+157,245,3,Refrigerator:refresh refresh,Television:switch off,Previous-Action Lookup
+246,10,3,Television:switch on,AirConditioner:switch off,Previous-Action Lookup
+214,108,3,SmartPlug:switch off,Light:switch on,Previous-Action Lookup
+102,142,3,Light:refresh refresh,Other:switch on,Previous-Action Lookup
+257,107,3,Thermostat:switch on,Light:switch off,Previous-Action Lookup
+130,245,3,NetworkAudio:refresh refresh,Television:switch off,Previous-Action Lookup
+105,142,3,Light:setLevel,Other:switch on,Previous-Action Lookup
+122,245,3,NetworkAudio:audioMute mute,Television:switch off,Previous-Action Lookup
+107,207,3,Light:switch off,SmartLock:refresh refresh,Previous-Action Lookup
+236,33,3,Television:refresh refresh,Blind:windowShade open,Previous-Action Lookup
+90,108,3,GarageDoor:switch on,Light:switch on,Previous-Action Lookup
+114,133,3,Microwave:switch off,None:location,Previous-Action Lookup
+205,83,3,SmartLock:lock lock,GarageDoor:doorControl close,Previous-Action Lookup
+63,16,2,Dryer:notification,AirPurifier:refresh refresh,Previous-Action Lookup
+181,38,2,RobotCleaner:setRobotCleanerMovement cleaning,Camera:notification,Previous-Action Lookup
+246,38,2,Television:switch on,Camera:notification,Previous-Action Lookup
+122,16,2,NetworkAudio:audioMute mute,AirPurifier:refresh refresh,Previous-Action Lookup
+230,207,2,Switch:switch on,SmartLock:refresh refresh,Previous-Action Lookup
+230,245,2,Switch:switch on,Television:switch off,Previous-Action Lookup
+58,107,2,Dishwasher:setStop,Light:switch off,Previous-Action Lookup
+142,245,2,Other:switch on,Television:switch off,Previous-Action Lookup
+133,132,2,None:location,NetworkAudio:switch on,Previous-Action Lookup
+141,81,2,Other:switch off,Fan:switch on,Previous-Action Lookup
+236,131,2,Television:refresh refresh,NetworkAudio:switch off,Previous-Action Lookup
+245,214,2,Television:switch off,SmartPlug:switch off,Previous-Action Lookup
+215,107,2,SmartPlug:switch on,Light:switch off,Previous-Action Lookup
+115,245,2,Microwave:switch on,Television:switch off,Previous-Action Lookup
+122,24,2,NetworkAudio:audioMute mute,AirPurifier:switch off,Previous-Action Lookup
+89,209,2,GarageDoor:switch off,SmartLock:switch on,Previous-Action Lookup
+180,14,2,RobotCleaner:setRobotCleanerMovement charging,AirPurifier:notification,Previous-Action Lookup
+245,209,2,Television:switch off,SmartLock:switch on,Previous-Action Lookup
+24,209,2,AirPurifier:switch off,SmartLock:switch on,Previous-Action Lookup
+123,133,2,NetworkAudio:audioVolume setVolume,None:location,Previous-Action Lookup
+245,63,2,Television:switch off,Dryer:notification,Previous-Action Lookup
+246,215,2,Television:switch on,SmartPlug:switch on,Previous-Action Lookup
+131,102,2,NetworkAudio:switch off,Light:refresh refresh,Previous-Action Lookup
+133,102,2,None:location,Light:refresh refresh,Previous-Action Lookup
+208,107,2,SmartLock:switch off,Light:switch off,Previous-Action Lookup
+81,142,2,Fan:switch on,Other:switch on,Previous-Action Lookup
+3,10,2,AirConditioner:refresh refresh,AirConditioner:switch off,Previous-Action Lookup
+246,48,2,Television:switch on,Computer:switch on,Previous-Action Lookup
+59,181,2,Dishwasher:start,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+107,257,2,Light:switch off,Thermostat:switch on,Previous-Action Lookup
+245,215,2,Television:switch off,SmartPlug:switch on,Previous-Action Lookup
+162,70,2,Refrigerator:setCoolTemperature,Dryer:switch on,Previous-Action Lookup
+122,130,2,NetworkAudio:audioMute mute,NetworkAudio:refresh refresh,Previous-Action Lookup
+138,107,2,Other:refresh refresh,Light:switch off,Previous-Action Lookup
+47,245,2,Computer:switch off,Television:switch off,Previous-Action Lookup
+181,245,2,RobotCleaner:setRobotCleanerMovement cleaning,Television:switch off,Previous-Action Lookup
+102,10,2,Light:refresh refresh,AirConditioner:switch off,Previous-Action Lookup
+48,133,2,Computer:switch on,None:location,Previous-Action Lookup
+24,229,2,AirPurifier:switch off,Switch:switch off,Previous-Action Lookup
+241,209,2,Television:setInputSource,SmartLock:switch on,Previous-Action Lookup
+48,245,2,Computer:switch on,Television:switch off,Previous-Action Lookup
+246,59,2,Television:switch on,Dishwasher:start,Previous-Action Lookup
+106,108,2,Light:setLightingMode,Light:switch on,Previous-Action Lookup
+84,229,2,GarageDoor:doorControl open,Switch:switch off,Previous-Action Lookup
+24,245,2,AirPurifier:switch off,Television:switch off,Previous-Action Lookup
+207,245,2,SmartLock:refresh refresh,Television:switch off,Previous-Action Lookup
+80,83,2,Fan:switch off,GarageDoor:doorControl close,Previous-Action Lookup
+132,133,2,NetworkAudio:switch on,None:location,Previous-Action Lookup
+130,38,2,NetworkAudio:refresh refresh,Camera:notification,Previous-Action Lookup
+142,214,2,Other:switch on,SmartPlug:switch off,Previous-Action Lookup
+102,230,2,Light:refresh refresh,Switch:switch on,Previous-Action Lookup
+209,142,2,SmartLock:switch on,Other:switch on,Previous-Action Lookup
+215,14,2,SmartPlug:switch on,AirPurifier:notification,Previous-Action Lookup
+46,47,2,Computer:refresh refresh,Computer:switch off,Previous-Action Lookup
+39,245,2,Camera:refresh refresh,Television:switch off,Previous-Action Lookup
+162,24,2,Refrigerator:setCoolTemperature,AirPurifier:switch off,Previous-Action Lookup
+133,80,2,None:location,Fan:switch off,Previous-Action Lookup
+246,142,2,Television:switch on,Other:switch on,Previous-Action Lookup
+162,215,2,Refrigerator:setCoolTemperature,SmartPlug:switch on,Previous-Action Lookup
+157,107,2,Refrigerator:refresh refresh,Light:switch off,Previous-Action Lookup
+3,11,2,AirConditioner:refresh refresh,AirConditioner:switch on,Previous-Action Lookup
+233,245,2,Television:audioMute unmute,Television:switch off,Previous-Action Lookup
+108,132,2,Light:switch on,NetworkAudio:switch on,Previous-Action Lookup
+229,107,2,Switch:switch off,Light:switch off,Previous-Action Lookup
+182,245,2,RobotCleaner:setRobotCleanerMovement homing,Television:switch off,Previous-Action Lookup
+207,229,2,SmartLock:refresh refresh,Switch:switch off,Previous-Action Lookup
+70,63,2,Dryer:switch on,Dryer:notification,Previous-Action Lookup
+133,59,2,None:location,Dishwasher:start,Previous-Action Lookup
+108,83,2,Light:switch on,GarageDoor:doorControl close,Previous-Action Lookup
+107,83,2,Light:switch off,GarageDoor:doorControl close,Previous-Action Lookup
+232,245,2,Television:audioMute mute,Television:switch off,Previous-Action Lookup
+245,83,2,Television:switch off,GarageDoor:doorControl close,Previous-Action Lookup
+14,236,2,AirPurifier:notification,Television:refresh refresh,Previous-Action Lookup
+167,107,2,Refrigerator:switch on,Light:switch off,Previous-Action Lookup
+131,108,2,NetworkAudio:switch off,Light:switch on,Previous-Action Lookup
+58,14,2,Dishwasher:setStop,AirPurifier:notification,Previous-Action Lookup
+123,181,2,NetworkAudio:audioVolume setVolume,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+214,107,2,SmartPlug:switch off,Light:switch off,Previous-Action Lookup
+10,245,2,AirConditioner:switch off,Television:switch off,Previous-Action Lookup
+131,130,2,NetworkAudio:switch off,NetworkAudio:refresh refresh,Previous-Action Lookup
+236,38,2,Television:refresh refresh,Camera:notification,Previous-Action Lookup
+123,245,2,NetworkAudio:audioVolume setVolume,Television:switch off,Previous-Action Lookup
+207,209,2,SmartLock:refresh refresh,SmartLock:switch on,Previous-Action Lookup
+11,97,2,AirConditioner:switch on,Humidifier:switch off,Previous-Action Lookup
+230,83,2,Switch:switch on,GarageDoor:doorControl close,Previous-Action Lookup
+83,108,2,GarageDoor:doorControl close,Light:switch on,Previous-Action Lookup
+105,141,2,Light:setLevel,Other:switch off,Previous-Action Lookup
+181,14,2,RobotCleaner:setRobotCleanerMovement cleaning,AirPurifier:notification,Previous-Action Lookup
+141,10,2,Other:switch off,AirConditioner:switch off,Previous-Action Lookup
+81,236,2,Fan:switch on,Television:refresh refresh,Previous-Action Lookup
+107,131,2,Light:switch off,NetworkAudio:switch off,Previous-Action Lookup
+246,130,2,Television:switch on,NetworkAudio:refresh refresh,Previous-Action Lookup
+14,181,2,AirPurifier:notification,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+130,133,2,NetworkAudio:refresh refresh,None:location,Previous-Action Lookup
+130,102,2,NetworkAudio:refresh refresh,Light:refresh refresh,Previous-Action Lookup
+39,207,2,Camera:refresh refresh,SmartLock:refresh refresh,Previous-Action Lookup
+24,70,2,AirPurifier:switch off,Dryer:switch on,Previous-Action Lookup
+107,90,2,Light:switch off,GarageDoor:switch on,Previous-Action Lookup
+232,236,2,Television:audioMute mute,Television:refresh refresh,Previous-Action Lookup
+84,80,2,GarageDoor:doorControl open,Fan:switch off,Previous-Action Lookup
+63,70,2,Dryer:notification,Dryer:switch on,Previous-Action Lookup
+14,229,2,AirPurifier:notification,Switch:switch off,Previous-Action Lookup
+107,98,2,Light:switch off,Humidifier:switch on,Previous-Action Lookup
+130,131,1,NetworkAudio:refresh refresh,NetworkAudio:switch off,Previous-Action Lookup
+123,230,1,NetworkAudio:audioVolume setVolume,Switch:switch on,Previous-Action Lookup
+16,215,1,AirPurifier:refresh refresh,SmartPlug:switch on,Previous-Action Lookup
+245,38,1,Television:switch off,Camera:notification,Previous-Action Lookup
+180,63,1,RobotCleaner:setRobotCleanerMovement charging,Dryer:notification,Previous-Action Lookup
+6,10,1,AirConditioner:setCoolingSetpoint,AirConditioner:switch off,Previous-Action Lookup
+204,207,1,SmartLock:alarm off,SmartLock:refresh refresh,Previous-Action Lookup
+142,11,1,Other:switch on,AirConditioner:switch on,Previous-Action Lookup
+80,142,1,Fan:switch off,Other:switch on,Previous-Action Lookup
+245,14,1,Television:switch off,AirPurifier:notification,Previous-Action Lookup
+138,142,1,Other:refresh refresh,Other:switch on,Previous-Action Lookup
+250,257,1,Thermostat:refresh refresh,Thermostat:switch on,Previous-Action Lookup
+236,58,1,Television:refresh refresh,Dishwasher:setStop,Previous-Action Lookup
+47,107,1,Computer:switch off,Light:switch off,Previous-Action Lookup
+83,81,1,GarageDoor:doorControl close,Fan:switch on,Previous-Action Lookup
+103,245,1,Light:setColor,Television:switch off,Previous-Action Lookup
+6,108,1,AirConditioner:setCoolingSetpoint,Light:switch on,Previous-Action Lookup
+180,102,1,RobotCleaner:setRobotCleanerMovement charging,Light:refresh refresh,Previous-Action Lookup
+80,257,1,Fan:switch off,Thermostat:switch on,Previous-Action Lookup
+16,38,1,AirPurifier:refresh refresh,Camera:notification,Previous-Action Lookup
+123,58,1,NetworkAudio:audioVolume setVolume,Dishwasher:setStop,Previous-Action Lookup
+243,245,1,Television:setSoundMode,Television:switch off,Previous-Action Lookup
+181,70,1,RobotCleaner:setRobotCleanerMovement cleaning,Dryer:switch on,Previous-Action Lookup
+245,24,1,Television:switch off,AirPurifier:switch off,Previous-Action Lookup
+182,24,1,RobotCleaner:setRobotCleanerMovement homing,AirPurifier:switch off,Previous-Action Lookup
+245,229,1,Television:switch off,Switch:switch off,Previous-Action Lookup
+133,114,1,None:location,Microwave:switch off,Previous-Action Lookup
+239,236,1,Television:setAmbientOn,Television:refresh refresh,Previous-Action Lookup
+77,81,1,Fan:refresh refresh,Fan:switch on,Previous-Action Lookup
+48,10,1,Computer:switch on,AirConditioner:switch off,Previous-Action Lookup
+215,142,1,SmartPlug:switch on,Other:switch on,Previous-Action Lookup
+102,16,1,Light:refresh refresh,AirPurifier:refresh refresh,Previous-Action Lookup
+56,181,1,Dishwasher:refresh refresh,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+108,256,1,Light:switch on,Thermostat:switch off,Previous-Action Lookup
+137,236,1,Other:notification,Television:refresh refresh,Previous-Action Lookup
+250,256,1,Thermostat:refresh refresh,Thermostat:switch off,Previous-Action Lookup
+142,236,1,Other:switch on,Television:refresh refresh,Previous-Action Lookup
+59,133,1,Dishwasher:start,None:location,Previous-Action Lookup
+126,63,1,NetworkAudio:mediaPlayback play,Dryer:notification,Previous-Action Lookup
+236,6,1,Television:refresh refresh,AirConditioner:setCoolingSetpoint,Previous-Action Lookup
+43,38,1,ClothingCareMachine:dryerOperatingState setMachineState run,Camera:notification,Previous-Action Lookup
+223,229,1,Switch:refresh refresh,Switch:switch off,Previous-Action Lookup
+58,59,1,Dishwasher:setStop,Dishwasher:start,Previous-Action Lookup
+88,83,1,GarageDoor:refresh refresh,GarageDoor:doorControl close,Previous-Action Lookup
+246,141,1,Television:switch on,Other:switch off,Previous-Action Lookup
+77,108,1,Fan:refresh refresh,Light:switch on,Previous-Action Lookup
+142,114,1,Other:switch on,Microwave:switch off,Previous-Action Lookup
+33,107,1,Blind:windowShade open,Light:switch off,Previous-Action Lookup
+162,181,1,Refrigerator:setCoolTemperature,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+204,229,1,SmartLock:alarm off,Switch:switch off,Previous-Action Lookup
+126,130,1,NetworkAudio:mediaPlayback play,NetworkAudio:refresh refresh,Previous-Action Lookup
+180,245,1,RobotCleaner:setRobotCleanerMovement charging,Television:switch off,Previous-Action Lookup
+236,14,1,Television:refresh refresh,AirPurifier:notification,Previous-Action Lookup
+174,137,1,RobotCleaner:notification,Other:notification,Previous-Action Lookup
+2,11,1,AirConditioner:notification,AirConditioner:switch on,Previous-Action Lookup
+102,47,1,Light:refresh refresh,Computer:switch off,Previous-Action Lookup
+248,133,1,Television:volumeDown,None:location,Previous-Action Lookup
+209,207,1,SmartLock:switch on,SmartLock:refresh refresh,Previous-Action Lookup
+122,181,1,NetworkAudio:audioMute mute,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+43,14,1,ClothingCareMachine:dryerOperatingState setMachineState run,AirPurifier:notification,Previous-Action Lookup
+105,133,1,Light:setLevel,None:location,Previous-Action Lookup
+46,107,1,Computer:refresh refresh,Light:switch off,Previous-Action Lookup
+205,80,1,SmartLock:lock lock,Fan:switch off,Previous-Action Lookup
+142,215,1,Other:switch on,SmartPlug:switch on,Previous-Action Lookup
+123,63,1,NetworkAudio:audioVolume setVolume,Dryer:notification,Previous-Action Lookup
+43,63,1,ClothingCareMachine:dryerOperatingState setMachineState run,Dryer:notification,Previous-Action Lookup
+208,90,1,SmartLock:switch off,GarageDoor:switch on,Previous-Action Lookup
+2,108,1,AirConditioner:notification,Light:switch on,Previous-Action Lookup
+229,133,1,Switch:switch off,None:location,Previous-Action Lookup
+245,33,1,Television:switch off,Blind:windowShade open,Previous-Action Lookup
+10,81,1,AirConditioner:switch off,Fan:switch on,Previous-Action Lookup
+236,103,1,Television:refresh refresh,Light:setColor,Previous-Action Lookup
+122,131,1,NetworkAudio:audioMute mute,NetworkAudio:switch off,Previous-Action Lookup
+215,108,1,SmartPlug:switch on,Light:switch on,Previous-Action Lookup
+214,102,1,SmartPlug:switch off,Light:refresh refresh,Previous-Action Lookup
+38,107,1,Camera:notification,Light:switch off,Previous-Action Lookup
+108,98,1,Light:switch on,Humidifier:switch on,Previous-Action Lookup
+84,142,1,GarageDoor:doorControl open,Other:switch on,Previous-Action Lookup
+181,236,1,RobotCleaner:setRobotCleanerMovement cleaning,Television:refresh refresh,Previous-Action Lookup
+180,133,1,RobotCleaner:setRobotCleanerMovement charging,None:location,Previous-Action Lookup
+43,107,1,ClothingCareMachine:dryerOperatingState setMachineState run,Light:switch off,Previous-Action Lookup
+3,107,1,AirConditioner:refresh refresh,Light:switch off,Previous-Action Lookup
+14,230,1,AirPurifier:notification,Switch:switch on,Previous-Action Lookup
+24,47,1,AirPurifier:switch off,Computer:switch off,Previous-Action Lookup
+108,130,1,Light:switch on,NetworkAudio:refresh refresh,Previous-Action Lookup
+181,16,1,RobotCleaner:setRobotCleanerMovement cleaning,AirPurifier:refresh refresh,Previous-Action Lookup
+142,209,1,Other:switch on,SmartLock:switch on,Previous-Action Lookup
+236,246,1,Television:refresh refresh,Television:switch on,Previous-Action Lookup
+133,230,1,None:location,Switch:switch on,Previous-Action Lookup
+83,205,1,GarageDoor:doorControl close,SmartLock:lock lock,Previous-Action Lookup
+245,16,1,Television:switch off,AirPurifier:refresh refresh,Previous-Action Lookup
+38,236,1,Camera:notification,Television:refresh refresh,Previous-Action Lookup
+6,107,1,AirConditioner:setCoolingSetpoint,Light:switch off,Previous-Action Lookup
+132,236,1,NetworkAudio:switch on,Television:refresh refresh,Previous-Action Lookup
+256,11,1,Thermostat:switch off,AirConditioner:switch on,Previous-Action Lookup
+32,245,1,Blind:windowShade close,Television:switch off,Previous-Action Lookup
+80,133,1,Fan:switch off,None:location,Previous-Action Lookup
+81,83,1,Fan:switch on,GarageDoor:doorControl close,Previous-Action Lookup
+73,245,1,Elevator:refresh refresh,Television:switch off,Previous-Action Lookup
+236,229,1,Television:refresh refresh,Switch:switch off,Previous-Action Lookup
+11,236,1,AirConditioner:switch on,Television:refresh refresh,Previous-Action Lookup
+256,80,1,Thermostat:switch off,Fan:switch off,Previous-Action Lookup
+48,108,1,Computer:switch on,Light:switch on,Previous-Action Lookup
+179,229,1,RobotCleaner:setRobotCleanerCleaningMode stop,Switch:switch off,Previous-Action Lookup
+58,181,1,Dishwasher:setStop,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+240,133,1,Television:setChannel,None:location,Previous-Action Lookup
+97,181,1,Humidifier:switch off,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+230,70,1,Switch:switch on,Dryer:switch on,Previous-Action Lookup
+107,24,1,Light:switch off,AirPurifier:switch off,Previous-Action Lookup
+245,59,1,Television:switch off,Dishwasher:start,Previous-Action Lookup
+107,215,1,Light:switch off,SmartPlug:switch on,Previous-Action Lookup
+48,24,1,Computer:switch on,AirPurifier:switch off,Previous-Action Lookup
+107,214,1,Light:switch off,SmartPlug:switch off,Previous-Action Lookup
+130,207,1,NetworkAudio:refresh refresh,SmartLock:refresh refresh,Previous-Action Lookup
+131,107,1,NetworkAudio:switch off,Light:switch off,Previous-Action Lookup
+58,70,1,Dishwasher:setStop,Dryer:switch on,Previous-Action Lookup
+179,10,1,RobotCleaner:setRobotCleanerCleaningMode stop,AirConditioner:switch off,Previous-Action Lookup
+141,11,1,Other:switch off,AirConditioner:switch on,Previous-Action Lookup
+246,24,1,Television:switch on,AirPurifier:switch off,Previous-Action Lookup
+248,108,1,Television:volumeDown,Light:switch on,Previous-Action Lookup
+240,63,1,Television:setChannel,Dryer:notification,Previous-Action Lookup
+24,14,1,AirPurifier:switch off,AirPurifier:notification,Previous-Action Lookup
+205,108,1,SmartLock:lock lock,Light:switch on,Previous-Action Lookup
+107,132,1,Light:switch off,NetworkAudio:switch on,Previous-Action Lookup
+84,205,1,GarageDoor:doorControl open,SmartLock:lock lock,Previous-Action Lookup
+240,181,1,Television:setChannel,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+80,10,1,Fan:switch off,AirConditioner:switch off,Previous-Action Lookup
+98,83,1,Humidifier:switch on,GarageDoor:doorControl close,Previous-Action Lookup
+106,107,1,Light:setLightingMode,Light:switch off,Previous-Action Lookup
+27,107,1,Blind:refresh refresh,Light:switch off,Previous-Action Lookup
+63,230,1,Dryer:notification,Switch:switch on,Previous-Action Lookup
+256,98,1,Thermostat:switch off,Humidifier:switch on,Previous-Action Lookup
+257,10,1,Thermostat:switch on,AirConditioner:switch off,Previous-Action Lookup
+98,97,1,Humidifier:switch on,Humidifier:switch off,Previous-Action Lookup
+80,11,1,Fan:switch off,AirConditioner:switch on,Previous-Action Lookup
+257,245,1,Thermostat:switch on,Television:switch off,Previous-Action Lookup
+32,11,1,Blind:windowShade close,AirConditioner:switch on,Previous-Action Lookup
+38,130,1,Camera:notification,NetworkAudio:refresh refresh,Previous-Action Lookup
+137,24,1,Other:notification,AirPurifier:switch off,Previous-Action Lookup
+22,46,1,AirPurifier:setSleepModeOn,Computer:refresh refresh,Previous-Action Lookup
+138,33,1,Other:refresh refresh,Blind:windowShade open,Previous-Action Lookup
+108,214,1,Light:switch on,SmartPlug:switch off,Previous-Action Lookup
+160,245,1,Refrigerator:samsungce.powerFreeze activate,Television:switch off,Previous-Action Lookup
+63,38,1,Dryer:notification,Camera:notification,Previous-Action Lookup
+257,209,1,Thermostat:switch on,SmartLock:switch on,Previous-Action Lookup
+102,48,1,Light:refresh refresh,Computer:switch on,Previous-Action Lookup
+236,97,1,Television:refresh refresh,Humidifier:switch off,Previous-Action Lookup
+181,107,1,RobotCleaner:setRobotCleanerMovement cleaning,Light:switch off,Previous-Action Lookup
+11,32,1,AirConditioner:switch on,Blind:windowShade close,Previous-Action Lookup
+46,90,1,Computer:refresh refresh,GarageDoor:switch on,Previous-Action Lookup
+115,133,1,Microwave:switch on,None:location,Previous-Action Lookup
+241,107,1,Television:setInputSource,Light:switch off,Previous-Action Lookup
+14,58,1,AirPurifier:notification,Dishwasher:setStop,Previous-Action Lookup
+41,90,1,Camera:switch on,GarageDoor:switch on,Previous-Action Lookup
+43,16,1,ClothingCareMachine:dryerOperatingState setMachineState run,AirPurifier:refresh refresh,Previous-Action Lookup
+102,229,1,Light:refresh refresh,Switch:switch off,Previous-Action Lookup
+126,181,1,NetworkAudio:mediaPlayback play,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+181,102,1,RobotCleaner:setRobotCleanerMovement cleaning,Light:refresh refresh,Previous-Action Lookup
+77,142,1,Fan:refresh refresh,Other:switch on,Previous-Action Lookup
+245,102,1,Television:switch off,Light:refresh refresh,Previous-Action Lookup
+250,236,1,Thermostat:refresh refresh,Television:refresh refresh,Previous-Action Lookup
+108,33,1,Light:switch on,Blind:windowShade open,Previous-Action Lookup
+59,97,1,Dishwasher:start,Humidifier:switch off,Previous-Action Lookup
+56,59,1,Dishwasher:refresh refresh,Dishwasher:start,Previous-Action Lookup
+236,11,1,Television:refresh refresh,AirConditioner:switch on,Previous-Action Lookup
+130,107,1,NetworkAudio:refresh refresh,Light:switch off,Previous-Action Lookup
+5,108,1,AirConditioner:setAirConditionerMode,Light:switch on,Previous-Action Lookup
+14,3,1,AirPurifier:notification,AirConditioner:refresh refresh,Previous-Action Lookup
+151,48,1,Projector:switch off,Computer:switch on,Previous-Action Lookup
+246,181,1,Television:switch on,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+38,181,1,Camera:notification,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+25,10,1,AirPurifier:switch on,AirConditioner:switch off,Previous-Action Lookup
+205,10,1,SmartLock:lock lock,AirConditioner:switch off,Previous-Action Lookup
+236,204,1,Television:refresh refresh,SmartLock:alarm off,Previous-Action Lookup
+6,142,1,AirConditioner:setCoolingSetpoint,Other:switch on,Previous-Action Lookup
+16,230,1,AirPurifier:refresh refresh,Switch:switch on,Previous-Action Lookup
+207,24,1,SmartLock:refresh refresh,AirPurifier:switch off,Previous-Action Lookup
+81,141,1,Fan:switch on,Other:switch off,Previous-Action Lookup
+70,230,1,Dryer:switch on,Switch:switch on,Previous-Action Lookup
+24,230,1,AirPurifier:switch off,Switch:switch on,Previous-Action Lookup
+27,108,1,Blind:refresh refresh,Light:switch on,Previous-Action Lookup
+24,181,1,AirPurifier:switch off,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+215,63,1,SmartPlug:switch on,Dryer:notification,Previous-Action Lookup
+38,14,1,Camera:notification,AirPurifier:notification,Previous-Action Lookup
+248,107,1,Television:volumeDown,Light:switch off,Previous-Action Lookup
+236,130,1,Television:refresh refresh,NetworkAudio:refresh refresh,Previous-Action Lookup
+214,209,1,SmartPlug:switch off,SmartLock:switch on,Previous-Action Lookup
+248,246,1,Television:volumeDown,Television:switch on,Previous-Action Lookup
+229,14,1,Switch:switch off,AirPurifier:notification,Previous-Action Lookup
+38,215,1,Camera:notification,SmartPlug:switch on,Previous-Action Lookup
+30,80,1,Blind:switch on,Fan:switch off,Previous-Action Lookup
+38,63,1,Camera:notification,Dryer:notification,Previous-Action Lookup
+10,24,1,AirConditioner:switch off,AirPurifier:switch off,Previous-Action Lookup
+236,114,1,Television:refresh refresh,Microwave:switch off,Previous-Action Lookup
+45,48,1,Computer:notification,Computer:switch on,Previous-Action Lookup
+98,59,1,Humidifier:switch on,Dishwasher:start,Previous-Action Lookup
+138,141,1,Other:refresh refresh,Other:switch off,Previous-Action Lookup
+215,58,1,SmartPlug:switch on,Dishwasher:setStop,Previous-Action Lookup
+105,11,1,Light:setLevel,AirConditioner:switch on,Previous-Action Lookup
+204,205,1,SmartLock:alarm off,SmartLock:lock lock,Previous-Action Lookup
+236,10,1,Television:refresh refresh,AirConditioner:switch off,Previous-Action Lookup
+240,80,1,Television:setChannel,Fan:switch off,Previous-Action Lookup
+24,48,1,AirPurifier:switch off,Computer:switch on,Previous-Action Lookup
+246,11,1,Television:switch on,AirConditioner:switch on,Previous-Action Lookup
+126,107,1,NetworkAudio:mediaPlayback play,Light:switch off,Previous-Action Lookup
+130,108,1,NetworkAudio:refresh refresh,Light:switch on,Previous-Action Lookup
+158,236,1,Refrigerator:samsungce.powerCool activate,Television:refresh refresh,Previous-Action Lookup
+29,236,1,Blind:switch off,Television:refresh refresh,Previous-Action Lookup
+239,245,1,Television:setAmbientOn,Television:switch off,Previous-Action Lookup
+245,246,1,Television:switch off,Television:switch on,Previous-Action Lookup
+138,229,1,Other:refresh refresh,Switch:switch off,Previous-Action Lookup
+137,245,1,Other:notification,Television:switch off,Previous-Action Lookup
+181,24,1,RobotCleaner:setRobotCleanerMovement cleaning,AirPurifier:switch off,Previous-Action Lookup
+108,204,1,Light:switch on,SmartLock:alarm off,Previous-Action Lookup
+204,236,1,SmartLock:alarm off,Television:refresh refresh,Previous-Action Lookup
+108,257,1,Light:switch on,Thermostat:switch on,Previous-Action Lookup
+81,133,1,Fan:switch on,None:location,Previous-Action Lookup
+246,229,1,Television:switch on,Switch:switch off,Previous-Action Lookup
+182,229,1,RobotCleaner:setRobotCleanerMovement homing,Switch:switch off,Previous-Action Lookup
+16,181,1,AirPurifier:refresh refresh,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+245,131,1,Television:switch off,NetworkAudio:switch off,Previous-Action Lookup
+58,229,1,Dishwasher:setStop,Switch:switch off,Previous-Action Lookup
+80,181,1,Fan:switch off,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+108,230,1,Light:switch on,Switch:switch on,Previous-Action Lookup
+98,181,1,Humidifier:switch on,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+90,245,1,GarageDoor:switch on,Television:switch off,Previous-Action Lookup
+39,181,1,Camera:refresh refresh,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+240,204,1,Television:setChannel,SmartLock:alarm off,Previous-Action Lookup
+141,131,1,Other:switch off,NetworkAudio:switch off,Previous-Action Lookup
+41,236,1,Camera:switch on,Television:refresh refresh,Previous-Action Lookup
+242,245,1,Television:setPictureMode,Television:switch off,Previous-Action Lookup
+229,181,1,Switch:switch off,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+102,70,1,Light:refresh refresh,Dryer:switch on,Previous-Action Lookup
+233,246,1,Television:audioMute unmute,Television:switch on,Previous-Action Lookup
+10,3,1,AirConditioner:switch off,AirConditioner:refresh refresh,Previous-Action Lookup
+105,10,1,Light:setLevel,AirConditioner:switch off,Previous-Action Lookup
+38,245,1,Camera:notification,Television:switch off,Previous-Action Lookup
+151,181,1,Projector:switch off,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+207,33,1,SmartLock:refresh refresh,Blind:windowShade open,Previous-Action Lookup
+137,14,1,Other:notification,AirPurifier:notification,Previous-Action Lookup
+158,130,1,Refrigerator:samsungce.powerCool activate,NetworkAudio:refresh refresh,Previous-Action Lookup
+58,63,1,Dishwasher:setStop,Dryer:notification,Previous-Action Lookup
+245,181,1,Television:switch off,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+10,48,1,AirConditioner:switch off,Computer:switch on,Previous-Action Lookup
+39,236,1,Camera:refresh refresh,Television:refresh refresh,Previous-Action Lookup
+240,229,1,Television:setChannel,Switch:switch off,Previous-Action Lookup
+205,245,1,SmartLock:lock lock,Television:switch off,Previous-Action Lookup
+11,230,1,AirConditioner:switch on,Switch:switch on,Previous-Action Lookup
+65,63,1,Dryer:refresh refresh,Dryer:notification,Previous-Action Lookup
+130,236,1,NetworkAudio:refresh refresh,Television:refresh refresh,Previous-Action Lookup
+5,141,1,AirConditioner:setAirConditionerMode,Other:switch off,Previous-Action Lookup
+137,97,1,Other:notification,Humidifier:switch off,Previous-Action Lookup
+59,98,1,Dishwasher:start,Humidifier:switch on,Previous-Action Lookup
+131,236,1,NetworkAudio:switch off,Television:refresh refresh,Previous-Action Lookup
+248,90,1,Television:volumeDown,GarageDoor:switch on,Previous-Action Lookup
+240,108,1,Television:setChannel,Light:switch on,Previous-Action Lookup
+102,205,1,Light:refresh refresh,SmartLock:lock lock,Previous-Action Lookup
+207,11,1,SmartLock:refresh refresh,AirConditioner:switch on,Previous-Action Lookup
+229,245,1,Switch:switch off,Television:switch off,Previous-Action Lookup
+61,81,1,Dryer:dryerOperatingState setMachineState run,Fan:switch on,Previous-Action Lookup
+70,215,1,Dryer:switch on,SmartPlug:switch on,Previous-Action Lookup
+115,108,1,Microwave:switch on,Light:switch on,Previous-Action Lookup
+147,151,1,Projector:custom.soundmode setSoundMode,Projector:switch off,Previous-Action Lookup
+43,102,1,ClothingCareMachine:dryerOperatingState setMachineState run,Light:refresh refresh,Previous-Action Lookup
+166,245,1,Refrigerator:switch off,Television:switch off,Previous-Action Lookup
+25,236,1,AirPurifier:switch on,Television:refresh refresh,Previous-Action Lookup
+223,230,1,Switch:refresh refresh,Switch:switch on,Previous-Action Lookup
+209,11,1,SmartLock:switch on,AirConditioner:switch on,Previous-Action Lookup
+122,58,1,NetworkAudio:audioMute mute,Dishwasher:setStop,Previous-Action Lookup
+236,209,1,Television:refresh refresh,SmartLock:switch on,Previous-Action Lookup
+60,257,1,Dryer:dryerOperatingState setMachineState pause,Thermostat:switch on,Previous-Action Lookup
+243,236,1,Television:setSoundMode,Television:refresh refresh,Previous-Action Lookup
+245,48,1,Television:switch off,Computer:switch on,Previous-Action Lookup
+138,245,1,Other:refresh refresh,Television:switch off,Previous-Action Lookup
+205,107,1,SmartLock:lock lock,Light:switch off,Previous-Action Lookup
+70,245,1,Dryer:switch on,Television:switch off,Previous-Action Lookup
+236,63,1,Television:refresh refresh,Dryer:notification,Previous-Action Lookup
+123,107,1,NetworkAudio:audioVolume setVolume,Light:switch off,Previous-Action Lookup
+107,102,1,Light:switch off,Light:refresh refresh,Previous-Action Lookup
+107,114,1,Light:switch off,Microwave:switch off,Previous-Action Lookup
+175,245,1,RobotCleaner:refresh refresh,Television:switch off,Previous-Action Lookup
+81,10,1,Fan:switch on,AirConditioner:switch off,Previous-Action Lookup
+70,181,1,Dryer:switch on,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+104,107,1,Light:setColorTemperature,Light:switch off,Previous-Action Lookup
+229,142,1,Switch:switch off,Other:switch on,Previous-Action Lookup
+209,215,1,SmartLock:switch on,SmartPlug:switch on,Previous-Action Lookup
+41,245,1,Camera:switch on,Television:switch off,Previous-Action Lookup
+77,80,1,Fan:refresh refresh,Fan:switch off,Previous-Action Lookup
+127,141,1,NetworkAudio:mediaPlayback stop,Other:switch off,Previous-Action Lookup
+115,181,1,Microwave:switch on,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup
+25,245,1,AirPurifier:switch on,Television:switch off,Previous-Action Lookup
+126,245,1,NetworkAudio:mediaPlayback play,Television:switch off,Previous-Action Lookup
+246,33,1,Television:switch on,Blind:windowShade open,Previous-Action Lookup
+81,205,1,Fan:switch on,SmartLock:lock lock,Previous-Action Lookup
+107,47,1,Light:switch off,Computer:switch off,Previous-Action Lookup
+46,245,1,Computer:refresh refresh,Television:switch off,Previous-Action Lookup
+136,142,1,Other:custom.soundmode setSoundMode,Other:switch on,Previous-Action Lookup
+122,102,1,NetworkAudio:audioMute mute,Light:refresh refresh,Previous-Action Lookup
+108,107,488,Light:switch on,Light:switch off,GRU without Time Context
+246,245,466,Television:switch on,Television:switch off,GRU without Time Context
+236,245,451,Television:refresh refresh,Television:switch off,GRU without Time Context
+107,108,413,Light:switch off,Light:switch on,GRU without Time Context
+245,246,412,Television:switch off,Television:switch on,GRU without Time Context
+245,236,325,Television:switch off,Television:refresh refresh,GRU without Time Context
+236,246,244,Television:refresh refresh,Television:switch on,GRU without Time Context
+246,236,220,Television:switch on,Television:refresh refresh,GRU without Time Context
+102,107,159,Light:refresh refresh,Light:switch off,GRU without Time Context
+102,108,56,Light:refresh refresh,Light:switch on,GRU without Time Context
+245,108,56,Television:switch off,Light:switch on,GRU without Time Context
+245,107,55,Television:switch off,Light:switch off,GRU without Time Context
+248,236,54,Television:volumeDown,Television:refresh refresh,GRU without Time Context
+105,107,45,Light:setLevel,Light:switch off,GRU without Time Context
+248,245,41,Television:volumeDown,Television:switch off,GRU without Time Context
+246,107,41,Television:switch on,Light:switch off,GRU without Time Context
+107,245,41,Light:switch off,Television:switch off,GRU without Time Context
+248,233,38,Television:volumeDown,Television:audioMute unmute,GRU without Time Context
+246,108,37,Television:switch on,Light:switch on,GRU without Time Context
+240,236,37,Television:setChannel,Television:refresh refresh,GRU without Time Context
+245,240,36,Television:switch off,Television:setChannel,GRU without Time Context
+142,141,35,Other:switch on,Other:switch off,GRU without Time Context
+236,240,34,Television:refresh refresh,Television:setChannel,GRU without Time Context
+240,245,33,Television:setChannel,Television:switch off,GRU without Time Context
+107,102,31,Light:switch off,Light:refresh refresh,GRU without Time Context
+236,107,27,Television:refresh refresh,Light:switch off,GRU without Time Context
+246,240,27,Television:switch on,Television:setChannel,GRU without Time Context
+107,133,27,Light:switch off,None:location,GRU without Time Context
+236,108,27,Television:refresh refresh,Light:switch on,GRU without Time Context
+108,245,26,Light:switch on,Television:switch off,GRU without Time Context
+11,10,25,AirConditioner:switch on,AirConditioner:switch off,GRU without Time Context
+240,246,24,Television:setChannel,Television:switch on,GRU without Time Context
+103,107,22,Light:setColor,Light:switch off,GRU without Time Context
+107,246,21,Light:switch off,Television:switch on,GRU without Time Context
+108,102,19,Light:switch on,Light:refresh refresh,GRU without Time Context
+133,108,19,None:location,Light:switch on,GRU without Time Context
+81,107,18,Fan:switch on,Light:switch off,GRU without Time Context
+241,236,17,Television:setInputSource,Television:refresh refresh,GRU without Time Context
+10,11,16,AirConditioner:switch off,AirConditioner:switch on,GRU without Time Context
+229,230,16,Switch:switch off,Switch:switch on,GRU without Time Context
+81,108,15,Fan:switch on,Light:switch on,GRU without Time Context
+105,108,15,Light:setLevel,Light:switch on,GRU without Time Context
+107,236,14,Light:switch off,Television:refresh refresh,GRU without Time Context
+80,81,14,Fan:switch off,Fan:switch on,GRU without Time Context
+80,107,13,Fan:switch off,Light:switch off,GRU without Time Context
+248,246,12,Television:volumeDown,Television:switch on,GRU without Time Context
+11,107,11,AirConditioner:switch on,Light:switch off,GRU without Time Context
+233,236,11,Television:audioMute unmute,Television:refresh refresh,GRU without Time Context
+84,83,11,GarageDoor:doorControl open,GarageDoor:doorControl close,GRU without Time Context
+141,142,11,Other:switch off,Other:switch on,GRU without Time Context
+245,133,11,Television:switch off,None:location,GRU without Time Context
+107,141,11,Light:switch off,Other:switch off,GRU without Time Context
+215,214,11,SmartPlug:switch on,SmartPlug:switch off,GRU without Time Context
+102,245,11,Light:refresh refresh,Television:switch off,GRU without Time Context
+122,229,11,NetworkAudio:audioMute mute,Switch:switch off,GRU without Time Context
+233,245,11,Television:audioMute unmute,Television:switch off,GRU without Time Context
+215,180,11,SmartPlug:switch on,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context
+122,180,10,NetworkAudio:audioMute mute,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context
+108,133,10,Light:switch on,None:location,GRU without Time Context
+102,133,10,Light:refresh refresh,None:location,GRU without Time Context
+10,108,10,AirConditioner:switch off,Light:switch on,GRU without Time Context
+236,233,10,Television:refresh refresh,Television:audioMute unmute,GRU without Time Context
+107,105,9,Light:switch off,Light:setLevel,GRU without Time Context
+108,236,9,Light:switch on,Television:refresh refresh,GRU without Time Context
+240,102,9,Television:setChannel,Light:refresh refresh,GRU without Time Context
+142,107,9,Other:switch on,Light:switch off,GRU without Time Context
+132,246,9,NetworkAudio:switch on,Television:switch on,GRU without Time Context
+133,107,9,None:location,Light:switch off,GRU without Time Context
+256,257,9,Thermostat:switch off,Thermostat:switch on,GRU without Time Context
+236,102,9,Television:refresh refresh,Light:refresh refresh,GRU without Time Context
+11,108,9,AirConditioner:switch on,Light:switch on,GRU without Time Context
+209,90,8,SmartLock:switch on,GarageDoor:switch on,GRU without Time Context
+141,107,8,Other:switch off,Light:switch off,GRU without Time Context
+89,90,8,GarageDoor:switch off,GarageDoor:switch on,GRU without Time Context
+108,246,8,Light:switch on,Television:switch on,GRU without Time Context
+180,38,8,RobotCleaner:setRobotCleanerMovement charging,Camera:notification,GRU without Time Context
+107,80,7,Light:switch off,Fan:switch off,GRU without Time Context
+38,180,7,Camera:notification,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context
+102,236,7,Light:refresh refresh,Television:refresh refresh,GRU without Time Context
+180,229,7,RobotCleaner:setRobotCleanerMovement charging,Switch:switch off,GRU without Time Context
+229,70,7,Switch:switch off,Dryer:switch on,GRU without Time Context
+122,70,7,NetworkAudio:audioMute mute,Dryer:switch on,GRU without Time Context
+142,133,7,Other:switch on,None:location,GRU without Time Context
+108,10,7,Light:switch on,AirConditioner:switch off,GRU without Time Context
+46,47,6,Computer:refresh refresh,Computer:switch off,GRU without Time Context
+215,181,6,SmartPlug:switch on,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+103,108,6,Light:setColor,Light:switch on,GRU without Time Context
+133,246,6,None:location,Television:switch on,GRU without Time Context
+107,10,6,Light:switch off,AirConditioner:switch off,GRU without Time Context
+108,103,6,Light:switch on,Light:setColor,GRU without Time Context
+245,241,6,Television:switch off,Television:setInputSource,GRU without Time Context
+215,229,6,SmartPlug:switch on,Switch:switch off,GRU without Time Context
+233,246,6,Television:audioMute unmute,Television:switch on,GRU without Time Context
+70,38,6,Dryer:switch on,Camera:notification,GRU without Time Context
+142,108,6,Other:switch on,Light:switch on,GRU without Time Context
+246,241,6,Television:switch on,Television:setInputSource,GRU without Time Context
+241,245,6,Television:setInputSource,Television:switch off,GRU without Time Context
+133,141,6,None:location,Other:switch off,GRU without Time Context
+122,181,6,NetworkAudio:audioMute mute,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+236,248,6,Television:refresh refresh,Television:volumeDown,GRU without Time Context
+131,142,6,NetworkAudio:switch off,Other:switch on,GRU without Time Context
+246,233,6,Television:switch on,Television:audioMute unmute,GRU without Time Context
+236,133,5,Television:refresh refresh,None:location,GRU without Time Context
+14,245,5,AirPurifier:notification,Television:switch off,GRU without Time Context
+257,256,5,Thermostat:switch on,Thermostat:switch off,GRU without Time Context
+180,181,5,RobotCleaner:setRobotCleanerMovement charging,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+70,229,5,Dryer:switch on,Switch:switch off,GRU without Time Context
+80,108,5,Fan:switch off,Light:switch on,GRU without Time Context
+207,107,5,SmartLock:refresh refresh,Light:switch off,GRU without Time Context
+236,241,5,Television:refresh refresh,Television:setInputSource,GRU without Time Context
+229,181,5,Switch:switch off,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+209,107,5,SmartLock:switch on,Light:switch off,GRU without Time Context
+81,80,5,Fan:switch on,Fan:switch off,GRU without Time Context
+141,108,5,Other:switch off,Light:switch on,GRU without Time Context
+180,70,5,RobotCleaner:setRobotCleanerMovement charging,Dryer:switch on,GRU without Time Context
+108,142,5,Light:switch on,Other:switch on,GRU without Time Context
+126,123,5,NetworkAudio:mediaPlayback play,NetworkAudio:audioVolume setVolume,GRU without Time Context
+108,90,5,Light:switch on,GarageDoor:switch on,GRU without Time Context
+90,89,5,GarageDoor:switch on,GarageDoor:switch off,GRU without Time Context
+141,133,5,Other:switch off,None:location,GRU without Time Context
+209,24,5,SmartLock:switch on,AirPurifier:switch off,GRU without Time Context
+131,246,5,NetworkAudio:switch off,Television:switch on,GRU without Time Context
+102,141,5,Light:refresh refresh,Other:switch off,GRU without Time Context
+245,80,5,Television:switch off,Fan:switch off,GRU without Time Context
+108,80,5,Light:switch on,Fan:switch off,GRU without Time Context
+108,209,5,Light:switch on,SmartLock:switch on,GRU without Time Context
+181,180,5,RobotCleaner:setRobotCleanerMovement cleaning,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context
+38,229,5,Camera:notification,Switch:switch off,GRU without Time Context
+48,47,5,Computer:switch on,Computer:switch off,GRU without Time Context
+181,38,4,RobotCleaner:setRobotCleanerMovement cleaning,Camera:notification,GRU without Time Context
+83,84,4,GarageDoor:doorControl close,GarageDoor:doorControl open,GRU without Time Context
+180,215,4,RobotCleaner:setRobotCleanerMovement charging,SmartPlug:switch on,GRU without Time Context
+90,209,4,GarageDoor:switch on,SmartLock:switch on,GRU without Time Context
+133,132,4,None:location,NetworkAudio:switch on,GRU without Time Context
+229,38,4,Switch:switch off,Camera:notification,GRU without Time Context
+245,248,4,Television:switch off,Television:volumeDown,GRU without Time Context
+107,81,4,Light:switch off,Fan:switch on,GRU without Time Context
+108,208,4,Light:switch on,SmartLock:switch off,GRU without Time Context
+246,141,4,Television:switch on,Other:switch off,GRU without Time Context
+107,103,4,Light:switch off,Light:setColor,GRU without Time Context
+38,70,4,Camera:notification,Dryer:switch on,GRU without Time Context
+38,181,4,Camera:notification,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+63,181,4,Dryer:notification,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+83,108,4,GarageDoor:doorControl close,Light:switch on,GRU without Time Context
+181,229,4,RobotCleaner:setRobotCleanerMovement cleaning,Switch:switch off,GRU without Time Context
+142,102,4,Other:switch on,Light:refresh refresh,GRU without Time Context
+107,83,4,Light:switch off,GarageDoor:doorControl close,GRU without Time Context
+5,10,4,AirConditioner:setAirConditionerMode,AirConditioner:switch off,GRU without Time Context
+24,122,4,AirPurifier:switch off,NetworkAudio:audioMute mute,GRU without Time Context
+84,88,4,GarageDoor:doorControl open,GarageDoor:refresh refresh,GRU without Time Context
+236,105,4,Television:refresh refresh,Light:setLevel,GRU without Time Context
+103,105,4,Light:setColor,Light:setLevel,GRU without Time Context
+108,11,4,Light:switch on,AirConditioner:switch on,GRU without Time Context
+10,107,4,AirConditioner:switch off,Light:switch off,GRU without Time Context
+180,122,4,RobotCleaner:setRobotCleanerMovement charging,NetworkAudio:audioMute mute,GRU without Time Context
+102,246,4,Light:refresh refresh,Television:switch on,GRU without Time Context
+108,81,4,Light:switch on,Fan:switch on,GRU without Time Context
+14,16,4,AirPurifier:notification,AirPurifier:refresh refresh,GRU without Time Context
+122,38,4,NetworkAudio:audioMute mute,Camera:notification,GRU without Time Context
+107,11,4,Light:switch off,AirConditioner:switch on,GRU without Time Context
+245,132,4,Television:switch off,NetworkAudio:switch on,GRU without Time Context
+107,214,4,Light:switch off,SmartPlug:switch off,GRU without Time Context
+240,107,3,Television:setChannel,Light:switch off,GRU without Time Context
+70,181,3,Dryer:switch on,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+230,229,3,Switch:switch on,Switch:switch off,GRU without Time Context
+245,81,3,Television:switch off,Fan:switch on,GRU without Time Context
+256,108,3,Thermostat:switch off,Light:switch on,GRU without Time Context
+246,133,3,Television:switch on,None:location,GRU without Time Context
+141,245,3,Other:switch off,Television:switch off,GRU without Time Context
+103,102,3,Light:setColor,Light:refresh refresh,GRU without Time Context
+47,48,3,Computer:switch off,Computer:switch on,GRU without Time Context
+63,14,3,Dryer:notification,AirPurifier:notification,GRU without Time Context
+11,25,3,AirConditioner:switch on,AirPurifier:switch on,GRU without Time Context
+102,11,3,Light:refresh refresh,AirConditioner:switch on,GRU without Time Context
+241,246,3,Television:setInputSource,Television:switch on,GRU without Time Context
+107,142,3,Light:switch off,Other:switch on,GRU without Time Context
+107,130,3,Light:switch off,NetworkAudio:refresh refresh,GRU without Time Context
+215,122,3,SmartPlug:switch on,NetworkAudio:audioMute mute,GRU without Time Context
+108,141,3,Light:switch on,Other:switch off,GRU without Time Context
+14,24,3,AirPurifier:notification,AirPurifier:switch off,GRU without Time Context
+126,102,3,NetworkAudio:mediaPlayback play,Light:refresh refresh,GRU without Time Context
+245,102,3,Television:switch off,Light:refresh refresh,GRU without Time Context
+123,236,3,NetworkAudio:audioVolume setVolume,Television:refresh refresh,GRU without Time Context
+133,236,3,None:location,Television:refresh refresh,GRU without Time Context
+131,122,3,NetworkAudio:switch off,NetworkAudio:audioMute mute,GRU without Time Context
+214,107,3,SmartPlug:switch off,Light:switch off,GRU without Time Context
+80,83,3,Fan:switch off,GarageDoor:doorControl close,GRU without Time Context
+10,5,3,AirConditioner:switch off,AirConditioner:setAirConditionerMode,GRU without Time Context
+132,245,3,NetworkAudio:switch on,Television:switch off,GRU without Time Context
+229,108,3,Switch:switch off,Light:switch on,GRU without Time Context
+16,63,3,AirPurifier:refresh refresh,Dryer:notification,GRU without Time Context
+132,133,3,NetworkAudio:switch on,None:location,GRU without Time Context
+24,229,3,AirPurifier:switch off,Switch:switch off,GRU without Time Context
+70,180,3,Dryer:switch on,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context
+11,5,3,AirConditioner:switch on,AirConditioner:setAirConditionerMode,GRU without Time Context
+230,107,3,Switch:switch on,Light:switch off,GRU without Time Context
+241,240,3,Television:setInputSource,Television:setChannel,GRU without Time Context
+236,138,3,Television:refresh refresh,Other:refresh refresh,GRU without Time Context
+162,14,3,Refrigerator:setCoolTemperature,AirPurifier:notification,GRU without Time Context
+133,245,3,None:location,Television:switch off,GRU without Time Context
+246,80,3,Television:switch on,Fan:switch off,GRU without Time Context
+10,25,3,AirConditioner:switch off,AirPurifier:switch on,GRU without Time Context
+105,103,3,Light:setLevel,Light:setColor,GRU without Time Context
+108,132,3,Light:switch on,NetworkAudio:switch on,GRU without Time Context
+246,132,3,Television:switch on,NetworkAudio:switch on,GRU without Time Context
+215,70,3,SmartPlug:switch on,Dryer:switch on,GRU without Time Context
+133,142,3,None:location,Other:switch on,GRU without Time Context
+38,122,3,Camera:notification,NetworkAudio:audioMute mute,GRU without Time Context
+16,14,3,AirPurifier:refresh refresh,AirPurifier:notification,GRU without Time Context
+107,98,3,Light:switch off,Humidifier:switch on,GRU without Time Context
+257,107,3,Thermostat:switch on,Light:switch off,GRU without Time Context
+81,245,3,Fan:switch on,Television:switch off,GRU without Time Context
+105,141,3,Light:setLevel,Other:switch off,GRU without Time Context
+233,248,3,Television:audioMute unmute,Television:volumeDown,GRU without Time Context
+114,133,3,Microwave:switch off,None:location,GRU without Time Context
+232,236,3,Television:audioMute mute,Television:refresh refresh,GRU without Time Context
+245,11,3,Television:switch off,AirConditioner:switch on,GRU without Time Context
+5,11,2,AirConditioner:setAirConditionerMode,AirConditioner:switch on,GRU without Time Context
+63,16,2,Dryer:notification,AirPurifier:refresh refresh,GRU without Time Context
+126,236,2,NetworkAudio:mediaPlayback play,Television:refresh refresh,GRU without Time Context
+208,108,2,SmartLock:switch off,Light:switch on,GRU without Time Context
+245,142,2,Television:switch off,Other:switch on,GRU without Time Context
+122,16,2,NetworkAudio:audioMute mute,AirPurifier:refresh refresh,GRU without Time Context
+108,105,2,Light:switch on,Light:setLevel,GRU without Time Context
+6,141,2,AirConditioner:setCoolingSetpoint,Other:switch off,GRU without Time Context
+105,102,2,Light:setLevel,Light:refresh refresh,GRU without Time Context
+142,245,2,Other:switch on,Television:switch off,GRU without Time Context
+236,58,2,Television:refresh refresh,Dishwasher:setStop,GRU without Time Context
+180,245,2,RobotCleaner:setRobotCleanerMovement charging,Television:switch off,GRU without Time Context
+122,24,2,NetworkAudio:audioMute mute,AirPurifier:switch off,GRU without Time Context
+132,108,2,NetworkAudio:switch on,Light:switch on,GRU without Time Context
+236,229,2,Television:refresh refresh,Switch:switch off,GRU without Time Context
+123,102,2,NetworkAudio:audioVolume setVolume,Light:refresh refresh,GRU without Time Context
+243,236,2,Television:setSoundMode,Television:refresh refresh,GRU without Time Context
+24,209,2,AirPurifier:switch off,SmartLock:switch on,GRU without Time Context
+245,181,2,Television:switch off,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+123,132,2,NetworkAudio:audioVolume setVolume,NetworkAudio:switch on,GRU without Time Context
+239,245,2,Television:setAmbientOn,Television:switch off,GRU without Time Context
+77,81,2,Fan:refresh refresh,Fan:switch on,GRU without Time Context
+246,215,2,Television:switch on,SmartPlug:switch on,GRU without Time Context
+131,133,2,NetworkAudio:switch off,None:location,GRU without Time Context
+245,141,2,Television:switch off,Other:switch off,GRU without Time Context
+48,10,2,Computer:switch on,AirConditioner:switch off,GRU without Time Context
+246,90,2,Television:switch on,GarageDoor:switch on,GRU without Time Context
+208,107,2,SmartLock:switch off,Light:switch off,GRU without Time Context
+56,59,2,Dishwasher:refresh refresh,Dishwasher:start,GRU without Time Context
+108,256,2,Light:switch on,Thermostat:switch off,GRU without Time Context
+181,63,2,RobotCleaner:setRobotCleanerMovement cleaning,Dryer:notification,GRU without Time Context
+24,63,2,AirPurifier:switch off,Dryer:notification,GRU without Time Context
+142,246,2,Other:switch on,Television:switch on,GRU without Time Context
+3,10,2,AirConditioner:refresh refresh,AirConditioner:switch off,GRU without Time Context
+223,229,2,Switch:refresh refresh,Switch:switch off,GRU without Time Context
+59,98,2,Dishwasher:start,Humidifier:switch on,GRU without Time Context
+107,257,2,Light:switch off,Thermostat:switch on,GRU without Time Context
+246,209,2,Television:switch on,SmartLock:switch on,GRU without Time Context
+245,214,2,Television:switch off,SmartPlug:switch off,GRU without Time Context
+162,70,2,Refrigerator:setCoolTemperature,Dryer:switch on,GRU without Time Context
+138,107,2,Other:refresh refresh,Light:switch off,GRU without Time Context
+47,246,2,Computer:switch off,Television:switch on,GRU without Time Context
+107,208,2,Light:switch off,SmartLock:switch off,GRU without Time Context
+81,142,2,Fan:switch on,Other:switch on,GRU without Time Context
+248,133,2,Television:volumeDown,None:location,GRU without Time Context
+43,16,2,ClothingCareMachine:dryerOperatingState setMachineState run,AirPurifier:refresh refresh,GRU without Time Context
+133,233,2,None:location,Television:audioMute unmute,GRU without Time Context
+214,215,2,SmartPlug:switch off,SmartPlug:switch on,GRU without Time Context
+102,123,2,Light:refresh refresh,NetworkAudio:audioVolume setVolume,GRU without Time Context
+141,102,2,Other:switch off,Light:refresh refresh,GRU without Time Context
+205,107,2,SmartLock:lock lock,Light:switch off,GRU without Time Context
+215,24,2,SmartPlug:switch on,AirPurifier:switch off,GRU without Time Context
+48,108,2,Computer:switch on,Light:switch on,GRU without Time Context
+246,59,2,Television:switch on,Dishwasher:start,GRU without Time Context
+209,108,2,SmartLock:switch on,Light:switch on,GRU without Time Context
+245,233,2,Television:switch off,Television:audioMute unmute,GRU without Time Context
+83,90,2,GarageDoor:doorControl close,GarageDoor:switch on,GRU without Time Context
+245,32,2,Television:switch off,Blind:windowShade close,GRU without Time Context
+122,246,2,NetworkAudio:audioMute mute,Television:switch on,GRU without Time Context
+83,107,2,GarageDoor:doorControl close,Light:switch off,GRU without Time Context
+229,180,2,Switch:switch off,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context
+207,108,2,SmartLock:refresh refresh,Light:switch on,GRU without Time Context
+229,102,2,Switch:switch off,Light:refresh refresh,GRU without Time Context
+246,102,2,Television:switch on,Light:refresh refresh,GRU without Time Context
+133,123,2,None:location,NetworkAudio:audioVolume setVolume,GRU without Time Context
+3,245,2,AirConditioner:refresh refresh,Television:switch off,GRU without Time Context
+11,24,2,AirConditioner:switch on,AirPurifier:switch off,GRU without Time Context
+142,209,2,Other:switch on,SmartLock:switch on,GRU without Time Context
+215,16,2,SmartPlug:switch on,AirPurifier:refresh refresh,GRU without Time Context
+39,246,2,Camera:refresh refresh,Television:switch on,GRU without Time Context
+6,107,2,AirConditioner:setCoolingSetpoint,Light:switch off,GRU without Time Context
+207,245,2,SmartLock:refresh refresh,Television:switch off,GRU without Time Context
+11,236,2,AirConditioner:switch on,Television:refresh refresh,GRU without Time Context
+246,131,2,Television:switch on,NetworkAudio:switch off,GRU without Time Context
+157,102,2,Refrigerator:refresh refresh,Light:refresh refresh,GRU without Time Context
+80,11,2,Fan:switch off,AirConditioner:switch on,GRU without Time Context
+90,107,2,GarageDoor:switch on,Light:switch off,GRU without Time Context
+24,70,2,AirPurifier:switch off,Dryer:switch on,GRU without Time Context
+108,83,2,Light:switch on,GarageDoor:doorControl close,GRU without Time Context
+98,102,2,Humidifier:switch on,Light:refresh refresh,GRU without Time Context
+106,107,2,Light:setLightingMode,Light:switch off,GRU without Time Context
+24,215,2,AirPurifier:switch off,SmartPlug:switch on,GRU without Time Context
+14,229,2,AirPurifier:notification,Switch:switch off,GRU without Time Context
+245,83,2,Television:switch off,GarageDoor:doorControl close,GRU without Time Context
+70,122,2,Dryer:switch on,NetworkAudio:audioMute mute,GRU without Time Context
+107,207,2,Light:switch off,SmartLock:refresh refresh,GRU without Time Context
+141,214,2,Other:switch off,SmartPlug:switch off,GRU without Time Context
+245,123,2,Television:switch off,NetworkAudio:audioVolume setVolume,GRU without Time Context
+215,38,2,SmartPlug:switch on,Camera:notification,GRU without Time Context
+130,246,2,NetworkAudio:refresh refresh,Television:switch on,GRU without Time Context
+131,108,2,NetworkAudio:switch off,Light:switch on,GRU without Time Context
+131,132,2,NetworkAudio:switch off,NetworkAudio:switch on,GRU without Time Context
+58,14,2,Dishwasher:setStop,AirPurifier:notification,GRU without Time Context
+115,133,2,Microwave:switch on,None:location,GRU without Time Context
+107,229,2,Light:switch off,Switch:switch off,GRU without Time Context
+204,107,2,SmartLock:alarm off,Light:switch off,GRU without Time Context
+25,245,2,AirPurifier:switch on,Television:switch off,GRU without Time Context
+122,245,2,NetworkAudio:audioMute mute,Television:switch off,GRU without Time Context
+10,245,2,AirConditioner:switch off,Television:switch off,GRU without Time Context
+246,123,2,Television:switch on,NetworkAudio:audioVolume setVolume,GRU without Time Context
+123,246,2,NetworkAudio:audioVolume setVolume,Television:switch on,GRU without Time Context
+207,209,2,SmartLock:refresh refresh,SmartLock:switch on,GRU without Time Context
+151,48,2,Projector:switch off,Computer:switch on,GRU without Time Context
+11,98,2,AirConditioner:switch on,Humidifier:switch on,GRU without Time Context
+107,205,2,Light:switch off,SmartLock:lock lock,GRU without Time Context
+205,209,2,SmartLock:lock lock,SmartLock:switch on,GRU without Time Context
+181,14,2,RobotCleaner:setRobotCleanerMovement cleaning,AirPurifier:notification,GRU without Time Context
+248,241,2,Television:volumeDown,Television:setInputSource,GRU without Time Context
+246,122,2,Television:switch on,NetworkAudio:audioMute mute,GRU without Time Context
+107,132,2,Light:switch off,NetworkAudio:switch on,GRU without Time Context
+236,32,2,Television:refresh refresh,Blind:windowShade close,GRU without Time Context
+14,181,2,AirPurifier:notification,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+246,242,2,Television:switch on,Television:setPictureMode,GRU without Time Context
+81,133,2,Fan:switch on,None:location,GRU without Time Context
+162,24,2,Refrigerator:setCoolTemperature,AirPurifier:switch off,GRU without Time Context
+90,108,2,GarageDoor:switch on,Light:switch on,GRU without Time Context
+39,207,2,Camera:refresh refresh,SmartLock:refresh refresh,GRU without Time Context
+229,122,2,Switch:switch off,NetworkAudio:audioMute mute,GRU without Time Context
+142,132,2,Other:switch on,NetworkAudio:switch on,GRU without Time Context
+63,70,2,Dryer:notification,Dryer:switch on,GRU without Time Context
+205,83,2,SmartLock:lock lock,GarageDoor:doorControl close,GRU without Time Context
+246,10,2,Television:switch on,AirConditioner:switch off,GRU without Time Context
+130,131,1,NetworkAudio:refresh refresh,NetworkAudio:switch off,GRU without Time Context
+123,133,1,NetworkAudio:audioVolume setVolume,None:location,GRU without Time Context
+16,229,1,AirPurifier:refresh refresh,Switch:switch off,GRU without Time Context
+24,14,1,AirPurifier:switch off,AirPurifier:notification,GRU without Time Context
+230,137,1,Switch:switch on,Other:notification,GRU without Time Context
+204,207,1,SmartLock:alarm off,SmartLock:refresh refresh,GRU without Time Context
+142,10,1,Other:switch on,AirConditioner:switch off,GRU without Time Context
+81,102,1,Fan:switch on,Light:refresh refresh,GRU without Time Context
+80,142,1,Fan:switch off,Other:switch on,GRU without Time Context
+245,14,1,Television:switch off,AirPurifier:notification,GRU without Time Context
+138,142,1,Other:refresh refresh,Other:switch on,GRU without Time Context
+58,126,1,Dishwasher:setStop,NetworkAudio:mediaPlayback play,GRU without Time Context
+131,141,1,NetworkAudio:switch off,Other:switch off,GRU without Time Context
+138,236,1,Other:refresh refresh,Television:refresh refresh,GRU without Time Context
+236,80,1,Television:refresh refresh,Fan:switch off,GRU without Time Context
+250,257,1,Thermostat:refresh refresh,Thermostat:switch on,GRU without Time Context
+47,107,1,Computer:switch off,Light:switch off,GRU without Time Context
+11,209,1,AirConditioner:switch on,SmartLock:switch on,GRU without Time Context
+83,81,1,GarageDoor:doorControl close,Fan:switch on,GRU without Time Context
+84,90,1,GarageDoor:doorControl open,GarageDoor:switch on,GRU without Time Context
+103,245,1,Light:setColor,Television:switch off,GRU without Time Context
+230,102,1,Switch:switch on,Light:refresh refresh,GRU without Time Context
+80,60,1,Fan:switch off,Dryer:dryerOperatingState setMachineState pause,GRU without Time Context
+16,38,1,AirPurifier:refresh refresh,Camera:notification,GRU without Time Context
+181,70,1,RobotCleaner:setRobotCleanerMovement cleaning,Dryer:switch on,GRU without Time Context
+245,215,1,Television:switch off,SmartPlug:switch on,GRU without Time Context
+182,188,1,RobotCleaner:setRobotCleanerMovement homing,RobotCleaner:setting,GRU without Time Context
+180,14,1,RobotCleaner:setRobotCleanerMovement charging,AirPurifier:notification,GRU without Time Context
+107,209,1,Light:switch off,SmartLock:switch on,GRU without Time Context
+102,70,1,Light:refresh refresh,Dryer:switch on,GRU without Time Context
+133,114,1,None:location,Microwave:switch off,GRU without Time Context
+245,24,1,Television:switch off,AirPurifier:switch off,GRU without Time Context
+141,236,1,Other:switch off,Television:refresh refresh,GRU without Time Context
+102,16,1,Light:refresh refresh,AirPurifier:refresh refresh,GRU without Time Context
+236,230,1,Television:refresh refresh,Switch:switch on,GRU without Time Context
+233,229,1,Television:audioMute unmute,Switch:switch off,GRU without Time Context
+102,142,1,Light:refresh refresh,Other:switch on,GRU without Time Context
+137,236,1,Other:notification,Television:refresh refresh,GRU without Time Context
+250,256,1,Thermostat:refresh refresh,Thermostat:switch off,GRU without Time Context
+59,133,1,Dishwasher:start,None:location,GRU without Time Context
+126,16,1,NetworkAudio:mediaPlayback play,AirPurifier:refresh refresh,GRU without Time Context
+43,38,1,ClothingCareMachine:dryerOperatingState setMachineState run,Camera:notification,GRU without Time Context
+132,131,1,NetworkAudio:switch on,NetworkAudio:switch off,GRU without Time Context
+58,236,1,Dishwasher:setStop,Television:refresh refresh,GRU without Time Context
+88,83,1,GarageDoor:refresh refresh,GarageDoor:doorControl close,GRU without Time Context
+77,108,1,Fan:refresh refresh,Light:switch on,GRU without Time Context
+142,114,1,Other:switch on,Microwave:switch off,GRU without Time Context
+162,181,1,Refrigerator:setCoolTemperature,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+204,27,1,SmartLock:alarm off,Blind:refresh refresh,GRU without Time Context
+181,236,1,RobotCleaner:setRobotCleanerMovement cleaning,Television:refresh refresh,GRU without Time Context
+236,141,1,Television:refresh refresh,Other:switch off,GRU without Time Context
+174,137,1,RobotCleaner:notification,Other:notification,GRU without Time Context
+2,130,1,AirConditioner:notification,NetworkAudio:refresh refresh,GRU without Time Context
+131,245,1,NetworkAudio:switch off,Television:switch off,GRU without Time Context
+245,207,1,Television:switch off,SmartLock:refresh refresh,GRU without Time Context
+181,246,1,RobotCleaner:setRobotCleanerMovement cleaning,Television:switch on,GRU without Time Context
+122,162,1,NetworkAudio:audioMute mute,Refrigerator:setCoolTemperature,GRU without Time Context
+105,133,1,Light:setLevel,None:location,GRU without Time Context
+46,107,1,Computer:refresh refresh,Light:switch off,GRU without Time Context
+245,230,1,Television:switch off,Switch:switch on,GRU without Time Context
+246,130,1,Television:switch on,NetworkAudio:refresh refresh,GRU without Time Context
+84,107,1,GarageDoor:doorControl open,Light:switch off,GRU without Time Context
+123,63,1,NetworkAudio:audioVolume setVolume,Dryer:notification,GRU without Time Context
+246,24,1,Television:switch on,AirPurifier:switch off,GRU without Time Context
+43,63,1,ClothingCareMachine:dryerOperatingState setMachineState run,Dryer:notification,GRU without Time Context
+24,11,1,AirPurifier:switch off,AirConditioner:switch on,GRU without Time Context
+208,90,1,SmartLock:switch off,GarageDoor:switch on,GRU without Time Context
+2,10,1,AirConditioner:notification,AirConditioner:switch off,GRU without Time Context
+229,133,1,Switch:switch off,None:location,GRU without Time Context
+102,181,1,Light:refresh refresh,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+106,108,1,Light:setLightingMode,Light:switch on,GRU without Time Context
+245,126,1,Television:switch off,NetworkAudio:mediaPlayback play,GRU without Time Context
+84,229,1,GarageDoor:doorControl open,Switch:switch off,GRU without Time Context
+5,107,1,AirConditioner:setAirConditionerMode,Light:switch off,GRU without Time Context
+215,233,1,SmartPlug:switch on,Television:audioMute unmute,GRU without Time Context
+215,102,1,SmartPlug:switch on,Light:refresh refresh,GRU without Time Context
+180,162,1,RobotCleaner:setRobotCleanerMovement charging,Refrigerator:setCoolTemperature,GRU without Time Context
+245,157,1,Television:switch off,Refrigerator:refresh refresh,GRU without Time Context
+38,102,1,Camera:notification,Light:refresh refresh,GRU without Time Context
+102,80,1,Light:refresh refresh,Fan:switch off,GRU without Time Context
+108,98,1,Light:switch on,Humidifier:switch on,GRU without Time Context
+84,240,1,GarageDoor:doorControl open,Television:setChannel,GRU without Time Context
+208,209,1,SmartLock:switch off,SmartLock:switch on,GRU without Time Context
+181,240,1,RobotCleaner:setRobotCleanerMovement cleaning,Television:setChannel,GRU without Time Context
+180,133,1,RobotCleaner:setRobotCleanerMovement charging,None:location,GRU without Time Context
+245,122,1,Television:switch off,NetworkAudio:audioMute mute,GRU without Time Context
+16,245,1,AirPurifier:refresh refresh,Television:switch off,GRU without Time Context
+58,102,1,Dishwasher:setStop,Light:refresh refresh,GRU without Time Context
+43,123,1,ClothingCareMachine:dryerOperatingState setMachineState run,NetworkAudio:audioVolume setVolume,GRU without Time Context
+102,180,1,Light:refresh refresh,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context
+84,230,1,GarageDoor:doorControl open,Switch:switch on,GRU without Time Context
+105,245,1,Light:setLevel,Television:switch off,GRU without Time Context
+47,245,1,Computer:switch off,Television:switch off,GRU without Time Context
+14,38,1,AirPurifier:notification,Camera:notification,GRU without Time Context
+24,47,1,AirPurifier:switch off,Computer:switch off,GRU without Time Context
+122,215,1,NetworkAudio:audioMute mute,SmartPlug:switch on,GRU without Time Context
+108,130,1,Light:switch on,NetworkAudio:refresh refresh,GRU without Time Context
+181,16,1,RobotCleaner:setRobotCleanerMovement cleaning,AirPurifier:refresh refresh,GRU without Time Context
+209,257,1,SmartLock:switch on,Thermostat:switch on,GRU without Time Context
+102,77,1,Light:refresh refresh,Fan:refresh refresh,GRU without Time Context
+245,209,1,Television:switch off,SmartLock:switch on,GRU without Time Context
+5,246,1,AirConditioner:setAirConditionerMode,Television:switch on,GRU without Time Context
+256,11,1,Thermostat:switch off,AirConditioner:switch on,GRU without Time Context
+80,133,1,Fan:switch off,None:location,GRU without Time Context
+81,84,1,Fan:switch on,GarageDoor:doorControl open,GRU without Time Context
+73,245,1,Elevator:refresh refresh,Television:switch off,GRU without Time Context
+256,80,1,Thermostat:switch off,Fan:switch off,GRU without Time Context
+162,229,1,Refrigerator:setCoolTemperature,Switch:switch off,GRU without Time Context
+89,83,1,GarageDoor:switch off,GarageDoor:doorControl close,GRU without Time Context
+108,137,1,Light:switch on,Other:notification,GRU without Time Context
+179,181,1,RobotCleaner:setRobotCleanerCleaningMode stop,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+246,208,1,Television:switch on,SmartLock:switch off,GRU without Time Context
+240,233,1,Television:setChannel,Television:audioMute unmute,GRU without Time Context
+48,133,1,Computer:switch on,None:location,GRU without Time Context
+58,181,1,Dishwasher:setStop,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+3,11,1,AirConditioner:refresh refresh,AirConditioner:switch on,GRU without Time Context
+240,133,1,Television:setChannel,None:location,GRU without Time Context
+97,98,1,Humidifier:switch off,Humidifier:switch on,GRU without Time Context
+108,48,1,Light:switch on,Computer:switch on,GRU without Time Context
+24,10,1,AirPurifier:switch off,AirConditioner:switch off,GRU without Time Context
+157,245,1,Refrigerator:refresh refresh,Television:switch off,GRU without Time Context
+236,242,1,Television:refresh refresh,Television:setPictureMode,GRU without Time Context
+63,215,1,Dryer:notification,SmartPlug:switch on,GRU without Time Context
+215,107,1,SmartPlug:switch on,Light:switch off,GRU without Time Context
+48,24,1,Computer:switch on,AirPurifier:switch off,GRU without Time Context
+130,245,1,NetworkAudio:refresh refresh,Television:switch off,GRU without Time Context
+107,215,1,Light:switch off,SmartPlug:switch on,GRU without Time Context
+229,24,1,Switch:switch off,AirPurifier:switch off,GRU without Time Context
+207,230,1,SmartLock:refresh refresh,Switch:switch on,GRU without Time Context
+58,229,1,Dishwasher:setStop,Switch:switch off,GRU without Time Context
+179,236,1,RobotCleaner:setRobotCleanerCleaningMode stop,Television:refresh refresh,GRU without Time Context
+214,141,1,SmartPlug:switch off,Other:switch off,GRU without Time Context
+83,89,1,GarageDoor:doorControl close,GarageDoor:switch off,GRU without Time Context
+70,63,1,Dryer:switch on,Dryer:notification,GRU without Time Context
+162,16,1,Refrigerator:setCoolTemperature,AirPurifier:refresh refresh,GRU without Time Context
+240,63,1,Television:setChannel,Dryer:notification,GRU without Time Context
+205,108,1,SmartLock:lock lock,Light:switch on,GRU without Time Context
+81,230,1,Fan:switch on,Switch:switch on,GRU without Time Context
+27,107,1,Blind:refresh refresh,Light:switch off,GRU without Time Context
+80,77,1,Fan:switch off,Fan:refresh refresh,GRU without Time Context
+130,122,1,NetworkAudio:refresh refresh,NetworkAudio:audioMute mute,GRU without Time Context
+10,130,1,AirConditioner:switch off,NetworkAudio:refresh refresh,GRU without Time Context
+256,181,1,Thermostat:switch off,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+232,245,1,Television:audioMute mute,Television:switch off,GRU without Time Context
+98,97,1,Humidifier:switch on,Humidifier:switch off,GRU without Time Context
+257,108,1,Thermostat:switch on,Light:switch on,GRU without Time Context
+181,215,1,RobotCleaner:setRobotCleanerMovement cleaning,SmartPlug:switch on,GRU without Time Context
+38,98,1,Camera:notification,Humidifier:switch on,GRU without Time Context
+138,33,1,Other:refresh refresh,Blind:windowShade open,GRU without Time Context
+160,16,1,Refrigerator:samsungce.powerFreeze activate,AirPurifier:refresh refresh,GRU without Time Context
+167,107,1,Refrigerator:switch on,Light:switch off,GRU without Time Context
+180,24,1,RobotCleaner:setRobotCleanerMovement charging,AirPurifier:switch off,GRU without Time Context
+132,236,1,NetworkAudio:switch on,Television:refresh refresh,GRU without Time Context
+63,38,1,Dryer:notification,Camera:notification,GRU without Time Context
+215,230,1,SmartPlug:switch on,Switch:switch on,GRU without Time Context
+102,47,1,Light:refresh refresh,Computer:switch off,GRU without Time Context
+236,97,1,Television:refresh refresh,Humidifier:switch off,GRU without Time Context
+181,107,1,RobotCleaner:setRobotCleanerMovement cleaning,Light:switch off,GRU without Time Context
+11,32,1,AirConditioner:switch on,Blind:windowShade close,GRU without Time Context
+46,90,1,Computer:refresh refresh,GarageDoor:switch on,GRU without Time Context
+241,107,1,Television:setInputSource,Light:switch off,GRU without Time Context
+14,58,1,AirPurifier:notification,Dishwasher:setStop,GRU without Time Context
+123,43,1,NetworkAudio:audioVolume setVolume,ClothingCareMachine:dryerOperatingState setMachineState run,GRU without Time Context
+41,90,1,Camera:switch on,GarageDoor:switch on,GRU without Time Context
+123,245,1,NetworkAudio:audioVolume setVolume,Television:switch off,GRU without Time Context
+209,141,1,SmartLock:switch on,Other:switch off,GRU without Time Context
+240,108,1,Television:setChannel,Light:switch on,GRU without Time Context
+214,246,1,SmartPlug:switch off,Television:switch on,GRU without Time Context
+102,229,1,Light:refresh refresh,Switch:switch off,GRU without Time Context
+126,215,1,NetworkAudio:mediaPlayback play,SmartPlug:switch on,GRU without Time Context
+181,102,1,RobotCleaner:setRobotCleanerMovement cleaning,Light:refresh refresh,GRU without Time Context
+77,142,1,Fan:refresh refresh,Other:switch on,GRU without Time Context
+250,240,1,Thermostat:refresh refresh,Television:setChannel,GRU without Time Context
+108,33,1,Light:switch on,Blind:windowShade open,GRU without Time Context
+59,97,1,Dishwasher:start,Humidifier:switch off,GRU without Time Context
+236,10,1,Television:refresh refresh,AirConditioner:switch off,GRU without Time Context
+207,102,1,SmartLock:refresh refresh,Light:refresh refresh,GRU without Time Context
+236,130,1,Television:refresh refresh,NetworkAudio:refresh refresh,GRU without Time Context
+207,27,1,SmartLock:refresh refresh,Blind:refresh refresh,GRU without Time Context
+5,108,1,AirConditioner:setAirConditionerMode,Light:switch on,GRU without Time Context
+80,245,1,Fan:switch off,Television:switch off,GRU without Time Context
+14,3,1,AirPurifier:notification,AirConditioner:refresh refresh,GRU without Time Context
+108,229,1,Light:switch on,Switch:switch off,GRU without Time Context
+14,70,1,AirPurifier:notification,Dryer:switch on,GRU without Time Context
+25,10,1,AirPurifier:switch on,AirConditioner:switch off,GRU without Time Context
+24,245,1,AirPurifier:switch off,Television:switch off,GRU without Time Context
+16,215,1,AirPurifier:refresh refresh,SmartPlug:switch on,GRU without Time Context
+207,180,1,SmartLock:refresh refresh,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context
+141,105,1,Other:switch off,Light:setLevel,GRU without Time Context
+207,65,1,SmartLock:refresh refresh,Dryer:refresh refresh,GRU without Time Context
+27,108,1,Blind:refresh refresh,Light:switch on,GRU without Time Context
+240,248,1,Television:setChannel,Television:volumeDown,GRU without Time Context
+141,10,1,Other:switch off,AirConditioner:switch off,GRU without Time Context
+215,63,1,SmartPlug:switch on,Dryer:notification,GRU without Time Context
+38,14,1,Camera:notification,AirPurifier:notification,GRU without Time Context
+81,236,1,Fan:switch on,Television:refresh refresh,GRU without Time Context
+248,107,1,Television:volumeDown,Light:switch off,GRU without Time Context
+11,246,1,AirConditioner:switch on,Television:switch on,GRU without Time Context
+241,208,1,Television:setInputSource,SmartLock:switch off,GRU without Time Context
+167,133,1,Refrigerator:switch on,None:location,GRU without Time Context
+229,14,1,Switch:switch off,AirPurifier:notification,GRU without Time Context
+30,245,1,Blind:switch on,Television:switch off,GRU without Time Context
+38,16,1,Camera:notification,AirPurifier:refresh refresh,GRU without Time Context
+242,236,1,Television:setPictureMode,Television:refresh refresh,GRU without Time Context
+108,214,1,Light:switch on,SmartPlug:switch off,GRU without Time Context
+24,180,1,AirPurifier:switch off,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context
+45,47,1,Computer:notification,Computer:switch off,GRU without Time Context
+236,33,1,Television:refresh refresh,Blind:windowShade open,GRU without Time Context
+138,141,1,Other:refresh refresh,Other:switch off,GRU without Time Context
+130,230,1,NetworkAudio:refresh refresh,Switch:switch on,GRU without Time Context
+215,58,1,SmartPlug:switch on,Dishwasher:setStop,GRU without Time Context
+105,11,1,Light:setLevel,AirConditioner:switch on,GRU without Time Context
+204,205,1,SmartLock:alarm off,SmartLock:lock lock,GRU without Time Context
+130,133,1,NetworkAudio:refresh refresh,None:location,GRU without Time Context
+233,240,1,Television:audioMute unmute,Television:setChannel,GRU without Time Context
+133,131,1,None:location,NetworkAudio:switch off,GRU without Time Context
+24,152,1,AirPurifier:switch off,Projector:switch on,GRU without Time Context
+133,105,1,None:location,Light:setLevel,GRU without Time Context
+130,107,1,NetworkAudio:refresh refresh,Light:switch off,GRU without Time Context
+90,133,1,GarageDoor:switch on,None:location,GRU without Time Context
+162,58,1,Refrigerator:setCoolTemperature,Dishwasher:setStop,GRU without Time Context
+246,11,1,Television:switch on,AirConditioner:switch on,GRU without Time Context
+39,102,1,Camera:refresh refresh,Light:refresh refresh,GRU without Time Context
+158,236,1,Refrigerator:samsungce.powerCool activate,Television:refresh refresh,GRU without Time Context
+29,141,1,Blind:switch off,Other:switch off,GRU without Time Context
+102,14,1,Light:refresh refresh,AirPurifier:notification,GRU without Time Context
+138,230,1,Other:refresh refresh,Switch:switch on,GRU without Time Context
+108,204,1,Light:switch on,SmartLock:alarm off,GRU without Time Context
+204,236,1,SmartLock:alarm off,Television:refresh refresh,GRU without Time Context
+157,240,1,Refrigerator:refresh refresh,Television:setChannel,GRU without Time Context
+215,141,1,SmartPlug:switch on,Other:switch off,GRU without Time Context
+205,84,1,SmartLock:lock lock,GarageDoor:doorControl open,GRU without Time Context
+108,257,1,Light:switch on,Thermostat:switch on,GRU without Time Context
+246,229,1,Television:switch on,Switch:switch off,GRU without Time Context
+182,229,1,RobotCleaner:setRobotCleanerMovement homing,Switch:switch off,GRU without Time Context
+16,102,1,AirPurifier:refresh refresh,Light:refresh refresh,GRU without Time Context
+131,123,1,NetworkAudio:switch off,NetworkAudio:audioVolume setVolume,GRU without Time Context
+58,230,1,Dishwasher:setStop,Switch:switch on,GRU without Time Context
+246,248,1,Television:switch on,Television:volumeDown,GRU without Time Context
+236,157,1,Television:refresh refresh,Refrigerator:refresh refresh,GRU without Time Context
+108,205,1,Light:switch on,SmartLock:lock lock,GRU without Time Context
+240,38,1,Television:setChannel,Camera:notification,GRU without Time Context
+80,25,1,Fan:switch off,AirPurifier:switch on,GRU without Time Context
+108,230,1,Light:switch on,Switch:switch on,GRU without Time Context
+236,38,1,Television:refresh refresh,Camera:notification,GRU without Time Context
+141,131,1,Other:switch off,NetworkAudio:switch off,GRU without Time Context
+41,32,1,Camera:switch on,Blind:windowShade close,GRU without Time Context
+130,108,1,NetworkAudio:refresh refresh,Light:switch on,GRU without Time Context
+162,102,1,Refrigerator:setCoolTemperature,Light:refresh refresh,GRU without Time Context
+233,133,1,Television:audioMute unmute,None:location,GRU without Time Context
+105,10,1,Light:setLevel,AirConditioner:switch off,GRU without Time Context
+38,230,1,Camera:notification,Switch:switch on,GRU without Time Context
+207,32,1,SmartLock:refresh refresh,Blind:windowShade close,GRU without Time Context
+24,16,1,AirPurifier:switch off,AirPurifier:refresh refresh,GRU without Time Context
+137,102,1,Other:notification,Light:refresh refresh,GRU without Time Context
+108,241,1,Light:switch on,Television:setInputSource,GRU without Time Context
+158,230,1,Refrigerator:samsungce.powerCool activate,Switch:switch on,GRU without Time Context
+107,48,1,Light:switch off,Computer:switch on,GRU without Time Context
+103,133,1,Light:setColor,None:location,GRU without Time Context
+58,63,1,Dishwasher:setStop,Dryer:notification,GRU without Time Context
+10,48,1,AirConditioner:switch off,Computer:switch on,GRU without Time Context
+248,108,1,Television:volumeDown,Light:switch on,GRU without Time Context
+39,236,1,Camera:refresh refresh,Television:refresh refresh,GRU without Time Context
+122,14,1,NetworkAudio:audioMute mute,AirPurifier:notification,GRU without Time Context
+240,181,1,Television:setChannel,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context
+205,236,1,SmartLock:lock lock,Television:refresh refresh,GRU without Time Context
+65,11,1,Dryer:refresh refresh,AirConditioner:switch on,GRU without Time Context
+130,236,1,NetworkAudio:refresh refresh,Television:refresh refresh,GRU without Time Context
+132,107,1,NetworkAudio:switch on,Light:switch off,GRU without Time Context
+137,97,1,Other:notification,Humidifier:switch off,GRU without Time Context
+115,245,1,Microwave:switch on,Television:switch off,GRU without Time Context
+182,167,1,RobotCleaner:setRobotCleanerMovement homing,Refrigerator:switch on,GRU without Time Context
+248,90,1,Television:volumeDown,GarageDoor:switch on,GRU without Time Context
+246,142,1,Television:switch on,Other:switch on,GRU without Time Context
+102,205,1,Light:refresh refresh,SmartLock:lock lock,GRU without Time Context
+229,246,1,Switch:switch off,Television:switch on,GRU without Time Context
+61,65,1,Dryer:dryerOperatingState setMachineState run,Dryer:refresh refresh,GRU without Time Context
+107,90,1,Light:switch off,GarageDoor:switch on,GRU without Time Context
+147,151,1,Projector:custom.soundmode setSoundMode,Projector:switch off,GRU without Time Context
+126,240,1,NetworkAudio:mediaPlayback play,Television:setChannel,GRU without Time Context
+43,102,1,ClothingCareMachine:dryerOperatingState setMachineState run,Light:refresh refresh,GRU without Time Context
+166,246,1,Refrigerator:switch off,Television:switch on,GRU without Time Context
+181,182,1,RobotCleaner:setRobotCleanerMovement cleaning,RobotCleaner:setRobotCleanerMovement homing,GRU without Time Context
+25,246,1,AirPurifier:switch on,Television:switch on,GRU without Time Context
+70,16,1,Dryer:switch on,AirPurifier:refresh refresh,GRU without Time Context
+122,58,1,NetworkAudio:audioMute mute,Dishwasher:setStop,GRU without Time Context
+236,123,1,Television:refresh refresh,NetworkAudio:audioVolume setVolume,GRU without Time Context
+208,236,1,SmartLock:switch off,Television:refresh refresh,GRU without Time Context
+130,123,1,NetworkAudio:refresh refresh,NetworkAudio:audioVolume setVolume,GRU without Time Context
+138,245,1,Other:refresh refresh,Television:switch off,GRU without Time Context
+70,240,1,Dryer:switch on,Television:setChannel,GRU without Time Context
+236,65,1,Television:refresh refresh,Dryer:refresh refresh,GRU without Time Context
+130,157,1,NetworkAudio:refresh refresh,Refrigerator:refresh refresh,GRU without Time Context
+107,114,1,Light:switch off,Microwave:switch off,GRU without Time Context
+102,105,1,Light:refresh refresh,Light:setLevel,GRU without Time Context
+175,236,1,RobotCleaner:refresh refresh,Television:refresh refresh,GRU without Time Context
+81,11,1,Fan:switch on,AirConditioner:switch on,GRU without Time Context
+14,122,1,AirPurifier:notification,NetworkAudio:audioMute mute,GRU without Time Context
+104,107,1,Light:setColorTemperature,Light:switch off,GRU without Time Context
+81,246,1,Fan:switch on,Television:switch on,GRU without Time Context
+245,69,1,Television:switch off,Dryer:switch off,GRU without Time Context
+142,81,1,Other:switch on,Fan:switch on,GRU without Time Context
+209,214,1,SmartLock:switch on,SmartPlug:switch off,GRU without Time Context
+41,245,1,Camera:switch on,Television:switch off,GRU without Time Context
+17,47,1,AirPurifier:setAirPurifierMode,Computer:switch off,GRU without Time Context
+127,108,1,NetworkAudio:mediaPlayback stop,Light:switch on,GRU without Time Context
+141,81,1,Other:switch off,Fan:switch on,GRU without Time Context
+115,175,1,Microwave:switch on,RobotCleaner:refresh refresh,GRU without Time Context
+214,108,1,SmartPlug:switch off,Light:switch on,GRU without Time Context
+59,236,1,Dishwasher:start,Television:refresh refresh,GRU without Time Context
+209,208,1,SmartLock:switch on,SmartLock:switch off,GRU without Time Context
+126,24,1,NetworkAudio:mediaPlayback play,AirPurifier:switch off,GRU without Time Context
+122,130,1,NetworkAudio:audioMute mute,NetworkAudio:refresh refresh,GRU without Time Context
+81,205,1,Fan:switch on,SmartLock:lock lock,GRU without Time Context
+46,236,1,Computer:refresh refresh,Television:refresh refresh,GRU without Time Context
+136,141,1,Other:custom.soundmode setSoundMode,Other:switch off,GRU without Time Context
+122,102,1,NetworkAudio:audioMute mute,Light:refresh refresh,GRU without Time Context
+108,107,553,Light:switch on,Light:switch off,GRU with Time Context
+246,245,452,Television:switch on,Television:switch off,GRU with Time Context
+236,245,447,Television:refresh refresh,Television:switch off,GRU with Time Context
+245,246,388,Television:switch off,Television:switch on,GRU with Time Context
+245,236,363,Television:switch off,Television:refresh refresh,GRU with Time Context
+107,108,359,Light:switch off,Light:switch on,GRU with Time Context
+246,236,269,Television:switch on,Television:refresh refresh,GRU with Time Context
+236,246,215,Television:refresh refresh,Television:switch on,GRU with Time Context
+102,107,185,Light:refresh refresh,Light:switch off,GRU with Time Context
+245,107,68,Television:switch off,Light:switch off,GRU with Time Context
+240,245,61,Television:setChannel,Television:switch off,GRU with Time Context
+102,108,52,Light:refresh refresh,Light:switch on,GRU with Time Context
+248,236,52,Television:volumeDown,Television:refresh refresh,GRU with Time Context
+246,107,49,Television:switch on,Light:switch off,GRU with Time Context
+105,107,48,Light:setLevel,Light:switch off,GRU with Time Context
+245,108,47,Television:switch off,Light:switch on,GRU with Time Context
+248,245,39,Television:volumeDown,Television:switch off,GRU with Time Context
+108,245,37,Light:switch on,Television:switch off,GRU with Time Context
+240,236,37,Television:setChannel,Television:refresh refresh,GRU with Time Context
+107,245,36,Light:switch off,Television:switch off,GRU with Time Context
+248,233,33,Television:volumeDown,Television:audioMute unmute,GRU with Time Context
+10,11,31,AirConditioner:switch off,AirConditioner:switch on,GRU with Time Context
+246,108,29,Television:switch on,Light:switch on,GRU with Time Context
+236,107,29,Television:refresh refresh,Light:switch off,GRU with Time Context
+142,141,25,Other:switch on,Other:switch off,GRU with Time Context
+240,246,24,Television:setChannel,Television:switch on,GRU with Time Context
+236,108,24,Television:refresh refresh,Light:switch on,GRU with Time Context
+107,102,23,Light:switch off,Light:refresh refresh,GRU with Time Context
+103,107,23,Light:setColor,Light:switch off,GRU with Time Context
+241,236,21,Television:setInputSource,Television:refresh refresh,GRU with Time Context
+236,248,21,Television:refresh refresh,Television:volumeDown,GRU with Time Context
+107,133,20,Light:switch off,None:location,GRU with Time Context
+133,108,19,None:location,Light:switch on,GRU with Time Context
+133,107,18,None:location,Light:switch off,GRU with Time Context
+81,107,18,Fan:switch on,Light:switch off,GRU with Time Context
+122,180,17,NetworkAudio:audioMute mute,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+141,142,17,Other:switch off,Other:switch on,GRU with Time Context
+108,102,16,Light:switch on,Light:refresh refresh,GRU with Time Context
+84,83,15,GarageDoor:doorControl open,GarageDoor:doorControl close,GRU with Time Context
+81,80,15,Fan:switch on,Fan:switch off,GRU with Time Context
+81,108,15,Fan:switch on,Light:switch on,GRU with Time Context
+70,180,15,Dryer:switch on,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+236,240,15,Television:refresh refresh,Television:setChannel,GRU with Time Context
+246,240,14,Television:switch on,Television:setChannel,GRU with Time Context
+107,236,14,Light:switch off,Television:refresh refresh,GRU with Time Context
+11,10,13,AirConditioner:switch on,AirConditioner:switch off,GRU with Time Context
+107,246,13,Light:switch off,Television:switch on,GRU with Time Context
+215,180,13,SmartPlug:switch on,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+105,108,13,Light:setLevel,Light:switch on,GRU with Time Context
+108,236,12,Light:switch on,Television:refresh refresh,GRU with Time Context
+108,133,12,Light:switch on,None:location,GRU with Time Context
+245,240,12,Television:switch off,Television:setChannel,GRU with Time Context
+233,245,12,Television:audioMute unmute,Television:switch off,GRU with Time Context
+241,245,12,Television:setInputSource,Television:switch off,GRU with Time Context
+257,256,11,Thermostat:switch on,Thermostat:switch off,GRU with Time Context
+230,229,11,Switch:switch on,Switch:switch off,GRU with Time Context
+245,133,11,Television:switch off,None:location,GRU with Time Context
+107,141,11,Light:switch off,Other:switch off,GRU with Time Context
+248,246,11,Television:volumeDown,Television:switch on,GRU with Time Context
+102,245,11,Light:refresh refresh,Television:switch off,GRU with Time Context
+245,248,11,Television:switch off,Television:volumeDown,GRU with Time Context
+229,230,11,Switch:switch off,Switch:switch on,GRU with Time Context
+233,236,10,Television:audioMute unmute,Television:refresh refresh,GRU with Time Context
+107,80,10,Light:switch off,Fan:switch off,GRU with Time Context
+142,107,10,Other:switch on,Light:switch off,GRU with Time Context
+122,38,10,NetworkAudio:audioMute mute,Camera:notification,GRU with Time Context
+11,108,10,AirConditioner:switch on,Light:switch on,GRU with Time Context
+10,108,10,AirConditioner:switch off,Light:switch on,GRU with Time Context
+80,81,9,Fan:switch off,Fan:switch on,GRU with Time Context
+11,107,9,AirConditioner:switch on,Light:switch off,GRU with Time Context
+108,103,9,Light:switch on,Light:setColor,GRU with Time Context
+108,246,9,Light:switch on,Television:switch on,GRU with Time Context
+70,38,8,Dryer:switch on,Camera:notification,GRU with Time Context
+80,107,8,Fan:switch off,Light:switch off,GRU with Time Context
+229,122,8,Switch:switch off,NetworkAudio:audioMute mute,GRU with Time Context
+89,90,8,GarageDoor:switch off,GarageDoor:switch on,GRU with Time Context
+132,246,8,NetworkAudio:switch on,Television:switch on,GRU with Time Context
+107,103,8,Light:switch off,Light:setColor,GRU with Time Context
+215,214,8,SmartPlug:switch on,SmartPlug:switch off,GRU with Time Context
+102,133,8,Light:refresh refresh,None:location,GRU with Time Context
+233,248,8,Television:audioMute unmute,Television:volumeDown,GRU with Time Context
+215,181,7,SmartPlug:switch on,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+209,90,7,SmartLock:switch on,GarageDoor:switch on,GRU with Time Context
+207,107,7,SmartLock:refresh refresh,Light:switch off,GRU with Time Context
+107,11,7,Light:switch off,AirConditioner:switch on,GRU with Time Context
+102,236,7,Light:refresh refresh,Television:refresh refresh,GRU with Time Context
+142,133,7,Other:switch on,None:location,GRU with Time Context
+38,180,7,Camera:notification,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+90,209,7,GarageDoor:switch on,SmartLock:switch on,GRU with Time Context
+240,107,6,Television:setChannel,Light:switch off,GRU with Time Context
+47,48,6,Computer:switch off,Computer:switch on,GRU with Time Context
+80,108,6,Fan:switch off,Light:switch on,GRU with Time Context
+108,90,6,Light:switch on,GarageDoor:switch on,GRU with Time Context
+233,246,6,Television:audioMute unmute,Television:switch on,GRU with Time Context
+126,123,6,NetworkAudio:mediaPlayback play,NetworkAudio:audioVolume setVolume,GRU with Time Context
+256,257,6,Thermostat:switch off,Thermostat:switch on,GRU with Time Context
+122,229,6,NetworkAudio:audioMute mute,Switch:switch off,GRU with Time Context
+142,108,6,Other:switch on,Light:switch on,GRU with Time Context
+141,133,6,Other:switch off,None:location,GRU with Time Context
+133,245,6,None:location,Television:switch off,GRU with Time Context
+141,107,6,Other:switch off,Light:switch off,GRU with Time Context
+108,80,6,Light:switch on,Fan:switch off,GRU with Time Context
+10,107,6,AirConditioner:switch off,Light:switch off,GRU with Time Context
+24,180,6,AirPurifier:switch off,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+38,229,6,Camera:notification,Switch:switch off,GRU with Time Context
+180,38,6,RobotCleaner:setRobotCleanerMovement charging,Camera:notification,GRU with Time Context
+236,133,5,Television:refresh refresh,None:location,GRU with Time Context
+14,245,5,AirPurifier:notification,Television:switch off,GRU with Time Context
+103,108,5,Light:setColor,Light:switch on,GRU with Time Context
+133,246,5,None:location,Television:switch on,GRU with Time Context
+229,38,5,Switch:switch off,Camera:notification,GRU with Time Context
+246,133,5,Television:switch on,None:location,GRU with Time Context
+245,241,5,Television:switch off,Television:setInputSource,GRU with Time Context
+209,107,5,SmartLock:switch on,Light:switch off,GRU with Time Context
+215,229,5,SmartPlug:switch on,Switch:switch off,GRU with Time Context
+181,229,5,RobotCleaner:setRobotCleanerMovement cleaning,Switch:switch off,GRU with Time Context
+81,245,5,Fan:switch on,Television:switch off,GRU with Time Context
+108,142,5,Light:switch on,Other:switch on,GRU with Time Context
+90,89,5,GarageDoor:switch on,GarageDoor:switch off,GRU with Time Context
+108,209,5,Light:switch on,SmartLock:switch on,GRU with Time Context
+209,24,5,SmartLock:switch on,AirPurifier:switch off,GRU with Time Context
+229,180,5,Switch:switch off,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+133,141,5,None:location,Other:switch off,GRU with Time Context
+236,102,5,Television:refresh refresh,Light:refresh refresh,GRU with Time Context
+108,10,5,Light:switch on,AirConditioner:switch off,GRU with Time Context
+131,142,5,NetworkAudio:switch off,Other:switch on,GRU with Time Context
+245,11,5,Television:switch off,AirConditioner:switch on,GRU with Time Context
+181,180,5,RobotCleaner:setRobotCleanerMovement cleaning,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+107,214,5,Light:switch off,SmartPlug:switch off,GRU with Time Context
+70,229,4,Dryer:switch on,Switch:switch off,GRU with Time Context
+240,102,4,Television:setChannel,Light:refresh refresh,GRU with Time Context
+133,132,4,None:location,NetworkAudio:switch on,GRU with Time Context
+142,102,4,Other:switch on,Light:refresh refresh,GRU with Time Context
+180,229,4,RobotCleaner:setRobotCleanerMovement charging,Switch:switch off,GRU with Time Context
+80,83,4,Fan:switch off,GarageDoor:doorControl close,GRU with Time Context
+246,141,4,Television:switch on,Other:switch off,GRU with Time Context
+63,181,4,Dryer:notification,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+102,11,4,Light:refresh refresh,AirConditioner:switch on,GRU with Time Context
+14,24,4,AirPurifier:notification,AirPurifier:switch off,GRU with Time Context
+215,122,4,SmartPlug:switch on,NetworkAudio:audioMute mute,GRU with Time Context
+108,141,4,Light:switch on,Other:switch off,GRU with Time Context
+123,245,4,NetworkAudio:audioVolume setVolume,Television:switch off,GRU with Time Context
+107,83,4,Light:switch off,GarageDoor:doorControl close,GRU with Time Context
+214,215,4,SmartPlug:switch off,SmartPlug:switch on,GRU with Time Context
+236,233,4,Television:refresh refresh,Television:audioMute unmute,GRU with Time Context
+84,88,4,GarageDoor:doorControl open,GarageDoor:refresh refresh,GRU with Time Context
+236,105,4,Television:refresh refresh,Light:setLevel,GRU with Time Context
+215,38,4,SmartPlug:switch on,Camera:notification,GRU with Time Context
+131,132,4,NetworkAudio:switch off,NetworkAudio:switch on,GRU with Time Context
+107,81,4,Light:switch off,Fan:switch on,GRU with Time Context
+107,105,4,Light:switch off,Light:setLevel,GRU with Time Context
+10,5,4,AirConditioner:switch off,AirConditioner:setAirConditionerMode,GRU with Time Context
+102,141,4,Light:refresh refresh,Other:switch off,GRU with Time Context
+16,63,4,AirPurifier:refresh refresh,Dryer:notification,GRU with Time Context
+245,80,4,Television:switch off,Fan:switch off,GRU with Time Context
+11,5,4,AirConditioner:switch on,AirConditioner:setAirConditionerMode,GRU with Time Context
+246,123,4,Television:switch on,NetworkAudio:audioVolume setVolume,GRU with Time Context
+246,132,4,Television:switch on,NetworkAudio:switch on,GRU with Time Context
+108,81,4,Light:switch on,Fan:switch on,GRU with Time Context
+80,11,4,Fan:switch off,AirConditioner:switch on,GRU with Time Context
+16,14,4,AirPurifier:refresh refresh,AirPurifier:notification,GRU with Time Context
+141,214,4,Other:switch off,SmartPlug:switch off,GRU with Time Context
+245,132,4,Television:switch off,NetworkAudio:switch on,GRU with Time Context
+205,209,4,SmartLock:lock lock,SmartLock:switch on,GRU with Time Context
+6,141,3,AirConditioner:setCoolingSetpoint,Other:switch off,GRU with Time Context
+105,102,3,Light:setLevel,Light:refresh refresh,GRU with Time Context
+138,236,3,Other:refresh refresh,Television:refresh refresh,GRU with Time Context
+229,181,3,Switch:switch off,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+107,10,3,Light:switch off,AirConditioner:switch off,GRU with Time Context
+256,108,3,Thermostat:switch off,Light:switch on,GRU with Time Context
+245,141,3,Television:switch off,Other:switch off,GRU with Time Context
+246,90,3,Television:switch on,GarageDoor:switch on,GRU with Time Context
+38,122,3,Camera:notification,NetworkAudio:audioMute mute,GRU with Time Context
+108,256,3,Light:switch on,Thermostat:switch off,GRU with Time Context
+102,142,3,Light:refresh refresh,Other:switch on,GRU with Time Context
+24,63,3,AirPurifier:switch off,Dryer:notification,GRU with Time Context
+132,131,3,NetworkAudio:switch on,NetworkAudio:switch off,GRU with Time Context
+107,130,3,Light:switch off,NetworkAudio:refresh refresh,GRU with Time Context
+102,123,3,Light:refresh refresh,NetworkAudio:audioVolume setVolume,GRU with Time Context
+141,102,3,Other:switch off,Light:refresh refresh,GRU with Time Context
+214,246,3,SmartPlug:switch off,Television:switch on,GRU with Time Context
+83,90,3,GarageDoor:doorControl close,GarageDoor:switch on,GRU with Time Context
+229,70,3,Switch:switch off,Dryer:switch on,GRU with Time Context
+245,123,3,Television:switch off,NetworkAudio:audioVolume setVolume,GRU with Time Context
+107,132,3,Light:switch off,NetworkAudio:switch on,GRU with Time Context
+10,24,3,AirConditioner:switch off,AirPurifier:switch off,GRU with Time Context
+229,108,3,Switch:switch off,Light:switch on,GRU with Time Context
+108,11,3,Light:switch on,AirConditioner:switch on,GRU with Time Context
+132,133,3,NetworkAudio:switch on,None:location,GRU with Time Context
+230,107,3,Switch:switch on,Light:switch off,GRU with Time Context
+246,142,3,Television:switch on,Other:switch on,GRU with Time Context
+102,246,3,Light:refresh refresh,Television:switch on,GRU with Time Context
+108,132,3,Light:switch on,NetworkAudio:switch on,GRU with Time Context
+215,70,3,SmartPlug:switch on,Dryer:switch on,GRU with Time Context
+14,16,3,AirPurifier:notification,AirPurifier:refresh refresh,GRU with Time Context
+133,142,3,None:location,Other:switch on,GRU with Time Context
+5,11,3,AirConditioner:setAirConditionerMode,AirConditioner:switch on,GRU with Time Context
+131,246,3,NetworkAudio:switch off,Television:switch on,GRU with Time Context
+257,107,3,Thermostat:switch on,Light:switch off,GRU with Time Context
+122,245,3,NetworkAudio:audioMute mute,Television:switch off,GRU with Time Context
+114,133,3,Microwave:switch off,None:location,GRU with Time Context
+246,80,3,Television:switch on,Fan:switch off,GRU with Time Context
+205,83,3,SmartLock:lock lock,GarageDoor:doorControl close,GRU with Time Context
+246,248,3,Television:switch on,Television:volumeDown,GRU with Time Context
+232,236,3,Television:audioMute mute,Television:refresh refresh,GRU with Time Context
+141,108,3,Other:switch off,Light:switch on,GRU with Time Context
+63,70,2,Dryer:notification,Dryer:switch on,GRU with Time Context
+126,236,2,NetworkAudio:mediaPlayback play,Television:refresh refresh,GRU with Time Context
+181,38,2,RobotCleaner:setRobotCleanerMovement cleaning,Camera:notification,GRU with Time Context
+208,108,2,SmartLock:switch off,Light:switch on,GRU with Time Context
+245,142,2,Television:switch off,Other:switch on,GRU with Time Context
+122,16,2,NetworkAudio:audioMute mute,AirPurifier:refresh refresh,GRU with Time Context
+245,14,2,Television:switch off,AirPurifier:notification,GRU with Time Context
+236,241,2,Television:refresh refresh,Television:setInputSource,GRU with Time Context
+180,215,2,RobotCleaner:setRobotCleanerMovement charging,SmartPlug:switch on,GRU with Time Context
+142,245,2,Other:switch on,Television:switch off,GRU with Time Context
+236,80,2,Television:refresh refresh,Fan:switch off,GRU with Time Context
+245,81,2,Television:switch off,Fan:switch on,GRU with Time Context
+215,107,2,SmartPlug:switch on,Light:switch off,GRU with Time Context
+84,90,2,GarageDoor:doorControl open,GarageDoor:switch on,GRU with Time Context
+103,245,2,Light:setColor,Television:switch off,GRU with Time Context
+102,14,2,Light:refresh refresh,AirPurifier:notification,GRU with Time Context
+236,229,2,Television:refresh refresh,Switch:switch off,GRU with Time Context
+243,236,2,Television:setSoundMode,Television:refresh refresh,GRU with Time Context
+80,245,2,Fan:switch off,Television:switch off,GRU with Time Context
+180,162,2,RobotCleaner:setRobotCleanerMovement charging,Refrigerator:setCoolTemperature,GRU with Time Context
+245,181,2,Television:switch off,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+236,130,2,Television:refresh refresh,NetworkAudio:refresh refresh,GRU with Time Context
+102,180,2,Light:refresh refresh,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+123,132,2,NetworkAudio:audioVolume setVolume,NetworkAudio:switch on,GRU with Time Context
+239,245,2,Television:setAmbientOn,Television:switch off,GRU with Time Context
+246,215,2,Television:switch on,SmartPlug:switch on,GRU with Time Context
+11,25,2,AirConditioner:switch on,AirPurifier:switch on,GRU with Time Context
+208,209,2,SmartLock:switch off,SmartLock:switch on,GRU with Time Context
+56,59,2,Dishwasher:refresh refresh,Dishwasher:start,GRU with Time Context
+181,215,2,RobotCleaner:setRobotCleanerMovement cleaning,SmartPlug:switch on,GRU with Time Context
+236,242,2,Television:refresh refresh,Television:setPictureMode,GRU with Time Context
+180,70,2,RobotCleaner:setRobotCleanerMovement charging,Dryer:switch on,GRU with Time Context
+3,10,2,AirConditioner:refresh refresh,AirConditioner:switch off,GRU with Time Context
+223,229,2,Switch:refresh refresh,Switch:switch off,GRU with Time Context
+59,98,2,Dishwasher:start,Humidifier:switch on,GRU with Time Context
+58,236,2,Dishwasher:setStop,Television:refresh refresh,GRU with Time Context
+162,70,2,Refrigerator:setCoolTemperature,Dryer:switch on,GRU with Time Context
+122,130,2,NetworkAudio:audioMute mute,NetworkAudio:refresh refresh,GRU with Time Context
+181,236,2,RobotCleaner:setRobotCleanerMovement cleaning,Television:refresh refresh,GRU with Time Context
+70,122,2,Dryer:switch on,NetworkAudio:audioMute mute,GRU with Time Context
+46,48,2,Computer:refresh refresh,Computer:switch on,GRU with Time Context
+138,107,2,Other:refresh refresh,Light:switch off,GRU with Time Context
+122,70,2,NetworkAudio:audioMute mute,Dryer:switch on,GRU with Time Context
+14,180,2,AirPurifier:notification,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+105,133,2,Light:setLevel,None:location,GRU with Time Context
+133,233,2,None:location,Television:audioMute unmute,GRU with Time Context
+48,133,2,Computer:switch on,None:location,GRU with Time Context
+205,107,2,SmartLock:lock lock,Light:switch off,GRU with Time Context
+24,122,2,AirPurifier:switch off,NetworkAudio:audioMute mute,GRU with Time Context
+241,107,2,Television:setInputSource,Light:switch off,GRU with Time Context
+24,11,2,AirPurifier:switch off,AirConditioner:switch on,GRU with Time Context
+246,59,2,Television:switch on,Dishwasher:start,GRU with Time Context
+209,108,2,SmartLock:switch on,Light:switch on,GRU with Time Context
+245,233,2,Television:switch off,Television:audioMute unmute,GRU with Time Context
+5,108,2,AirConditioner:setAirConditionerMode,Light:switch on,GRU with Time Context
+131,245,2,NetworkAudio:switch off,Television:switch off,GRU with Time Context
+83,107,2,GarageDoor:doorControl close,Light:switch off,GRU with Time Context
+180,24,2,RobotCleaner:setRobotCleanerMovement charging,AirPurifier:switch off,GRU with Time Context
+122,24,2,NetworkAudio:audioMute mute,AirPurifier:switch off,GRU with Time Context
+133,123,2,None:location,NetworkAudio:audioVolume setVolume,GRU with Time Context
+46,47,2,Computer:refresh refresh,Computer:switch off,GRU with Time Context
+246,241,2,Television:switch on,Television:setInputSource,GRU with Time Context
+47,245,2,Computer:switch off,Television:switch off,GRU with Time Context
+14,38,2,AirPurifier:notification,Camera:notification,GRU with Time Context
+132,245,2,NetworkAudio:switch on,Television:switch off,GRU with Time Context
+11,24,2,AirConditioner:switch on,AirPurifier:switch off,GRU with Time Context
+241,246,2,Television:setInputSource,Television:switch on,GRU with Time Context
+142,209,2,Other:switch on,SmartLock:switch on,GRU with Time Context
+240,123,2,Television:setChannel,NetworkAudio:audioVolume setVolume,GRU with Time Context
+108,208,2,Light:switch on,SmartLock:switch off,GRU with Time Context
+38,16,2,Camera:notification,AirPurifier:refresh refresh,GRU with Time Context
+108,229,2,Light:switch on,Switch:switch off,GRU with Time Context
+24,229,2,AirPurifier:switch off,Switch:switch off,GRU with Time Context
+126,102,2,NetworkAudio:mediaPlayback play,Light:refresh refresh,GRU with Time Context
+10,130,2,AirConditioner:switch off,NetworkAudio:refresh refresh,GRU with Time Context
+236,138,2,Television:refresh refresh,Other:refresh refresh,GRU with Time Context
+11,236,2,AirConditioner:switch on,Television:refresh refresh,GRU with Time Context
+108,48,2,Light:switch on,Computer:switch on,GRU with Time Context
+180,122,2,RobotCleaner:setRobotCleanerMovement charging,NetworkAudio:audioMute mute,GRU with Time Context
+157,102,2,Refrigerator:refresh refresh,Light:refresh refresh,GRU with Time Context
+3,11,2,AirConditioner:refresh refresh,AirConditioner:switch on,GRU with Time Context
+105,103,2,Light:setLevel,Light:setColor,GRU with Time Context
+215,14,2,SmartPlug:switch on,AirPurifier:notification,GRU with Time Context
+241,240,2,Television:setInputSource,Television:setChannel,GRU with Time Context
+63,14,2,Dryer:notification,AirPurifier:notification,GRU with Time Context
+10,25,2,AirConditioner:switch off,AirPurifier:switch on,GRU with Time Context
+107,142,2,Light:switch off,Other:switch on,GRU with Time Context
+58,180,2,Dishwasher:setStop,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+90,107,2,GarageDoor:switch on,Light:switch off,GRU with Time Context
+141,6,2,Other:switch off,AirConditioner:setCoolingSetpoint,GRU with Time Context
+108,83,2,Light:switch on,GarageDoor:doorControl close,GRU with Time Context
+106,107,2,Light:setLightingMode,Light:switch off,GRU with Time Context
+130,123,2,NetworkAudio:refresh refresh,NetworkAudio:audioVolume setVolume,GRU with Time Context
+245,83,2,Television:switch off,GarageDoor:doorControl close,GRU with Time Context
+115,133,2,Microwave:switch on,None:location,GRU with Time Context
+105,141,2,Light:setLevel,Other:switch off,GRU with Time Context
+14,58,2,AirPurifier:notification,Dishwasher:setStop,GRU with Time Context
+122,181,2,NetworkAudio:audioMute mute,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+246,102,2,Television:switch on,Light:refresh refresh,GRU with Time Context
+214,107,2,SmartPlug:switch off,Light:switch off,GRU with Time Context
+123,102,2,NetworkAudio:audioVolume setVolume,Light:refresh refresh,GRU with Time Context
+204,108,2,SmartLock:alarm off,Light:switch on,GRU with Time Context
+102,229,2,Light:refresh refresh,Switch:switch off,GRU with Time Context
+245,102,2,Television:switch off,Light:refresh refresh,GRU with Time Context
+131,122,2,NetworkAudio:switch off,NetworkAudio:audioMute mute,GRU with Time Context
+207,209,2,SmartLock:refresh refresh,SmartLock:switch on,GRU with Time Context
+11,98,2,AirConditioner:switch on,Humidifier:switch on,GRU with Time Context
+107,205,2,Light:switch off,SmartLock:lock lock,GRU with Time Context
+70,215,2,Dryer:switch on,SmartPlug:switch on,GRU with Time Context
+236,123,2,Television:refresh refresh,NetworkAudio:audioVolume setVolume,GRU with Time Context
+103,102,2,Light:setColor,Light:refresh refresh,GRU with Time Context
+24,181,2,AirPurifier:switch off,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+181,14,2,RobotCleaner:setRobotCleanerMovement cleaning,AirPurifier:notification,GRU with Time Context
+107,90,2,Light:switch off,GarageDoor:switch on,GRU with Time Context
+81,133,2,Fan:switch on,None:location,GRU with Time Context
+162,24,2,Refrigerator:setCoolTemperature,AirPurifier:switch off,GRU with Time Context
+246,233,2,Television:switch on,Television:audioMute unmute,GRU with Time Context
+90,108,2,GarageDoor:switch on,Light:switch on,GRU with Time Context
+39,207,2,Camera:refresh refresh,SmartLock:refresh refresh,GRU with Time Context
+41,245,2,Camera:switch on,Television:switch off,GRU with Time Context
+142,132,2,Other:switch on,NetworkAudio:switch on,GRU with Time Context
+107,98,2,Light:switch off,Humidifier:switch on,GRU with Time Context
+81,11,2,Fan:switch on,AirConditioner:switch on,GRU with Time Context
+246,10,2,Television:switch on,AirConditioner:switch off,GRU with Time Context
+130,131,1,NetworkAudio:refresh refresh,NetworkAudio:switch off,GRU with Time Context
+123,133,1,NetworkAudio:audioVolume setVolume,None:location,GRU with Time Context
+16,229,1,AirPurifier:refresh refresh,Switch:switch off,GRU with Time Context
+180,63,1,RobotCleaner:setRobotCleanerMovement charging,Dryer:notification,GRU with Time Context
+141,103,1,Other:switch off,Light:setColor,GRU with Time Context
+108,105,1,Light:switch on,Light:setLevel,GRU with Time Context
+230,207,1,Switch:switch on,SmartLock:refresh refresh,GRU with Time Context
+24,38,1,AirPurifier:switch off,Camera:notification,GRU with Time Context
+240,233,1,Television:setChannel,Television:audioMute unmute,GRU with Time Context
+230,236,1,Switch:switch on,Television:refresh refresh,GRU with Time Context
+204,207,1,SmartLock:alarm off,SmartLock:refresh refresh,GRU with Time Context
+236,47,1,Television:refresh refresh,Computer:switch off,GRU with Time Context
+142,10,1,Other:switch on,AirConditioner:switch off,GRU with Time Context
+81,102,1,Fan:switch on,Light:refresh refresh,GRU with Time Context
+138,142,1,Other:refresh refresh,Other:switch on,GRU with Time Context
+58,126,1,Dishwasher:setStop,NetworkAudio:mediaPlayback play,GRU with Time Context
+131,141,1,NetworkAudio:switch off,Other:switch off,GRU with Time Context
+16,162,1,AirPurifier:refresh refresh,Refrigerator:setCoolTemperature,GRU with Time Context
+245,105,1,Television:switch off,Light:setLevel,GRU with Time Context
+250,257,1,Thermostat:refresh refresh,Thermostat:switch on,GRU with Time Context
+81,83,1,Fan:switch on,GarageDoor:doorControl close,GRU with Time Context
+236,14,1,Television:refresh refresh,AirPurifier:notification,GRU with Time Context
+47,107,1,Computer:switch off,Light:switch off,GRU with Time Context
+11,209,1,AirConditioner:switch on,SmartLock:switch on,GRU with Time Context
+115,107,1,Microwave:switch on,Light:switch off,GRU with Time Context
+230,102,1,Switch:switch on,Light:refresh refresh,GRU with Time Context
+180,102,1,RobotCleaner:setRobotCleanerMovement charging,Light:refresh refresh,GRU with Time Context
+80,257,1,Fan:switch off,Thermostat:switch on,GRU with Time Context
+16,38,1,AirPurifier:refresh refresh,Camera:notification,GRU with Time Context
+132,108,1,NetworkAudio:switch on,Light:switch on,GRU with Time Context
+181,70,1,RobotCleaner:setRobotCleanerMovement cleaning,Dryer:switch on,GRU with Time Context
+245,70,1,Television:switch off,Dryer:switch on,GRU with Time Context
+133,131,1,None:location,NetworkAudio:switch off,GRU with Time Context
+107,209,1,Light:switch off,SmartLock:switch on,GRU with Time Context
+133,114,1,None:location,Microwave:switch off,GRU with Time Context
+245,24,1,Television:switch off,AirPurifier:switch off,GRU with Time Context
+77,81,1,Fan:refresh refresh,Fan:switch on,GRU with Time Context
+131,133,1,NetworkAudio:switch off,None:location,GRU with Time Context
+48,10,1,Computer:switch on,AirConditioner:switch off,GRU with Time Context
+141,230,1,Other:switch off,Switch:switch on,GRU with Time Context
+102,16,1,Light:refresh refresh,AirPurifier:refresh refresh,GRU with Time Context
+233,230,1,Television:audioMute unmute,Switch:switch on,GRU with Time Context
+137,236,1,Other:notification,Television:refresh refresh,GRU with Time Context
+250,256,1,Thermostat:refresh refresh,Thermostat:switch off,GRU with Time Context
+59,133,1,Dishwasher:start,None:location,GRU with Time Context
+126,240,1,NetworkAudio:mediaPlayback play,Television:setChannel,GRU with Time Context
+38,181,1,Camera:notification,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+229,240,1,Switch:switch off,Television:setChannel,GRU with Time Context
+236,3,1,Television:refresh refresh,AirConditioner:refresh refresh,GRU with Time Context
+43,38,1,ClothingCareMachine:dryerOperatingState setMachineState run,Camera:notification,GRU with Time Context
+142,246,1,Other:switch on,Television:switch on,GRU with Time Context
+88,83,1,GarageDoor:refresh refresh,GarageDoor:doorControl close,GRU with Time Context
+208,107,1,SmartLock:switch off,Light:switch off,GRU with Time Context
+107,257,1,Light:switch off,Thermostat:switch on,GRU with Time Context
+77,108,1,Fan:refresh refresh,Light:switch on,GRU with Time Context
+142,114,1,Other:switch on,Microwave:switch off,GRU with Time Context
+38,70,1,Camera:notification,Dryer:switch on,GRU with Time Context
+246,48,1,Television:switch on,Computer:switch on,GRU with Time Context
+162,181,1,Refrigerator:setCoolTemperature,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+245,214,1,Television:switch off,SmartPlug:switch off,GRU with Time Context
+70,102,1,Dryer:switch on,Light:refresh refresh,GRU with Time Context
+204,27,1,SmartLock:alarm off,Blind:refresh refresh,GRU with Time Context
+180,245,1,RobotCleaner:setRobotCleanerMovement charging,Television:switch off,GRU with Time Context
+236,162,1,Television:refresh refresh,Refrigerator:setCoolTemperature,GRU with Time Context
+174,137,1,RobotCleaner:notification,Other:notification,GRU with Time Context
+2,122,1,AirConditioner:notification,NetworkAudio:audioMute mute,GRU with Time Context
+47,246,1,Computer:switch off,Television:switch on,GRU with Time Context
+245,207,1,Television:switch off,SmartLock:refresh refresh,GRU with Time Context
+181,246,1,RobotCleaner:setRobotCleanerMovement cleaning,Television:switch on,GRU with Time Context
+248,133,1,Television:volumeDown,None:location,GRU with Time Context
+122,102,1,NetworkAudio:audioMute mute,Light:refresh refresh,GRU with Time Context
+43,123,1,ClothingCareMachine:dryerOperatingState setMachineState run,NetworkAudio:audioVolume setVolume,GRU with Time Context
+46,107,1,Computer:refresh refresh,Light:switch off,GRU with Time Context
+245,27,1,Television:switch off,Blind:refresh refresh,GRU with Time Context
+108,207,1,Light:switch on,SmartLock:refresh refresh,GRU with Time Context
+246,130,1,Television:switch on,NetworkAudio:refresh refresh,GRU with Time Context
+108,181,1,Light:switch on,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+84,107,1,GarageDoor:doorControl open,Light:switch off,GRU with Time Context
+123,63,1,NetworkAudio:audioVolume setVolume,Dryer:notification,GRU with Time Context
+246,24,1,Television:switch on,AirPurifier:switch off,GRU with Time Context
+215,24,1,SmartPlug:switch on,AirPurifier:switch off,GRU with Time Context
+43,63,1,ClothingCareMachine:dryerOperatingState setMachineState run,Dryer:notification,GRU with Time Context
+208,90,1,SmartLock:switch off,GarageDoor:switch on,GRU with Time Context
+2,107,1,AirConditioner:notification,Light:switch off,GRU with Time Context
+48,107,1,Computer:switch on,Light:switch off,GRU with Time Context
+229,133,1,Switch:switch off,None:location,GRU with Time Context
+102,181,1,Light:refresh refresh,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+106,108,1,Light:setLightingMode,Light:switch on,GRU with Time Context
+245,126,1,Television:switch off,NetworkAudio:mediaPlayback play,GRU with Time Context
+84,229,1,GarageDoor:doorControl open,Switch:switch off,GRU with Time Context
+245,33,1,Television:switch off,Blind:windowShade open,GRU with Time Context
+215,233,1,SmartPlug:switch on,Television:audioMute unmute,GRU with Time Context
+122,131,1,NetworkAudio:audioMute mute,NetworkAudio:switch off,GRU with Time Context
+214,130,1,SmartPlug:switch off,NetworkAudio:refresh refresh,GRU with Time Context
+245,157,1,Television:switch off,Refrigerator:refresh refresh,GRU with Time Context
+38,236,1,Camera:notification,Television:refresh refresh,GRU with Time Context
+102,81,1,Light:refresh refresh,Fan:switch on,GRU with Time Context
+108,98,1,Light:switch on,Humidifier:switch on,GRU with Time Context
+84,142,1,GarageDoor:doorControl open,Other:switch on,GRU with Time Context
+180,107,1,RobotCleaner:setRobotCleanerMovement charging,Light:switch off,GRU with Time Context
+16,181,1,AirPurifier:refresh refresh,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+43,14,1,ClothingCareMachine:dryerOperatingState setMachineState run,AirPurifier:notification,GRU with Time Context
+3,107,1,AirConditioner:refresh refresh,Light:switch off,GRU with Time Context
+84,230,1,GarageDoor:doorControl open,Switch:switch on,GRU with Time Context
+105,245,1,Light:setLevel,Television:switch off,GRU with Time Context
+24,46,1,AirPurifier:switch off,Computer:refresh refresh,GRU with Time Context
+108,130,1,Light:switch on,NetworkAudio:refresh refresh,GRU with Time Context
+181,16,1,RobotCleaner:setRobotCleanerMovement cleaning,AirPurifier:refresh refresh,GRU with Time Context
+133,115,1,None:location,Microwave:switch on,GRU with Time Context
+102,77,1,Light:refresh refresh,Fan:refresh refresh,GRU with Time Context
+245,209,1,Television:switch off,SmartLock:switch on,GRU with Time Context
+39,246,1,Camera:refresh refresh,Television:switch on,GRU with Time Context
+5,246,1,AirConditioner:setAirConditionerMode,Television:switch on,GRU with Time Context
+6,107,1,AirConditioner:setCoolingSetpoint,Light:switch off,GRU with Time Context
+132,122,1,NetworkAudio:switch on,NetworkAudio:audioMute mute,GRU with Time Context
+256,11,1,Thermostat:switch off,AirConditioner:switch on,GRU with Time Context
+32,33,1,Blind:windowShade close,Blind:windowShade open,GRU with Time Context
+80,133,1,Fan:switch off,None:location,GRU with Time Context
+207,245,1,SmartLock:refresh refresh,Television:switch off,GRU with Time Context
+81,84,1,Fan:switch on,GarageDoor:doorControl open,GRU with Time Context
+73,245,1,Elevator:refresh refresh,Television:switch off,GRU with Time Context
+236,122,1,Television:refresh refresh,NetworkAudio:audioMute mute,GRU with Time Context
+256,80,1,Thermostat:switch off,Fan:switch off,GRU with Time Context
+48,108,1,Computer:switch on,Light:switch on,GRU with Time Context
+246,131,1,Television:switch on,NetworkAudio:switch off,GRU with Time Context
+162,38,1,Refrigerator:setCoolTemperature,Camera:notification,GRU with Time Context
+89,83,1,GarageDoor:switch off,GarageDoor:doorControl close,GRU with Time Context
+179,181,1,RobotCleaner:setRobotCleanerCleaningMode stop,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+246,208,1,Television:switch on,SmartLock:switch off,GRU with Time Context
+58,181,1,Dishwasher:setStop,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+240,133,1,Television:setChannel,None:location,GRU with Time Context
+97,59,1,Humidifier:switch off,Dishwasher:start,GRU with Time Context
+230,245,1,Switch:switch on,Television:switch off,GRU with Time Context
+24,209,1,AirPurifier:switch off,SmartLock:switch on,GRU with Time Context
+180,181,1,RobotCleaner:setRobotCleanerMovement charging,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+102,103,1,Light:refresh refresh,Light:setColor,GRU with Time Context
+157,236,1,Refrigerator:refresh refresh,Television:refresh refresh,GRU with Time Context
+63,215,1,Dryer:notification,SmartPlug:switch on,GRU with Time Context
+48,24,1,Computer:switch on,AirPurifier:switch off,GRU with Time Context
+107,215,1,Light:switch off,SmartPlug:switch on,GRU with Time Context
+162,14,1,Refrigerator:setCoolTemperature,AirPurifier:notification,GRU with Time Context
+207,230,1,SmartLock:refresh refresh,Switch:switch on,GRU with Time Context
+141,245,1,Other:switch off,Television:switch off,GRU with Time Context
+179,236,1,RobotCleaner:setRobotCleanerCleaningMode stop,Television:refresh refresh,GRU with Time Context
+81,77,1,Fan:switch on,Fan:refresh refresh,GRU with Time Context
+214,141,1,SmartPlug:switch off,Other:switch off,GRU with Time Context
+83,89,1,GarageDoor:doorControl close,GarageDoor:switch off,GRU with Time Context
+70,63,1,Dryer:switch on,Dryer:notification,GRU with Time Context
+162,16,1,Refrigerator:setCoolTemperature,AirPurifier:refresh refresh,GRU with Time Context
+240,63,1,Television:setChannel,Dryer:notification,GRU with Time Context
+209,205,1,SmartLock:switch on,SmartLock:lock lock,GRU with Time Context
+240,181,1,Television:setChannel,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+81,230,1,Fan:switch on,Switch:switch on,GRU with Time Context
+246,209,1,Television:switch on,SmartLock:switch on,GRU with Time Context
+98,236,1,Humidifier:switch on,Television:refresh refresh,GRU with Time Context
+27,107,1,Blind:refresh refresh,Light:switch off,GRU with Time Context
+24,215,1,AirPurifier:switch off,SmartPlug:switch on,GRU with Time Context
+132,141,1,NetworkAudio:switch on,Other:switch off,GRU with Time Context
+80,77,1,Fan:switch off,Fan:refresh refresh,GRU with Time Context
+256,236,1,Thermostat:switch off,Television:refresh refresh,GRU with Time Context
+232,245,1,Television:audioMute mute,Television:switch off,GRU with Time Context
+98,97,1,Humidifier:switch on,Humidifier:switch off,GRU with Time Context
+257,108,1,Thermostat:switch on,Light:switch on,GRU with Time Context
+48,47,1,Computer:switch on,Computer:switch off,GRU with Time Context
+38,107,1,Camera:notification,Light:switch off,GRU with Time Context
+137,245,1,Other:notification,Television:switch off,GRU with Time Context
+138,32,1,Other:refresh refresh,Blind:windowShade close,GRU with Time Context
+160,141,1,Refrigerator:samsungce.powerFreeze activate,Other:switch off,GRU with Time Context
+167,107,1,Refrigerator:switch on,Light:switch off,GRU with Time Context
+133,236,1,None:location,Television:refresh refresh,GRU with Time Context
+130,246,1,NetworkAudio:refresh refresh,Television:switch on,GRU with Time Context
+131,130,1,NetworkAudio:switch off,NetworkAudio:refresh refresh,GRU with Time Context
+132,236,1,NetworkAudio:switch on,Television:refresh refresh,GRU with Time Context
+63,38,1,Dryer:notification,Camera:notification,GRU with Time Context
+58,14,1,Dishwasher:setStop,AirPurifier:notification,GRU with Time Context
+102,48,1,Light:refresh refresh,Computer:switch on,GRU with Time Context
+236,97,1,Television:refresh refresh,Humidifier:switch off,GRU with Time Context
+181,107,1,RobotCleaner:setRobotCleanerMovement cleaning,Light:switch off,GRU with Time Context
+11,32,1,AirConditioner:switch on,Blind:windowShade close,GRU with Time Context
+46,90,1,Computer:refresh refresh,GarageDoor:switch on,GRU with Time Context
+123,43,1,NetworkAudio:audioVolume setVolume,ClothingCareMachine:dryerOperatingState setMachineState run,GRU with Time Context
+41,90,1,Camera:switch on,GarageDoor:switch on,GRU with Time Context
+107,229,1,Light:switch off,Switch:switch off,GRU with Time Context
+209,141,1,SmartLock:switch on,Other:switch off,GRU with Time Context
+43,16,1,ClothingCareMachine:dryerOperatingState setMachineState run,AirPurifier:refresh refresh,GRU with Time Context
+126,215,1,NetworkAudio:mediaPlayback play,SmartPlug:switch on,GRU with Time Context
+181,102,1,RobotCleaner:setRobotCleanerMovement cleaning,Light:refresh refresh,GRU with Time Context
+77,142,1,Fan:refresh refresh,Other:switch on,GRU with Time Context
+123,14,1,NetworkAudio:audioVolume setVolume,AirPurifier:notification,GRU with Time Context
+250,240,1,Thermostat:refresh refresh,Television:setChannel,GRU with Time Context
+108,33,1,Light:switch on,Blind:windowShade open,GRU with Time Context
+59,97,1,Dishwasher:start,Humidifier:switch off,GRU with Time Context
+25,245,1,AirPurifier:switch on,Television:switch off,GRU with Time Context
+236,11,1,Television:refresh refresh,AirConditioner:switch on,GRU with Time Context
+107,208,1,Light:switch off,SmartLock:switch off,GRU with Time Context
+10,245,1,AirConditioner:switch off,Television:switch off,GRU with Time Context
+207,27,1,SmartLock:refresh refresh,Blind:refresh refresh,GRU with Time Context
+142,236,1,Other:switch on,Television:refresh refresh,GRU with Time Context
+14,236,1,AirPurifier:notification,Television:refresh refresh,GRU with Time Context
+151,48,1,Projector:switch off,Computer:switch on,GRU with Time Context
+25,10,1,AirPurifier:switch on,AirConditioner:switch off,GRU with Time Context
+107,207,1,Light:switch off,SmartLock:refresh refresh,GRU with Time Context
+142,131,1,Other:switch on,NetworkAudio:switch off,GRU with Time Context
+24,245,1,AirPurifier:switch off,Television:switch off,GRU with Time Context
+16,180,1,AirPurifier:refresh refresh,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+207,180,1,SmartLock:refresh refresh,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+240,122,1,Television:setChannel,NetworkAudio:audioMute mute,GRU with Time Context
+141,105,1,Other:switch off,Light:setLevel,GRU with Time Context
+207,65,1,SmartLock:refresh refresh,Dryer:refresh refresh,GRU with Time Context
+105,142,1,Light:setLevel,Other:switch on,GRU with Time Context
+27,108,1,Blind:refresh refresh,Light:switch on,GRU with Time Context
+24,25,1,AirPurifier:switch off,AirPurifier:switch on,GRU with Time Context
+240,248,1,Television:setChannel,Television:volumeDown,GRU with Time Context
+215,63,1,SmartPlug:switch on,Dryer:notification,GRU with Time Context
+38,14,1,Camera:notification,AirPurifier:notification,GRU with Time Context
+81,236,1,Fan:switch on,Television:refresh refresh,GRU with Time Context
+248,107,1,Television:volumeDown,Light:switch off,GRU with Time Context
+133,59,1,None:location,Dishwasher:start,GRU with Time Context
+11,245,1,AirConditioner:switch on,Television:switch off,GRU with Time Context
+241,208,1,Television:setInputSource,SmartLock:switch off,GRU with Time Context
+207,236,1,SmartLock:refresh refresh,Television:refresh refresh,GRU with Time Context
+248,241,1,Television:volumeDown,Television:setInputSource,GRU with Time Context
+167,133,1,Refrigerator:switch on,None:location,GRU with Time Context
+229,14,1,Switch:switch off,AirPurifier:notification,GRU with Time Context
+30,245,1,Blind:switch on,Television:switch off,GRU with Time Context
+242,236,1,Television:setPictureMode,Television:refresh refresh,GRU with Time Context
+45,48,1,Computer:notification,Computer:switch on,GRU with Time Context
+236,5,1,Television:refresh refresh,AirConditioner:setAirConditionerMode,GRU with Time Context
+107,131,1,Light:switch off,NetworkAudio:switch off,GRU with Time Context
+39,107,1,Camera:refresh refresh,Light:switch off,GRU with Time Context
+130,245,1,NetworkAudio:refresh refresh,Television:switch off,GRU with Time Context
+138,141,1,Other:refresh refresh,Other:switch off,GRU with Time Context
+130,27,1,NetworkAudio:refresh refresh,Blind:refresh refresh,GRU with Time Context
+105,11,1,Light:setLevel,AirConditioner:switch on,GRU with Time Context
+236,32,1,Television:refresh refresh,Blind:windowShade close,GRU with Time Context
+14,181,1,AirPurifier:notification,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context
+204,205,1,SmartLock:alarm off,SmartLock:lock lock,GRU with Time Context
+130,133,1,NetworkAudio:refresh refresh,None:location,GRU with Time Context
+108,6,1,Light:switch on,AirConditioner:setCoolingSetpoint,GRU with Time Context
+233,240,1,Television:audioMute unmute,Television:setChannel,GRU with Time Context
+245,130,1,Television:switch off,NetworkAudio:refresh refresh,GRU with Time Context
+24,152,1,AirPurifier:switch off,Projector:switch on,GRU with Time Context
+11,141,1,AirConditioner:switch on,Other:switch off,GRU with Time Context
+133,105,1,None:location,Light:setLevel,GRU with Time Context
+130,107,1,NetworkAudio:refresh refresh,Light:switch off,GRU with Time Context
+90,133,1,GarageDoor:switch on,None:location,GRU with Time Context
+236,33,1,Television:refresh refresh,Blind:windowShade open,GRU with Time Context
+246,11,1,Television:switch on,AirConditioner:switch on,GRU with Time Context
+39,102,1,Camera:refresh refresh,Light:refresh refresh,GRU with Time Context
+158,236,1,Refrigerator:samsungce.powerCool activate,Television:refresh refresh,GRU with Time Context
+29,142,1,Blind:switch off,Other:switch on,GRU with Time Context
+138,27,1,Other:refresh refresh,Blind:refresh refresh,GRU with Time Context
+108,204,1,Light:switch on,SmartLock:alarm off,GRU with Time Context
+204,236,1,SmartLock:alarm off,Television:refresh refresh,GRU with Time Context
+157,245,1,Refrigerator:refresh refresh,Television:switch off,GRU with Time Context
+215,141,1,SmartPlug:switch on,Other:switch off,GRU with Time Context
+246,229,1,Television:switch on,Switch:switch off,GRU with Time Context
+182,236,1,RobotCleaner:setRobotCleanerMovement homing,Television:refresh refresh,GRU with Time Context
+131,240,1,NetworkAudio:switch off,Television:setChannel,GRU with Time Context
+58,207,1,Dishwasher:setStop,SmartLock:refresh refresh,GRU with Time Context
+14,63,1,AirPurifier:notification,Dryer:notification,GRU with Time Context
+108,205,1,Light:switch on,SmartLock:lock lock,GRU with Time Context
+240,180,1,Television:setChannel,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+24,70,1,AirPurifier:switch off,Dryer:switch on,GRU with Time Context
+80,25,1,Fan:switch off,AirPurifier:switch on,GRU with Time Context
+107,89,1,Light:switch off,GarageDoor:switch off,GRU with Time Context
+89,209,1,GarageDoor:switch off,SmartLock:switch on,GRU with Time Context
+63,16,1,Dryer:notification,AirPurifier:refresh refresh,GRU with Time Context
+131,108,1,NetworkAudio:switch off,Light:switch on,GRU with Time Context
+98,102,1,Humidifier:switch on,Light:refresh refresh,GRU with Time Context
+162,180,1,Refrigerator:setCoolTemperature,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+102,126,1,Light:refresh refresh,NetworkAudio:mediaPlayback play,GRU with Time Context
+236,38,1,Television:refresh refresh,Camera:notification,GRU with Time Context
+130,108,1,NetworkAudio:refresh refresh,Light:switch on,GRU with Time Context
+246,126,1,Television:switch on,NetworkAudio:mediaPlayback play,GRU with Time Context
+162,102,1,Refrigerator:setCoolTemperature,Light:refresh refresh,GRU with Time Context
+233,133,1,Television:audioMute unmute,None:location,GRU with Time Context
+105,10,1,Light:setLevel,AirConditioner:switch off,GRU with Time Context
+107,6,1,Light:switch off,AirConditioner:setCoolingSetpoint,GRU with Time Context
+38,245,1,Camera:notification,Television:switch off,GRU with Time Context
+151,152,1,Projector:switch off,Projector:switch on,GRU with Time Context
+207,32,1,SmartLock:refresh refresh,Blind:windowShade close,GRU with Time Context
+137,102,1,Other:notification,Light:refresh refresh,GRU with Time Context
+158,27,1,Refrigerator:samsungce.powerCool activate,Blind:refresh refresh,GRU with Time Context
+107,48,1,Light:switch off,Computer:switch on,GRU with Time Context
+63,180,1,Dryer:notification,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+103,133,1,Light:setColor,None:location,GRU with Time Context
+58,63,1,Dishwasher:setStop,Dryer:notification,GRU with Time Context
+14,229,1,AirPurifier:notification,Switch:switch off,GRU with Time Context
+10,48,1,AirConditioner:switch off,Computer:switch on,GRU with Time Context
+248,108,1,Television:volumeDown,Light:switch on,GRU with Time Context
+39,236,1,Camera:refresh refresh,Television:refresh refresh,GRU with Time Context
+122,14,1,NetworkAudio:audioMute mute,AirPurifier:notification,GRU with Time Context
+240,38,1,Television:setChannel,Camera:notification,GRU with Time Context
+205,236,1,SmartLock:lock lock,Television:refresh refresh,GRU with Time Context
+65,11,1,Dryer:refresh refresh,AirConditioner:switch on,GRU with Time Context
+130,236,1,NetworkAudio:refresh refresh,Television:refresh refresh,GRU with Time Context
+5,141,1,AirConditioner:setAirConditionerMode,Other:switch off,GRU with Time Context
+132,107,1,NetworkAudio:switch on,Light:switch off,GRU with Time Context
+142,48,1,Other:switch on,Computer:switch on,GRU with Time Context
+137,97,1,Other:notification,Humidifier:switch off,GRU with Time Context
+115,245,1,Microwave:switch on,Television:switch off,GRU with Time Context
+83,84,1,GarageDoor:doorControl close,GarageDoor:doorControl open,GRU with Time Context
+248,90,1,Television:volumeDown,GarageDoor:switch on,GRU with Time Context
+102,205,1,Light:refresh refresh,SmartLock:lock lock,GRU with Time Context
+103,105,1,Light:setColor,Light:setLevel,GRU with Time Context
+207,108,1,SmartLock:refresh refresh,Light:switch on,GRU with Time Context
+229,245,1,Switch:switch off,Television:switch off,GRU with Time Context
+61,80,1,Dryer:dryerOperatingState setMachineState run,Fan:switch off,GRU with Time Context
+147,151,1,Projector:custom.soundmode setSoundMode,Projector:switch off,GRU with Time Context
+126,38,1,NetworkAudio:mediaPlayback play,Camera:notification,GRU with Time Context
+81,246,1,Fan:switch on,Television:switch on,GRU with Time Context
+43,102,1,ClothingCareMachine:dryerOperatingState setMachineState run,Light:refresh refresh,GRU with Time Context
+166,246,1,Refrigerator:switch off,Television:switch on,GRU with Time Context
+245,32,1,Television:switch off,Blind:windowShade close,GRU with Time Context
+181,182,1,RobotCleaner:setRobotCleanerMovement cleaning,RobotCleaner:setRobotCleanerMovement homing,GRU with Time Context
+25,246,1,AirPurifier:switch on,Television:switch on,GRU with Time Context
+70,245,1,Dryer:switch on,Television:switch off,GRU with Time Context
+122,246,1,NetworkAudio:audioMute mute,Television:switch on,GRU with Time Context
+122,58,1,NetworkAudio:audioMute mute,Dishwasher:setStop,GRU with Time Context
+236,205,1,Television:refresh refresh,SmartLock:lock lock,GRU with Time Context
+83,246,1,GarageDoor:doorControl close,Television:switch on,GRU with Time Context
+123,246,1,NetworkAudio:audioVolume setVolume,Television:switch on,GRU with Time Context
+138,245,1,Other:refresh refresh,Television:switch off,GRU with Time Context
+70,240,1,Dryer:switch on,Television:setChannel,GRU with Time Context
+81,142,1,Fan:switch on,Other:switch on,GRU with Time Context
+236,65,1,Television:refresh refresh,Dryer:refresh refresh,GRU with Time Context
+130,157,1,NetworkAudio:refresh refresh,Refrigerator:refresh refresh,GRU with Time Context
+48,46,1,Computer:switch on,Computer:refresh refresh,GRU with Time Context
+107,114,1,Light:switch off,Microwave:switch off,GRU with Time Context
+102,105,1,Light:refresh refresh,Light:setLevel,GRU with Time Context
+175,236,1,RobotCleaner:refresh refresh,Television:refresh refresh,GRU with Time Context
+14,122,1,AirPurifier:notification,NetworkAudio:audioMute mute,GRU with Time Context
+104,107,1,Light:setColorTemperature,Light:switch off,GRU with Time Context
+246,242,1,Television:switch on,Television:setPictureMode,GRU with Time Context
+142,81,1,Other:switch on,Fan:switch on,GRU with Time Context
+209,214,1,SmartLock:switch on,SmartPlug:switch off,GRU with Time Context
+17,152,1,AirPurifier:setAirPurifierMode,Projector:switch on,GRU with Time Context
+77,80,1,Fan:refresh refresh,Fan:switch off,GRU with Time Context
+127,108,1,NetworkAudio:mediaPlayback stop,Light:switch on,GRU with Time Context
+115,207,1,Microwave:switch on,SmartLock:refresh refresh,GRU with Time Context
+10,6,1,AirConditioner:switch off,AirConditioner:setCoolingSetpoint,GRU with Time Context
+25,24,1,AirPurifier:switch on,AirPurifier:switch off,GRU with Time Context
+214,245,1,SmartPlug:switch off,Television:switch off,GRU with Time Context
+59,245,1,Dishwasher:start,Television:switch off,GRU with Time Context
+123,180,1,NetworkAudio:audioVolume setVolume,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context
+126,24,1,NetworkAudio:mediaPlayback play,AirPurifier:switch off,GRU with Time Context
+133,80,1,None:location,Fan:switch off,GRU with Time Context
+102,230,1,Light:refresh refresh,Switch:switch on,GRU with Time Context
+181,122,1,RobotCleaner:setRobotCleanerMovement cleaning,NetworkAudio:audioMute mute,GRU with Time Context
+81,205,1,Fan:switch on,SmartLock:lock lock,GRU with Time Context
+46,236,1,Computer:refresh refresh,Television:refresh refresh,GRU with Time Context
+136,141,1,Other:custom.soundmode setSoundMode,Other:switch off,GRU with Time Context
+10,246,1,AirConditioner:switch off,Television:switch on,GRU with Time Context

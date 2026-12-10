@@ -1,0 +1,517 @@
+ID,Support,Correct,Top5,Errors,Top-1 (%),Top-5 (%),Training support,Label,Model,Group
+2,2,0,0,2,0.0,0.0,4,AirConditioner:notification,Most Frequent Action,Action
+3,5,0,0,5,0.0,0.0,31,AirConditioner:refresh refresh,Most Frequent Action,Action
+5,15,0,0,15,0.0,0.0,55,AirConditioner:setAirConditionerMode,Most Frequent Action,Action
+6,4,0,0,4,0.0,0.0,20,AirConditioner:setCoolingSetpoint,Most Frequent Action,Action
+10,86,0,0,86,0.0,0.0,310,AirConditioner:switch off,Most Frequent Action,Action
+11,114,0,0,114,0.0,0.0,380,AirConditioner:switch on,Most Frequent Action,Action
+14,28,0,0,28,0.0,0.0,82,AirPurifier:notification,Most Frequent Action,Action
+16,16,0,0,16,0.0,0.0,60,AirPurifier:refresh refresh,Most Frequent Action,Action
+17,1,0,0,1,0.0,0.0,14,AirPurifier:setAirPurifierMode,Most Frequent Action,Action
+22,1,0,0,1,0.0,0.0,2,AirPurifier:setSleepModeOn,Most Frequent Action,Action
+24,34,0,0,34,0.0,0.0,136,AirPurifier:switch off,Most Frequent Action,Action
+25,7,0,0,7,0.0,0.0,33,AirPurifier:switch on,Most Frequent Action,Action
+27,2,0,0,2,0.0,0.0,12,Blind:refresh refresh,Most Frequent Action,Action
+29,1,0,0,1,0.0,0.0,12,Blind:switch off,Most Frequent Action,Action
+30,1,0,0,1,0.0,0.0,4,Blind:switch on,Most Frequent Action,Action
+32,3,0,0,3,0.0,0.0,19,Blind:windowShade close,Most Frequent Action,Action
+33,2,0,0,2,0.0,0.0,15,Blind:windowShade open,Most Frequent Action,Action
+38,63,0,0,63,0.0,0.0,209,Camera:notification,Most Frequent Action,Action
+39,6,0,0,6,0.0,0.0,5,Camera:refresh refresh,Most Frequent Action,Action
+41,3,0,0,3,0.0,0.0,2,Camera:switch on,Most Frequent Action,Action
+43,6,0,0,6,0.0,0.0,33,ClothingCareMachine:dryerOperatingState setMachineState run,Most Frequent Action,Action
+45,1,0,0,1,0.0,0.0,5,Computer:notification,Most Frequent Action,Action
+46,9,0,0,9,0.0,0.0,25,Computer:refresh refresh,Most Frequent Action,Action
+47,11,0,0,11,0.0,0.0,56,Computer:switch off,Most Frequent Action,Action
+48,23,0,0,23,0.0,0.0,80,Computer:switch on,Most Frequent Action,Action
+56,2,0,0,2,0.0,0.0,7,Dishwasher:refresh refresh,Most Frequent Action,Action
+58,15,0,0,15,0.0,0.0,72,Dishwasher:setStop,Most Frequent Action,Action
+59,8,0,0,8,0.0,0.0,36,Dishwasher:start,Most Frequent Action,Action
+60,1,0,0,1,0.0,0.0,3,Dryer:dryerOperatingState setMachineState pause,Most Frequent Action,Action
+61,1,0,0,1,0.0,0.0,4,Dryer:dryerOperatingState setMachineState run,Most Frequent Action,Action
+63,16,0,0,16,0.0,0.0,68,Dryer:notification,Most Frequent Action,Action
+65,2,0,0,2,0.0,0.0,6,Dryer:refresh refresh,Most Frequent Action,Action
+70,54,0,0,54,0.0,0.0,168,Dryer:switch on,Most Frequent Action,Action
+73,1,0,0,1,0.0,0.0,0,Elevator:refresh refresh,Most Frequent Action,Action
+77,4,0,0,4,0.0,0.0,26,Fan:refresh refresh,Most Frequent Action,Action
+80,66,0,0,66,0.0,0.0,250,Fan:switch off,Most Frequent Action,Action
+81,90,0,0,90,0.0,0.0,254,Fan:switch on,Most Frequent Action,Action
+83,60,0,0,60,0.0,0.0,193,GarageDoor:doorControl close,Most Frequent Action,Action
+84,30,0,0,30,0.0,0.0,73,GarageDoor:doorControl open,Most Frequent Action,Action
+88,1,0,0,1,0.0,0.0,14,GarageDoor:refresh refresh,Most Frequent Action,Action
+89,26,0,0,26,0.0,0.0,106,GarageDoor:switch off,Most Frequent Action,Action
+90,90,0,0,90,0.0,0.0,329,GarageDoor:switch on,Most Frequent Action,Action
+91,3,0,0,3,0.0,0.0,5,Humidifier:notification,Most Frequent Action,Action
+97,3,0,0,3,0.0,0.0,14,Humidifier:switch off,Most Frequent Action,Action
+98,4,0,0,4,0.0,0.0,22,Humidifier:switch on,Most Frequent Action,Action
+102,371,0,0,371,0.0,0.0,1423,Light:refresh refresh,Most Frequent Action,Action
+103,48,0,0,48,0.0,0.0,156,Light:setColor,Most Frequent Action,Action
+104,1,0,0,1,0.0,0.0,4,Light:setColorTemperature,Most Frequent Action,Action
+105,86,0,0,86,0.0,0.0,357,Light:setLevel,Most Frequent Action,Action
+106,3,0,0,3,0.0,0.0,21,Light:setLightingMode,Most Frequent Action,Action
+107,2158,0,2158,2158,0.0,100.0,7582,Light:switch off,Most Frequent Action,Action
+108,1754,0,1754,1754,0.0,100.0,6043,Light:switch on,Most Frequent Action,Action
+114,5,0,0,5,0.0,0.0,15,Microwave:switch off,Most Frequent Action,Action
+115,5,0,0,5,0.0,0.0,20,Microwave:switch on,Most Frequent Action,Action
+122,60,0,0,60,0.0,0.0,191,NetworkAudio:audioMute mute,Most Frequent Action,Action
+123,18,0,0,18,0.0,0.0,71,NetworkAudio:audioVolume setVolume,Most Frequent Action,Action
+126,14,0,0,14,0.0,0.0,60,NetworkAudio:mediaPlayback play,Most Frequent Action,Action
+127,1,0,0,1,0.0,0.0,1,NetworkAudio:mediaPlayback stop,Most Frequent Action,Action
+130,86,0,0,86,0.0,0.0,297,NetworkAudio:refresh refresh,Most Frequent Action,Action
+131,31,0,0,31,0.0,0.0,100,NetworkAudio:switch off,Most Frequent Action,Action
+132,36,0,0,36,0.0,0.0,124,NetworkAudio:switch on,Most Frequent Action,Action
+133,234,0,0,234,0.0,0.0,781,None:location,Most Frequent Action,Action
+136,1,0,0,1,0.0,0.0,0,Other:custom.soundmode setSoundMode,Most Frequent Action,Action
+137,6,0,0,6,0.0,0.0,16,Other:notification,Most Frequent Action,Action
+138,10,0,0,10,0.0,0.0,67,Other:refresh refresh,Most Frequent Action,Action
+141,124,0,0,124,0.0,0.0,481,Other:switch off,Most Frequent Action,Action
+142,124,0,0,124,0.0,0.0,428,Other:switch on,Most Frequent Action,Action
+147,1,0,0,1,0.0,0.0,1,Projector:custom.soundmode setSoundMode,Most Frequent Action,Action
+151,2,0,0,2,0.0,0.0,12,Projector:switch off,Most Frequent Action,Action
+157,5,0,0,5,0.0,0.0,12,Refrigerator:refresh refresh,Most Frequent Action,Action
+158,2,0,0,2,0.0,0.0,0,Refrigerator:samsungce.powerCool activate,Most Frequent Action,Action
+160,1,0,0,1,0.0,0.0,0,Refrigerator:samsungce.powerFreeze activate,Most Frequent Action,Action
+162,12,0,0,12,0.0,0.0,37,Refrigerator:setCoolTemperature,Most Frequent Action,Action
+166,1,0,0,1,0.0,0.0,0,Refrigerator:switch off,Most Frequent Action,Action
+167,2,0,0,2,0.0,0.0,3,Refrigerator:switch on,Most Frequent Action,Action
+174,1,0,0,1,0.0,0.0,2,RobotCleaner:notification,Most Frequent Action,Action
+175,1,0,0,1,0.0,0.0,12,RobotCleaner:refresh refresh,Most Frequent Action,Action
+179,2,0,0,2,0.0,0.0,4,RobotCleaner:setRobotCleanerCleaningMode stop,Most Frequent Action,Action
+180,51,0,0,51,0.0,0.0,162,RobotCleaner:setRobotCleanerMovement charging,Most Frequent Action,Action
+181,48,0,0,48,0.0,0.0,151,RobotCleaner:setRobotCleanerMovement cleaning,Most Frequent Action,Action
+182,4,0,0,4,0.0,0.0,4,RobotCleaner:setRobotCleanerMovement homing,Most Frequent Action,Action
+204,6,0,0,6,0.0,0.0,18,SmartLock:alarm off,Most Frequent Action,Action
+205,28,0,0,28,0.0,0.0,89,SmartLock:lock lock,Most Frequent Action,Action
+207,56,0,0,56,0.0,0.0,142,SmartLock:refresh refresh,Most Frequent Action,Action
+208,18,0,0,18,0.0,0.0,55,SmartLock:switch off,Most Frequent Action,Action
+209,124,0,0,124,0.0,0.0,509,SmartLock:switch on,Most Frequent Action,Action
+214,43,0,0,43,0.0,0.0,131,SmartPlug:switch off,Most Frequent Action,Action
+215,94,0,0,94,0.0,0.0,259,SmartPlug:switch on,Most Frequent Action,Action
+223,2,0,0,2,0.0,0.0,7,Switch:refresh refresh,Most Frequent Action,Action
+229,90,0,0,90,0.0,0.0,338,Switch:switch off,Most Frequent Action,Action
+230,43,0,0,43,0.0,0.0,218,Switch:switch on,Most Frequent Action,Action
+232,4,0,0,4,0.0,0.0,14,Television:audioMute mute,Most Frequent Action,Action
+233,113,0,0,113,0.0,0.0,503,Television:audioMute unmute,Most Frequent Action,Action
+236,1804,0,1804,1804,0.0,100.0,6240,Television:refresh refresh,Most Frequent Action,Action
+239,2,0,0,2,0.0,0.0,6,Television:setAmbientOn,Most Frequent Action,Action
+240,176,0,0,176,0.0,0.0,602,Television:setChannel,Most Frequent Action,Action
+241,46,0,0,46,0.0,0.0,221,Television:setInputSource,Most Frequent Action,Action
+242,9,0,0,9,0.0,0.0,47,Television:setPictureMode,Most Frequent Action,Action
+243,2,0,0,2,0.0,0.0,1,Television:setSoundMode,Most Frequent Action,Action
+245,2561,2561,2561,0,100.0,100.0,8995,Television:switch off,Most Frequent Action,Action
+246,1896,0,1896,1896,0.0,100.0,6345,Television:switch on,Most Frequent Action,Action
+248,171,0,0,171,0.0,0.0,619,Television:volumeDown,Most Frequent Action,Action
+250,3,0,0,3,0.0,0.0,5,Thermostat:refresh refresh,Most Frequent Action,Action
+256,26,0,0,26,0.0,0.0,104,Thermostat:switch off,Most Frequent Action,Action
+257,30,0,0,30,0.0,0.0,98,Thermostat:switch on,Most Frequent Action,Action
+0,226,0,0,226,0.0,0.0,807,AirConditioner,Most Frequent Action,Device
+1,87,0,0,87,0.0,0.0,327,AirPurifier,Most Frequent Action,Device
+2,9,0,0,9,0.0,0.0,62,Blind,Most Frequent Action,Device
+3,72,0,0,72,0.0,0.0,219,Camera,Most Frequent Action,Device
+4,6,0,0,6,0.0,0.0,33,ClothingCareMachine,Most Frequent Action,Device
+5,44,0,0,44,0.0,0.0,167,Computer,Most Frequent Action,Device
+7,25,0,0,25,0.0,0.0,116,Dishwasher,Most Frequent Action,Device
+8,74,0,0,74,0.0,0.0,251,Dryer,Most Frequent Action,Device
+9,1,0,0,1,0.0,0.0,0,Elevator,Most Frequent Action,Device
+10,160,0,0,160,0.0,0.0,530,Fan,Most Frequent Action,Device
+11,207,0,0,207,0.0,0.0,719,GarageDoor,Most Frequent Action,Device
+12,10,0,0,10,0.0,0.0,44,Humidifier,Most Frequent Action,Device
+15,4421,0,3912,4421,0.0,88.48676769961547,15586,Light,Most Frequent Action,Device
+17,10,0,0,10,0.0,0.0,36,Microwave,Most Frequent Action,Device
+20,180,0,0,180,0.0,0.0,620,NetworkAudio,Most Frequent Action,Device
+22,565,0,0,565,0.0,0.0,2001,Other,Most Frequent Action,Device
+24,3,0,0,3,0.0,0.0,22,Projector,Most Frequent Action,Device
+25,23,0,0,23,0.0,0.0,61,Refrigerator,Most Frequent Action,Device
+27,107,0,0,107,0.0,0.0,345,RobotCleaner,Most Frequent Action,Device
+30,232,0,0,232,0.0,0.0,813,SmartLock,Most Frequent Action,Device
+31,137,0,0,137,0.0,0.0,391,SmartPlug,Most Frequent Action,Device
+34,135,0,0,135,0.0,0.0,564,Switch,Most Frequent Action,Device
+35,6784,2561,6261,4223,37.750589622641506,92.29068396226415,23593,Television,Most Frequent Action,Device
+39,59,0,0,59,0.0,0.0,207,WaterValve,Most Frequent Action,Device
+2,2,0,0,2,0.0,0.0,4,AirConditioner:notification,Previous-Action Lookup,Action
+3,5,0,0,5,0.0,0.0,31,AirConditioner:refresh refresh,Previous-Action Lookup,Action
+5,15,0,13,15,0.0,86.66666666666667,55,AirConditioner:setAirConditionerMode,Previous-Action Lookup,Action
+6,4,0,0,4,0.0,0.0,20,AirConditioner:setCoolingSetpoint,Previous-Action Lookup,Action
+10,86,36,59,50,41.86046511627907,68.6046511627907,310,AirConditioner:switch off,Previous-Action Lookup,Action
+11,114,58,86,56,50.87719298245614,75.43859649122807,380,AirConditioner:switch on,Previous-Action Lookup,Action
+14,28,6,7,22,21.428571428571427,25.0,82,AirPurifier:notification,Previous-Action Lookup,Action
+16,16,2,13,14,12.5,81.25,60,AirPurifier:refresh refresh,Previous-Action Lookup,Action
+17,1,1,1,0,100.0,100.0,14,AirPurifier:setAirPurifierMode,Previous-Action Lookup,Action
+22,1,0,1,1,0.0,100.0,2,AirPurifier:setSleepModeOn,Previous-Action Lookup,Action
+24,34,7,11,27,20.58823529411765,32.35294117647059,136,AirPurifier:switch off,Previous-Action Lookup,Action
+25,7,0,4,7,0.0,57.142857142857146,33,AirPurifier:switch on,Previous-Action Lookup,Action
+27,2,0,0,2,0.0,0.0,12,Blind:refresh refresh,Previous-Action Lookup,Action
+29,1,0,0,1,0.0,0.0,12,Blind:switch off,Previous-Action Lookup,Action
+30,1,0,0,1,0.0,0.0,4,Blind:switch on,Previous-Action Lookup,Action
+32,3,1,1,2,33.333333333333336,33.333333333333336,19,Blind:windowShade close,Previous-Action Lookup,Action
+33,2,1,1,1,50.0,50.0,15,Blind:windowShade open,Previous-Action Lookup,Action
+38,63,44,49,19,69.84126984126983,77.77777777777777,209,Camera:notification,Previous-Action Lookup,Action
+39,6,0,0,6,0.0,0.0,5,Camera:refresh refresh,Previous-Action Lookup,Action
+41,3,0,0,3,0.0,0.0,2,Camera:switch on,Previous-Action Lookup,Action
+43,6,0,1,6,0.0,16.666666666666668,33,ClothingCareMachine:dryerOperatingState setMachineState run,Previous-Action Lookup,Action
+45,1,0,0,1,0.0,0.0,5,Computer:notification,Previous-Action Lookup,Action
+46,9,0,6,9,0.0,66.66666666666667,25,Computer:refresh refresh,Previous-Action Lookup,Action
+47,11,0,8,11,0.0,72.72727272727273,56,Computer:switch off,Previous-Action Lookup,Action
+48,23,16,16,7,69.56521739130434,69.56521739130434,80,Computer:switch on,Previous-Action Lookup,Action
+56,2,0,0,2,0.0,0.0,7,Dishwasher:refresh refresh,Previous-Action Lookup,Action
+58,15,1,7,14,6.666666666666667,46.666666666666664,72,Dishwasher:setStop,Previous-Action Lookup,Action
+59,8,3,6,5,37.5,75.0,36,Dishwasher:start,Previous-Action Lookup,Action
+60,1,0,1,1,0.0,100.0,3,Dryer:dryerOperatingState setMachineState pause,Previous-Action Lookup,Action
+61,1,0,0,1,0.0,0.0,4,Dryer:dryerOperatingState setMachineState run,Previous-Action Lookup,Action
+63,16,3,8,13,18.75,50.0,68,Dryer:notification,Previous-Action Lookup,Action
+65,2,1,1,1,50.0,50.0,6,Dryer:refresh refresh,Previous-Action Lookup,Action
+70,54,30,48,24,55.55555555555556,88.88888888888889,168,Dryer:switch on,Previous-Action Lookup,Action
+73,1,0,0,1,0.0,0.0,0,Elevator:refresh refresh,Previous-Action Lookup,Action
+77,4,0,1,4,0.0,25.0,26,Fan:refresh refresh,Previous-Action Lookup,Action
+80,66,25,40,41,37.878787878787875,60.60606060606061,250,Fan:switch off,Previous-Action Lookup,Action
+81,90,36,47,54,40.0,52.22222222222222,254,Fan:switch on,Previous-Action Lookup,Action
+83,60,46,50,14,76.66666666666667,83.33333333333333,193,GarageDoor:doorControl close,Previous-Action Lookup,Action
+84,30,0,24,30,0.0,80.0,73,GarageDoor:doorControl open,Previous-Action Lookup,Action
+88,1,0,0,1,0.0,0.0,14,GarageDoor:refresh refresh,Previous-Action Lookup,Action
+89,26,0,24,26,0.0,92.3076923076923,106,GarageDoor:switch off,Previous-Action Lookup,Action
+90,90,56,81,34,62.22222222222222,90.0,329,GarageDoor:switch on,Previous-Action Lookup,Action
+91,3,3,3,0,100.0,100.0,5,Humidifier:notification,Previous-Action Lookup,Action
+97,3,2,2,1,66.66666666666667,66.66666666666667,14,Humidifier:switch off,Previous-Action Lookup,Action
+98,4,0,1,4,0.0,25.0,22,Humidifier:switch on,Previous-Action Lookup,Action
+102,371,3,313,368,0.8086253369272237,84.366576819407,1423,Light:refresh refresh,Previous-Action Lookup,Action
+103,48,0,21,48,0.0,43.75,156,Light:setColor,Previous-Action Lookup,Action
+104,1,0,0,1,0.0,0.0,4,Light:setColorTemperature,Previous-Action Lookup,Action
+105,86,0,66,86,0.0,76.74418604651163,357,Light:setLevel,Previous-Action Lookup,Action
+106,3,0,0,3,0.0,0.0,21,Light:setLightingMode,Previous-Action Lookup,Action
+107,2158,1226,2072,932,56.811862835959225,96.01482854494903,7582,Light:switch off,Previous-Action Lookup,Action
+108,1754,1102,1717,652,62.82782212086659,97.89053591790194,6043,Light:switch on,Previous-Action Lookup,Action
+114,5,2,2,3,40.0,40.0,15,Microwave:switch off,Previous-Action Lookup,Action
+115,5,0,0,5,0.0,0.0,20,Microwave:switch on,Previous-Action Lookup,Action
+122,60,0,43,60,0.0,71.66666666666667,191,NetworkAudio:audioMute mute,Previous-Action Lookup,Action
+123,18,0,7,18,0.0,38.888888888888886,71,NetworkAudio:audioVolume setVolume,Previous-Action Lookup,Action
+126,14,0,4,14,0.0,28.571428571428573,60,NetworkAudio:mediaPlayback play,Previous-Action Lookup,Action
+127,1,0,0,1,0.0,0.0,1,NetworkAudio:mediaPlayback stop,Previous-Action Lookup,Action
+130,86,72,73,14,83.72093023255815,84.88372093023256,297,NetworkAudio:refresh refresh,Previous-Action Lookup,Action
+131,31,6,12,25,19.35483870967742,38.70967741935484,100,NetworkAudio:switch off,Previous-Action Lookup,Action
+132,36,12,20,24,33.333333333333336,55.55555555555556,124,NetworkAudio:switch on,Previous-Action Lookup,Action
+133,234,114,125,120,48.717948717948715,53.41880341880342,781,None:location,Previous-Action Lookup,Action
+136,1,0,0,1,0.0,0.0,0,Other:custom.soundmode setSoundMode,Previous-Action Lookup,Action
+137,6,1,2,5,16.666666666666668,33.333333333333336,16,Other:notification,Previous-Action Lookup,Action
+138,10,0,0,10,0.0,0.0,67,Other:refresh refresh,Previous-Action Lookup,Action
+141,124,66,93,58,53.225806451612904,75.0,481,Other:switch off,Previous-Action Lookup,Action
+142,124,60,87,64,48.38709677419355,70.16129032258064,428,Other:switch on,Previous-Action Lookup,Action
+147,1,0,0,1,0.0,0.0,1,Projector:custom.soundmode setSoundMode,Previous-Action Lookup,Action
+151,2,0,0,2,0.0,0.0,12,Projector:switch off,Previous-Action Lookup,Action
+157,5,0,0,5,0.0,0.0,12,Refrigerator:refresh refresh,Previous-Action Lookup,Action
+158,2,0,0,2,0.0,0.0,0,Refrigerator:samsungce.powerCool activate,Previous-Action Lookup,Action
+160,1,0,0,1,0.0,0.0,0,Refrigerator:samsungce.powerFreeze activate,Previous-Action Lookup,Action
+162,12,0,5,12,0.0,41.666666666666664,37,Refrigerator:setCoolTemperature,Previous-Action Lookup,Action
+166,1,0,0,1,0.0,0.0,0,Refrigerator:switch off,Previous-Action Lookup,Action
+167,2,0,0,2,0.0,0.0,3,Refrigerator:switch on,Previous-Action Lookup,Action
+174,1,0,0,1,0.0,0.0,2,RobotCleaner:notification,Previous-Action Lookup,Action
+175,1,0,0,1,0.0,0.0,12,RobotCleaner:refresh refresh,Previous-Action Lookup,Action
+179,2,0,0,2,0.0,0.0,4,RobotCleaner:setRobotCleanerCleaningMode stop,Previous-Action Lookup,Action
+180,51,0,41,51,0.0,80.3921568627451,162,RobotCleaner:setRobotCleanerMovement charging,Previous-Action Lookup,Action
+181,48,17,28,31,35.416666666666664,58.333333333333336,151,RobotCleaner:setRobotCleanerMovement cleaning,Previous-Action Lookup,Action
+182,4,0,2,4,0.0,50.0,4,RobotCleaner:setRobotCleanerMovement homing,Previous-Action Lookup,Action
+204,6,2,2,4,33.333333333333336,33.333333333333336,18,SmartLock:alarm off,Previous-Action Lookup,Action
+205,28,16,20,12,57.142857142857146,71.42857142857143,89,SmartLock:lock lock,Previous-Action Lookup,Action
+207,56,38,40,18,67.85714285714286,71.42857142857143,142,SmartLock:refresh refresh,Previous-Action Lookup,Action
+208,18,0,12,18,0.0,66.66666666666667,55,SmartLock:switch off,Previous-Action Lookup,Action
+209,124,98,112,26,79.03225806451613,90.3225806451613,509,SmartLock:switch on,Previous-Action Lookup,Action
+214,43,13,32,30,30.232558139534884,74.4186046511628,131,SmartPlug:switch off,Previous-Action Lookup,Action
+215,94,29,74,65,30.851063829787233,78.72340425531915,259,SmartPlug:switch on,Previous-Action Lookup,Action
+223,2,0,0,2,0.0,0.0,7,Switch:refresh refresh,Previous-Action Lookup,Action
+229,90,44,79,46,48.888888888888886,87.77777777777777,338,Switch:switch off,Previous-Action Lookup,Action
+230,43,26,36,17,60.46511627906977,83.72093023255815,218,Switch:switch on,Previous-Action Lookup,Action
+232,4,0,0,4,0.0,0.0,14,Television:audioMute mute,Previous-Action Lookup,Action
+233,113,0,107,113,0.0,94.69026548672566,503,Television:audioMute unmute,Previous-Action Lookup,Action
+236,1804,837,1717,967,46.39689578713969,95.17738359201773,6240,Television:refresh refresh,Previous-Action Lookup,Action
+239,2,0,0,2,0.0,0.0,6,Television:setAmbientOn,Previous-Action Lookup,Action
+240,176,0,83,176,0.0,47.15909090909091,602,Television:setChannel,Previous-Action Lookup,Action
+241,46,0,10,46,0.0,21.73913043478261,221,Television:setInputSource,Previous-Action Lookup,Action
+242,9,0,0,9,0.0,0.0,47,Television:setPictureMode,Previous-Action Lookup,Action
+243,2,0,0,2,0.0,0.0,1,Television:setSoundMode,Previous-Action Lookup,Action
+245,2561,1754,2527,807,68.48887153455681,98.67239359625147,8995,Television:switch off,Previous-Action Lookup,Action
+246,1896,0,1836,1896,0.0,96.83544303797468,6345,Television:switch on,Previous-Action Lookup,Action
+248,171,0,130,171,0.0,76.0233918128655,619,Television:volumeDown,Previous-Action Lookup,Action
+250,3,0,0,3,0.0,0.0,5,Thermostat:refresh refresh,Previous-Action Lookup,Action
+256,26,10,23,16,38.46153846153846,88.46153846153847,104,Thermostat:switch off,Previous-Action Lookup,Action
+257,30,9,24,21,30.0,80.0,98,Thermostat:switch on,Previous-Action Lookup,Action
+0,226,94,158,132,41.5929203539823,69.91150442477876,807,AirConditioner,Previous-Action Lookup,Device
+1,87,16,37,71,18.39080459770115,42.52873563218391,327,AirPurifier,Previous-Action Lookup,Device
+2,9,2,2,7,22.22222222222222,22.22222222222222,62,Blind,Previous-Action Lookup,Device
+3,72,44,49,28,61.111111111111114,68.05555555555556,219,Camera,Previous-Action Lookup,Device
+4,6,0,1,6,0.0,16.666666666666668,33,ClothingCareMachine,Previous-Action Lookup,Device
+5,44,16,30,28,36.36363636363637,68.18181818181819,167,Computer,Previous-Action Lookup,Device
+7,25,4,13,21,16.0,52.0,116,Dishwasher,Previous-Action Lookup,Device
+8,74,34,58,40,45.945945945945944,78.37837837837837,251,Dryer,Previous-Action Lookup,Device
+9,1,0,0,1,0.0,0.0,0,Elevator,Previous-Action Lookup,Device
+10,160,61,88,99,38.125,55.0,530,Fan,Previous-Action Lookup,Device
+11,207,102,179,105,49.27536231884058,86.47342995169082,719,GarageDoor,Previous-Action Lookup,Device
+12,10,5,6,5,50.0,60.0,44,Humidifier,Previous-Action Lookup,Device
+15,4421,2331,4189,2090,52.72562768604388,94.75231847998191,15586,Light,Previous-Action Lookup,Device
+17,10,2,2,8,20.0,20.0,36,Microwave,Previous-Action Lookup,Device
+20,180,56,114,124,31.11111111111111,63.333333333333336,620,NetworkAudio,Previous-Action Lookup,Device
+22,565,275,352,290,48.67256637168141,62.30088495575221,2001,Other,Previous-Action Lookup,Device
+24,3,0,0,3,0.0,0.0,22,Projector,Previous-Action Lookup,Device
+25,23,0,5,23,0.0,21.73913043478261,61,Refrigerator,Previous-Action Lookup,Device
+27,107,17,71,90,15.88785046728972,66.35514018691589,345,RobotCleaner,Previous-Action Lookup,Device
+30,232,154,186,78,66.37931034482759,80.17241379310344,813,SmartLock,Previous-Action Lookup,Device
+31,137,42,106,95,30.656934306569344,77.37226277372262,391,SmartPlug,Previous-Action Lookup,Device
+34,135,70,115,65,51.851851851851855,85.18518518518519,564,Switch,Previous-Action Lookup,Device
+35,6784,2591,6410,4193,38.19280660377358,94.4870283018868,23593,Television,Previous-Action Lookup,Device
+39,59,19,47,40,32.20338983050848,79.66101694915254,207,WaterValve,Previous-Action Lookup,Device
+2,2,0,0,2,0.0,0.0,4,AirConditioner:notification,GRU without Time Context,Action
+3,5,0,0,5,0.0,0.0,31,AirConditioner:refresh refresh,GRU without Time Context,Action
+5,15,6,12,9,40.0,80.0,55,AirConditioner:setAirConditionerMode,GRU without Time Context,Action
+6,4,0,3,4,0.0,75.0,20,AirConditioner:setCoolingSetpoint,GRU without Time Context,Action
+10,86,46,80,40,53.48837209302326,93.02325581395348,310,AirConditioner:switch off,GRU without Time Context,Action
+11,114,54,105,60,47.36842105263158,92.10526315789474,380,AirConditioner:switch on,GRU without Time Context,Action
+14,28,7,20,21,25.0,71.42857142857143,82,AirPurifier:notification,GRU without Time Context,Action
+16,16,5,13,11,31.25,81.25,60,AirPurifier:refresh refresh,GRU without Time Context,Action
+17,1,0,0,1,0.0,0.0,14,AirPurifier:setAirPurifierMode,GRU without Time Context,Action
+22,1,1,1,0,100.0,100.0,2,AirPurifier:setSleepModeOn,GRU without Time Context,Action
+24,34,11,20,23,32.35294117647059,58.8235294117647,136,AirPurifier:switch off,GRU without Time Context,Action
+25,7,3,6,4,42.857142857142854,85.71428571428571,33,AirPurifier:switch on,GRU without Time Context,Action
+27,2,0,0,2,0.0,0.0,12,Blind:refresh refresh,GRU without Time Context,Action
+29,1,0,0,1,0.0,0.0,12,Blind:switch off,GRU without Time Context,Action
+30,1,0,0,1,0.0,0.0,4,Blind:switch on,GRU without Time Context,Action
+32,3,3,3,0,100.0,100.0,19,Blind:windowShade close,GRU without Time Context,Action
+33,2,2,2,0,100.0,100.0,15,Blind:windowShade open,GRU without Time Context,Action
+38,63,35,54,28,55.55555555555556,85.71428571428571,209,Camera:notification,GRU without Time Context,Action
+39,6,0,1,6,0.0,16.666666666666668,5,Camera:refresh refresh,GRU without Time Context,Action
+41,3,0,0,3,0.0,0.0,2,Camera:switch on,GRU without Time Context,Action
+43,6,0,0,6,0.0,0.0,33,ClothingCareMachine:dryerOperatingState setMachineState run,GRU without Time Context,Action
+45,1,0,0,1,0.0,0.0,5,Computer:notification,GRU without Time Context,Action
+46,9,0,5,9,0.0,55.55555555555556,25,Computer:refresh refresh,GRU without Time Context,Action
+47,11,4,10,7,36.36363636363637,90.9090909090909,56,Computer:switch off,GRU without Time Context,Action
+48,23,12,17,11,52.17391304347826,73.91304347826087,80,Computer:switch on,GRU without Time Context,Action
+56,2,0,1,2,0.0,50.0,7,Dishwasher:refresh refresh,GRU without Time Context,Action
+58,15,6,8,9,40.0,53.333333333333336,72,Dishwasher:setStop,GRU without Time Context,Action
+59,8,3,6,5,37.5,75.0,36,Dishwasher:start,GRU without Time Context,Action
+60,1,1,1,0,100.0,100.0,3,Dryer:dryerOperatingState setMachineState pause,GRU without Time Context,Action
+61,1,0,1,1,0.0,100.0,4,Dryer:dryerOperatingState setMachineState run,GRU without Time Context,Action
+63,16,3,10,13,18.75,62.5,68,Dryer:notification,GRU without Time Context,Action
+65,2,1,1,1,50.0,50.0,6,Dryer:refresh refresh,GRU without Time Context,Action
+70,54,32,46,22,59.25925925925926,85.18518518518519,168,Dryer:switch on,GRU without Time Context,Action
+73,1,0,0,1,0.0,0.0,0,Elevator:refresh refresh,GRU without Time Context,Action
+77,4,0,2,4,0.0,50.0,26,Fan:refresh refresh,GRU without Time Context,Action
+80,66,23,59,43,34.84848484848485,89.39393939393939,250,Fan:switch off,GRU without Time Context,Action
+81,90,38,72,52,42.22222222222222,80.0,254,Fan:switch on,GRU without Time Context,Action
+83,60,46,58,14,76.66666666666667,96.66666666666667,193,GarageDoor:doorControl close,GRU without Time Context,Action
+84,30,10,26,20,33.333333333333336,86.66666666666667,73,GarageDoor:doorControl open,GRU without Time Context,Action
+88,1,0,0,1,0.0,0.0,14,GarageDoor:refresh refresh,GRU without Time Context,Action
+89,26,17,25,9,65.38461538461539,96.15384615384616,106,GarageDoor:switch off,GRU without Time Context,Action
+90,90,76,87,14,84.44444444444444,96.66666666666667,329,GarageDoor:switch on,GRU without Time Context,Action
+91,3,3,3,0,100.0,100.0,5,Humidifier:notification,GRU without Time Context,Action
+97,3,2,3,1,66.66666666666667,100.0,14,Humidifier:switch off,GRU without Time Context,Action
+98,4,1,2,3,25.0,50.0,22,Humidifier:switch on,GRU without Time Context,Action
+102,371,102,329,269,27.493261455525605,88.67924528301887,1423,Light:refresh refresh,GRU without Time Context,Action
+103,48,11,37,37,22.916666666666668,77.08333333333333,156,Light:setColor,GRU without Time Context,Action
+104,1,0,0,1,0.0,0.0,4,Light:setColorTemperature,GRU without Time Context,Action
+105,86,14,73,72,16.27906976744186,84.88372093023256,357,Light:setLevel,GRU without Time Context,Action
+106,3,0,0,3,0.0,0.0,21,Light:setLightingMode,GRU without Time Context,Action
+107,2158,1532,2138,626,70.99165894346618,99.07321594068583,7582,Light:switch off,GRU without Time Context,Action
+108,1754,1125,1729,629,64.13911060433296,98.57468643101483,6043,Light:switch on,GRU without Time Context,Action
+114,5,2,3,3,40.0,60.0,15,Microwave:switch off,GRU without Time Context,Action
+115,5,1,3,4,20.0,60.0,20,Microwave:switch on,GRU without Time Context,Action
+122,60,8,48,52,13.333333333333334,80.0,191,NetworkAudio:audioMute mute,GRU without Time Context,Action
+123,18,5,9,13,27.77777777777778,50.0,71,NetworkAudio:audioVolume setVolume,GRU without Time Context,Action
+126,14,0,8,14,0.0,57.142857142857146,60,NetworkAudio:mediaPlayback play,GRU without Time Context,Action
+127,1,0,0,1,0.0,0.0,1,NetworkAudio:mediaPlayback stop,GRU without Time Context,Action
+130,86,74,76,12,86.04651162790698,88.37209302325581,297,NetworkAudio:refresh refresh,GRU without Time Context,Action
+131,31,8,20,23,25.806451612903224,64.51612903225806,100,NetworkAudio:switch off,GRU without Time Context,Action
+132,36,16,31,20,44.44444444444444,86.11111111111111,124,NetworkAudio:switch on,GRU without Time Context,Action
+133,234,174,218,60,74.35897435897436,93.16239316239316,781,None:location,GRU without Time Context,Action
+136,1,0,0,1,0.0,0.0,0,Other:custom.soundmode setSoundMode,GRU without Time Context,Action
+137,6,3,4,3,50.0,66.66666666666667,16,Other:notification,GRU without Time Context,Action
+138,10,2,5,8,20.0,50.0,67,Other:refresh refresh,GRU without Time Context,Action
+141,124,83,114,41,66.93548387096774,91.93548387096774,481,Other:switch off,GRU without Time Context,Action
+142,124,52,107,72,41.935483870967744,86.29032258064517,428,Other:switch on,GRU without Time Context,Action
+147,1,0,0,1,0.0,0.0,1,Projector:custom.soundmode setSoundMode,GRU without Time Context,Action
+151,2,0,2,2,0.0,100.0,12,Projector:switch off,GRU without Time Context,Action
+157,5,1,1,4,20.0,20.0,12,Refrigerator:refresh refresh,GRU without Time Context,Action
+158,2,0,0,2,0.0,0.0,0,Refrigerator:samsungce.powerCool activate,GRU without Time Context,Action
+160,1,0,0,1,0.0,0.0,0,Refrigerator:samsungce.powerFreeze activate,GRU without Time Context,Action
+162,12,0,4,12,0.0,33.333333333333336,37,Refrigerator:setCoolTemperature,GRU without Time Context,Action
+166,1,0,0,1,0.0,0.0,0,Refrigerator:switch off,GRU without Time Context,Action
+167,2,0,0,2,0.0,0.0,3,Refrigerator:switch on,GRU without Time Context,Action
+174,1,0,0,1,0.0,0.0,2,RobotCleaner:notification,GRU without Time Context,Action
+175,1,0,0,1,0.0,0.0,12,RobotCleaner:refresh refresh,GRU without Time Context,Action
+179,2,0,0,2,0.0,0.0,4,RobotCleaner:setRobotCleanerCleaningMode stop,GRU without Time Context,Action
+180,51,12,44,39,23.529411764705884,86.27450980392157,162,RobotCleaner:setRobotCleanerMovement charging,GRU without Time Context,Action
+181,48,22,38,26,45.833333333333336,79.16666666666667,151,RobotCleaner:setRobotCleanerMovement cleaning,GRU without Time Context,Action
+182,4,1,3,3,25.0,75.0,4,RobotCleaner:setRobotCleanerMovement homing,GRU without Time Context,Action
+204,6,0,2,6,0.0,33.333333333333336,18,SmartLock:alarm off,GRU without Time Context,Action
+205,28,19,24,9,67.85714285714286,85.71428571428571,89,SmartLock:lock lock,GRU without Time Context,Action
+207,56,39,42,17,69.64285714285714,75.0,142,SmartLock:refresh refresh,GRU without Time Context,Action
+208,18,11,14,7,61.111111111111114,77.77777777777777,55,SmartLock:switch off,GRU without Time Context,Action
+209,124,100,118,24,80.64516129032258,95.16129032258064,509,SmartLock:switch on,GRU without Time Context,Action
+214,43,35,41,8,81.3953488372093,95.34883720930233,131,SmartPlug:switch off,GRU without Time Context,Action
+215,94,41,80,53,43.61702127659574,85.1063829787234,259,SmartPlug:switch on,GRU without Time Context,Action
+223,2,0,1,2,0.0,50.0,7,Switch:refresh refresh,GRU without Time Context,Action
+229,90,45,83,45,50.0,92.22222222222223,338,Switch:switch off,GRU without Time Context,Action
+230,43,35,42,8,81.3953488372093,97.67441860465117,218,Switch:switch on,GRU without Time Context,Action
+232,4,0,0,4,0.0,0.0,14,Television:audioMute mute,GRU without Time Context,Action
+233,113,79,102,34,69.91150442477876,90.26548672566372,503,Television:audioMute unmute,GRU without Time Context,Action
+236,1804,961,1770,843,53.270509977827054,98.11529933481152,6240,Television:refresh refresh,GRU without Time Context,Action
+239,2,0,0,2,0.0,0.0,6,Television:setAmbientOn,GRU without Time Context,Action
+240,176,63,152,113,35.79545454545455,86.36363636363636,602,Television:setChannel,GRU without Time Context,Action
+241,46,15,35,31,32.608695652173914,76.08695652173913,221,Television:setInputSource,GRU without Time Context,Action
+242,9,8,9,1,88.88888888888889,100.0,47,Television:setPictureMode,GRU without Time Context,Action
+243,2,0,0,2,0.0,0.0,1,Television:setSoundMode,GRU without Time Context,Action
+245,2561,1612,2532,949,62.944162436548226,98.86762983209684,8995,Television:switch off,GRU without Time Context,Action
+246,1896,1053,1867,843,55.537974683544306,98.4704641350211,6345,Television:switch on,GRU without Time Context,Action
+248,171,19,161,152,11.11111111111111,94.15204678362574,619,Television:volumeDown,GRU without Time Context,Action
+250,3,0,1,3,0.0,33.333333333333336,5,Thermostat:refresh refresh,GRU without Time Context,Action
+256,26,11,23,15,42.30769230769231,88.46153846153847,104,Thermostat:switch off,GRU without Time Context,Action
+257,30,21,28,9,70.0,93.33333333333333,98,Thermostat:switch on,GRU without Time Context,Action
+0,226,106,200,120,46.902654867256636,88.49557522123894,807,AirConditioner,GRU without Time Context,Device
+1,87,27,60,60,31.03448275862069,68.96551724137932,327,AirPurifier,GRU without Time Context,Device
+2,9,5,5,4,55.55555555555556,55.55555555555556,62,Blind,GRU without Time Context,Device
+3,72,35,55,37,48.611111111111114,76.38888888888889,219,Camera,GRU without Time Context,Device
+4,6,0,0,6,0.0,0.0,33,ClothingCareMachine,GRU without Time Context,Device
+5,44,16,32,28,36.36363636363637,72.72727272727273,167,Computer,GRU without Time Context,Device
+7,25,9,15,16,36.0,60.0,116,Dishwasher,GRU without Time Context,Device
+8,74,37,59,37,50.0,79.72972972972973,251,Dryer,GRU without Time Context,Device
+9,1,0,0,1,0.0,0.0,0,Elevator,GRU without Time Context,Device
+10,160,61,133,99,38.125,83.125,530,Fan,GRU without Time Context,Device
+11,207,149,196,58,71.98067632850241,94.68599033816425,719,GarageDoor,GRU without Time Context,Device
+12,10,6,8,4,60.0,80.0,44,Humidifier,GRU without Time Context,Device
+15,4421,2784,4306,1637,62.97217824021715,97.39877855688758,15586,Light,GRU without Time Context,Device
+17,10,3,6,7,30.0,60.0,36,Microwave,GRU without Time Context,Device
+20,180,70,131,110,38.888888888888886,72.77777777777777,620,NetworkAudio,GRU without Time Context,Device
+22,565,355,509,210,62.83185840707964,90.08849557522124,2001,Other,GRU without Time Context,Device
+24,3,0,2,3,0.0,66.66666666666667,22,Projector,GRU without Time Context,Device
+25,23,1,5,22,4.3478260869565215,21.73913043478261,61,Refrigerator,GRU without Time Context,Device
+27,107,35,85,72,32.71028037383178,79.4392523364486,345,RobotCleaner,GRU without Time Context,Device
+30,232,169,200,63,72.84482758620689,86.20689655172414,813,SmartLock,GRU without Time Context,Device
+31,137,76,121,61,55.47445255474452,88.32116788321167,391,SmartPlug,GRU without Time Context,Device
+34,135,80,126,55,59.25925925925926,93.33333333333333,564,Switch,GRU without Time Context,Device
+35,6784,3810,6628,2974,56.16155660377358,97.7004716981132,23593,Television,GRU without Time Context,Device
+39,59,32,52,27,54.23728813559322,88.13559322033899,207,WaterValve,GRU without Time Context,Device
+2,2,0,0,2,0.0,0.0,4,AirConditioner:notification,GRU with Time Context,Action
+3,5,0,1,5,0.0,20.0,31,AirConditioner:refresh refresh,GRU with Time Context,Action
+5,15,8,12,7,53.333333333333336,80.0,55,AirConditioner:setAirConditionerMode,GRU with Time Context,Action
+6,4,0,4,4,0.0,100.0,20,AirConditioner:setCoolingSetpoint,GRU with Time Context,Action
+10,86,24,78,62,27.906976744186046,90.69767441860465,310,AirConditioner:switch off,GRU with Time Context,Action
+11,114,66,108,48,57.89473684210526,94.73684210526316,380,AirConditioner:switch on,GRU with Time Context,Action
+14,28,5,19,23,17.857142857142858,67.85714285714286,82,AirPurifier:notification,GRU with Time Context,Action
+16,16,3,13,13,18.75,81.25,60,AirPurifier:refresh refresh,GRU with Time Context,Action
+17,1,0,1,1,0.0,100.0,14,AirPurifier:setAirPurifierMode,GRU with Time Context,Action
+22,1,1,1,0,100.0,100.0,2,AirPurifier:setSleepModeOn,GRU with Time Context,Action
+24,34,9,20,25,26.470588235294116,58.8235294117647,136,AirPurifier:switch off,GRU with Time Context,Action
+25,7,3,5,4,42.857142857142854,71.42857142857143,33,AirPurifier:switch on,GRU with Time Context,Action
+27,2,0,1,2,0.0,50.0,12,Blind:refresh refresh,GRU with Time Context,Action
+29,1,0,0,1,0.0,0.0,12,Blind:switch off,GRU with Time Context,Action
+30,1,0,0,1,0.0,0.0,4,Blind:switch on,GRU with Time Context,Action
+32,3,2,3,1,66.66666666666667,100.0,19,Blind:windowShade close,GRU with Time Context,Action
+33,2,2,2,0,100.0,100.0,15,Blind:windowShade open,GRU with Time Context,Action
+38,63,39,54,24,61.904761904761905,85.71428571428571,209,Camera:notification,GRU with Time Context,Action
+39,6,0,2,6,0.0,33.333333333333336,5,Camera:refresh refresh,GRU with Time Context,Action
+41,3,0,0,3,0.0,0.0,2,Camera:switch on,GRU with Time Context,Action
+43,6,0,0,6,0.0,0.0,33,ClothingCareMachine:dryerOperatingState setMachineState run,GRU with Time Context,Action
+45,1,0,1,1,0.0,100.0,5,Computer:notification,GRU with Time Context,Action
+46,9,2,6,7,22.22222222222222,66.66666666666667,25,Computer:refresh refresh,GRU with Time Context,Action
+47,11,1,10,10,9.090909090909092,90.9090909090909,56,Computer:switch off,GRU with Time Context,Action
+48,23,15,17,8,65.21739130434783,73.91304347826087,80,Computer:switch on,GRU with Time Context,Action
+56,2,0,0,2,0.0,0.0,7,Dishwasher:refresh refresh,GRU with Time Context,Action
+58,15,6,6,9,40.0,40.0,72,Dishwasher:setStop,GRU with Time Context,Action
+59,8,3,6,5,37.5,75.0,36,Dishwasher:start,GRU with Time Context,Action
+60,1,1,1,0,100.0,100.0,3,Dryer:dryerOperatingState setMachineState pause,GRU with Time Context,Action
+61,1,0,0,1,0.0,0.0,4,Dryer:dryerOperatingState setMachineState run,GRU with Time Context,Action
+63,16,4,11,12,25.0,68.75,68,Dryer:notification,GRU with Time Context,Action
+65,2,1,1,1,50.0,50.0,6,Dryer:refresh refresh,GRU with Time Context,Action
+70,54,19,44,35,35.18518518518518,81.48148148148148,168,Dryer:switch on,GRU with Time Context,Action
+73,1,0,0,1,0.0,0.0,0,Elevator:refresh refresh,GRU with Time Context,Action
+77,4,0,2,4,0.0,50.0,26,Fan:refresh refresh,GRU with Time Context,Action
+80,66,29,60,37,43.93939393939394,90.9090909090909,250,Fan:switch off,GRU with Time Context,Action
+81,90,24,68,66,26.666666666666668,75.55555555555556,254,Fan:switch on,GRU with Time Context,Action
+83,60,52,58,8,86.66666666666667,96.66666666666667,193,GarageDoor:doorControl close,GRU with Time Context,Action
+84,30,5,25,25,16.666666666666668,83.33333333333333,73,GarageDoor:doorControl open,GRU with Time Context,Action
+88,1,0,1,1,0.0,100.0,14,GarageDoor:refresh refresh,GRU with Time Context,Action
+89,26,16,25,10,61.53846153846154,96.15384615384616,106,GarageDoor:switch off,GRU with Time Context,Action
+90,90,73,88,17,81.11111111111111,97.77777777777777,329,GarageDoor:switch on,GRU with Time Context,Action
+91,3,3,3,0,100.0,100.0,5,Humidifier:notification,GRU with Time Context,Action
+97,3,2,2,1,66.66666666666667,66.66666666666667,14,Humidifier:switch off,GRU with Time Context,Action
+98,4,1,2,3,25.0,50.0,22,Humidifier:switch on,GRU with Time Context,Action
+102,371,75,329,296,20.21563342318059,88.67924528301887,1423,Light:refresh refresh,GRU with Time Context,Action
+103,48,14,39,34,29.166666666666668,81.25,156,Light:setColor,GRU with Time Context,Action
+104,1,0,0,1,0.0,0.0,4,Light:setColorTemperature,GRU with Time Context,Action
+105,86,12,71,74,13.953488372093023,82.55813953488372,357,Light:setLevel,GRU with Time Context,Action
+106,3,0,0,3,0.0,0.0,21,Light:setLightingMode,GRU with Time Context,Action
+107,2158,1612,2140,546,74.6987951807229,99.16589434661724,7582,Light:switch off,GRU with Time Context,Action
+108,1754,1045,1726,709,59.578107183580386,98.4036488027366,6043,Light:switch on,GRU with Time Context,Action
+114,5,2,3,3,40.0,60.0,15,Microwave:switch off,GRU with Time Context,Action
+115,5,0,2,5,0.0,40.0,20,Microwave:switch on,GRU with Time Context,Action
+122,60,9,45,51,15.0,75.0,191,NetworkAudio:audioMute mute,GRU with Time Context,Action
+123,18,4,8,14,22.22222222222222,44.44444444444444,71,NetworkAudio:audioVolume setVolume,GRU with Time Context,Action
+126,14,0,8,14,0.0,57.142857142857146,60,NetworkAudio:mediaPlayback play,GRU with Time Context,Action
+127,1,0,0,1,0.0,0.0,1,NetworkAudio:mediaPlayback stop,GRU with Time Context,Action
+130,86,75,79,11,87.20930232558139,91.86046511627907,297,NetworkAudio:refresh refresh,GRU with Time Context,Action
+131,31,10,19,21,32.25806451612903,61.29032258064516,100,NetworkAudio:switch off,GRU with Time Context,Action
+132,36,15,31,21,41.666666666666664,86.11111111111111,124,NetworkAudio:switch on,GRU with Time Context,Action
+133,234,163,218,71,69.65811965811966,93.16239316239316,781,None:location,GRU with Time Context,Action
+136,1,0,0,1,0.0,0.0,0,Other:custom.soundmode setSoundMode,GRU with Time Context,Action
+137,6,2,3,4,33.333333333333336,50.0,16,Other:notification,GRU with Time Context,Action
+138,10,0,4,10,0.0,40.0,67,Other:refresh refresh,GRU with Time Context,Action
+141,124,79,113,45,63.70967741935484,91.12903225806451,481,Other:switch off,GRU with Time Context,Action
+142,124,59,108,65,47.58064516129032,87.09677419354838,428,Other:switch on,GRU with Time Context,Action
+147,1,0,0,1,0.0,0.0,1,Projector:custom.soundmode setSoundMode,GRU with Time Context,Action
+151,2,0,2,2,0.0,100.0,12,Projector:switch off,GRU with Time Context,Action
+157,5,1,1,4,20.0,20.0,12,Refrigerator:refresh refresh,GRU with Time Context,Action
+158,2,0,0,2,0.0,0.0,0,Refrigerator:samsungce.powerCool activate,GRU with Time Context,Action
+160,1,0,0,1,0.0,0.0,0,Refrigerator:samsungce.powerFreeze activate,GRU with Time Context,Action
+162,12,2,5,10,16.666666666666668,41.666666666666664,37,Refrigerator:setCoolTemperature,GRU with Time Context,Action
+166,1,0,0,1,0.0,0.0,0,Refrigerator:switch off,GRU with Time Context,Action
+167,2,0,0,2,0.0,0.0,3,Refrigerator:switch on,GRU with Time Context,Action
+174,1,0,0,1,0.0,0.0,2,RobotCleaner:notification,GRU with Time Context,Action
+175,1,0,0,1,0.0,0.0,12,RobotCleaner:refresh refresh,GRU with Time Context,Action
+179,2,0,0,2,0.0,0.0,4,RobotCleaner:setRobotCleanerCleaningMode stop,GRU with Time Context,Action
+180,51,26,46,25,50.98039215686274,90.19607843137256,162,RobotCleaner:setRobotCleanerMovement charging,GRU with Time Context,Action
+181,48,23,34,25,47.916666666666664,70.83333333333333,151,RobotCleaner:setRobotCleanerMovement cleaning,GRU with Time Context,Action
+182,4,3,3,1,75.0,75.0,4,RobotCleaner:setRobotCleanerMovement homing,GRU with Time Context,Action
+204,6,0,2,6,0.0,33.333333333333336,18,SmartLock:alarm off,GRU with Time Context,Action
+205,28,18,24,10,64.28571428571429,85.71428571428571,89,SmartLock:lock lock,GRU with Time Context,Action
+207,56,39,43,17,69.64285714285714,76.78571428571429,142,SmartLock:refresh refresh,GRU with Time Context,Action
+208,18,12,15,6,66.66666666666667,83.33333333333333,55,SmartLock:switch off,GRU with Time Context,Action
+209,124,102,116,22,82.25806451612904,93.54838709677419,509,SmartLock:switch on,GRU with Time Context,Action
+214,43,31,42,12,72.09302325581395,97.67441860465117,131,SmartPlug:switch off,GRU with Time Context,Action
+215,94,42,81,52,44.680851063829785,86.17021276595744,259,SmartPlug:switch on,GRU with Time Context,Action
+223,2,0,2,2,0.0,100.0,7,Switch:refresh refresh,GRU with Time Context,Action
+229,90,48,80,42,53.333333333333336,88.88888888888889,338,Switch:switch off,GRU with Time Context,Action
+230,43,25,41,18,58.13953488372093,95.34883720930233,218,Switch:switch on,GRU with Time Context,Action
+232,4,0,0,4,0.0,0.0,14,Television:audioMute mute,GRU with Time Context,Action
+233,113,74,104,39,65.48672566371681,92.03539823008849,503,Television:audioMute unmute,GRU with Time Context,Action
+236,1804,1008,1765,796,55.87583148558758,97.83813747228382,6240,Television:refresh refresh,GRU with Time Context,Action
+239,2,0,0,2,0.0,0.0,6,Television:setAmbientOn,GRU with Time Context,Action
+240,176,34,137,142,19.318181818181817,77.8409090909091,602,Television:setChannel,GRU with Time Context,Action
+241,46,6,35,40,13.043478260869565,76.08695652173913,221,Television:setInputSource,GRU with Time Context,Action
+242,9,8,9,1,88.88888888888889,100.0,47,Television:setPictureMode,GRU with Time Context,Action
+243,2,0,0,2,0.0,0.0,1,Television:setSoundMode,GRU with Time Context,Action
+245,2561,1611,2526,950,62.905115189379146,98.63334634908239,8995,Television:switch off,GRU with Time Context,Action
+246,1896,1032,1866,864,54.43037974683544,98.41772151898734,6345,Television:switch on,GRU with Time Context,Action
+248,171,31,158,140,18.128654970760234,92.39766081871345,619,Television:volumeDown,GRU with Time Context,Action
+250,3,0,1,3,0.0,33.333333333333336,5,Thermostat:refresh refresh,GRU with Time Context,Action
+256,26,14,22,12,53.84615384615385,84.61538461538461,104,Thermostat:switch off,GRU with Time Context,Action
+257,30,15,27,15,50.0,90.0,98,Thermostat:switch on,GRU with Time Context,Action
+0,226,98,203,128,43.36283185840708,89.82300884955752,807,AirConditioner,GRU with Time Context,Device
+1,87,21,59,66,24.137931034482758,67.816091954023,327,AirPurifier,GRU with Time Context,Device
+2,9,4,6,5,44.44444444444444,66.66666666666667,62,Blind,GRU with Time Context,Device
+3,72,39,56,33,54.166666666666664,77.77777777777777,219,Camera,GRU with Time Context,Device
+4,6,0,0,6,0.0,0.0,33,ClothingCareMachine,GRU with Time Context,Device
+5,44,18,34,26,40.90909090909091,77.27272727272727,167,Computer,GRU with Time Context,Device
+7,25,9,12,16,36.0,48.0,116,Dishwasher,GRU with Time Context,Device
+8,74,25,57,49,33.78378378378378,77.02702702702703,251,Dryer,GRU with Time Context,Device
+9,1,0,0,1,0.0,0.0,0,Elevator,GRU with Time Context,Device
+10,160,53,130,107,33.125,81.25,530,Fan,GRU with Time Context,Device
+11,207,146,197,61,70.53140096618357,95.16908212560386,719,GarageDoor,GRU with Time Context,Device
+12,10,6,7,4,60.0,70.0,44,Humidifier,GRU with Time Context,Device
+15,4421,2758,4305,1663,62.38407600090477,97.37615923999095,15586,Light,GRU with Time Context,Device
+17,10,2,5,8,20.0,50.0,36,Microwave,GRU with Time Context,Device
+20,180,72,130,108,40.0,72.22222222222223,620,NetworkAudio,GRU with Time Context,Device
+22,565,344,506,221,60.88495575221239,89.5575221238938,2001,Other,GRU with Time Context,Device
+24,3,0,2,3,0.0,66.66666666666667,22,Projector,GRU with Time Context,Device
+25,23,3,6,20,13.043478260869565,26.08695652173913,61,Refrigerator,GRU with Time Context,Device
+27,107,52,83,55,48.598130841121495,77.57009345794393,345,RobotCleaner,GRU with Time Context,Device
+30,232,171,200,61,73.70689655172414,86.20689655172414,813,SmartLock,GRU with Time Context,Device
+31,137,73,123,64,53.284671532846716,89.78102189781022,391,SmartPlug,GRU with Time Context,Device
+34,135,73,123,62,54.074074074074076,91.11111111111111,564,Switch,GRU with Time Context,Device
+35,6784,3804,6600,2980,56.073113207547166,97.2877358490566,23593,Television,GRU with Time Context,Device
+39,59,29,50,30,49.152542372881356,84.7457627118644,207,WaterValve,GRU with Time Context,Device
